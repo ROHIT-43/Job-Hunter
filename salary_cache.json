@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T10:52:09.338282+00:00",
-   "looked_up": "2026-11-28T20:01:21+00:00",
+   "expires": "2027-03-03T21:22:20.887153+00:00",
+   "looked_up": "2026-11-28T21:01:20+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3406,8 +3406,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T14:19:40.861177+00:00",
-   "looked_up": "2026-11-28T20:01:21+00:00",
+   "expires": "2027-02-24T15:53:49.786762+00:00",
+   "looked_up": "2026-11-28T21:01:20+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -5670,8 +5670,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T09:49:01.471230+00:00",
-   "looked_up": "2026-11-28T20:01:21+00:00",
+   "expires": "2027-02-21T15:42:06.433572+00:00",
+   "looked_up": "2026-11-28T21:01:20+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -11711,11 +11711,6 @@
    "status": "found",
    "year": 2025
   },
-  "hewlett-packard-enterprise|swe|l3": {
-   "expires": "2026-11-28T20:15:53.308509+00:00",
-   "looked_up": "2026-11-16T13:01:25+00:00",
-   "status": "not_found"
-  },
   "hexaware-technologies|swe|l1": {
    "basis": "ctc",
    "confidence": "medium",
@@ -13688,8 +13683,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T11:34:28.336764+00:00",
-   "looked_up": "2026-11-28T20:01:21+00:00",
+   "expires": "2027-03-04T01:08:16.614389+00:00",
+   "looked_up": "2026-11-28T21:01:20+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
@@ -17498,11 +17493,6 @@
   "nerve-solutions|swe|l1": {
    "expires": "2026-11-29T03:40:09.789288+00:00",
    "looked_up": "2026-11-16T08:06:20+00:00",
-   "status": "not_found"
-  },
-  "nescode|swe|l1": {
-   "expires": "2026-11-28T20:33:03.209929+00:00",
-   "looked_up": "2026-11-10T12:01:29+00:00",
    "status": "not_found"
   },
   "netapp|fullstack|l1": {
