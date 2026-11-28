@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T21:22:20.887153+00:00",
-   "looked_up": "2026-11-28T21:01:20+00:00",
+   "expires": "2027-02-20T05:07:28.138570+00:00",
+   "looked_up": "2026-11-28T22:01:28+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3252,11 +3252,6 @@
    "looked_up": "2026-11-19T11:01:19+00:00",
    "status": "not_found"
   },
-  "bash.ai|fullstack|l1": {
-   "expires": "2026-11-28T21:39:39.801478+00:00",
-   "looked_up": "2026-11-11T17:01:24+00:00",
-   "status": "not_found"
-  },
   "batteryflow|swe|l1": {
    "expires": "2026-11-30T02:47:48.381731+00:00",
    "looked_up": "2026-11-20T08:01:18+00:00",
@@ -3406,8 +3401,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T15:53:49.786762+00:00",
-   "looked_up": "2026-11-28T21:01:20+00:00",
+   "expires": "2027-02-25T23:04:44.413201+00:00",
+   "looked_up": "2026-11-28T22:01:28+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -5670,8 +5665,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T15:42:06.433572+00:00",
-   "looked_up": "2026-11-28T21:01:20+00:00",
+   "expires": "2027-02-28T12:46:47.287757+00:00",
+   "looked_up": "2026-11-28T22:01:28+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -13683,8 +13678,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T01:08:16.614389+00:00",
-   "looked_up": "2026-11-28T21:01:20+00:00",
+   "expires": "2027-02-22T02:05:13.336377+00:00",
+   "looked_up": "2026-11-28T22:01:28+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
@@ -15959,11 +15954,6 @@
   },
   "massp|devops|l1": {
    "expires": "2026-12-03T05:00:57.609705+00:00",
-   "looked_up": "2026-11-12T11:01:28+00:00",
-   "status": "not_found"
-  },
-  "mastech|data|l1": {
-   "expires": "2026-11-28T21:15:57.526826+00:00",
    "looked_up": "2026-11-12T11:01:28+00:00",
    "status": "not_found"
   },
