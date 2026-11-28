@@ -4492,8 +4492,8 @@
   "capace-software-private-limited|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T03:35:27.565939+00:00",
-   "looked_up": "2026-11-28T12:01:35+00:00",
+   "expires": "2027-02-20T11:40:49.379055+00:00",
+   "looked_up": "2026-11-28T13:01:32+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -5360,11 +5360,6 @@
    "status": "found",
    "year": 2025
   },
-  "citadel-securities|swe|l1": {
-   "expires": "2026-11-28T12:40:03.431642+00:00",
-   "looked_up": "2026-11-16T19:01:19+00:00",
-   "status": "not_found"
-  },
   "citi|devops|l1": {
    "expires": "2026-12-02T16:11:18.792469+00:00",
    "looked_up": "2026-11-18T18:01:27+00:00",
@@ -5691,8 +5686,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-20T22:33:15.328166+00:00",
-   "looked_up": "2026-11-28T12:01:35+00:00",
+   "expires": "2027-02-27T15:47:20.592583+00:00",
+   "looked_up": "2026-11-28T13:01:32+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7291,8 +7286,8 @@
   "deloitte|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-19T21:10:39.714422+00:00",
-   "looked_up": "2026-11-28T12:01:35+00:00",
+   "expires": "2027-02-21T15:18:06.582600+00:00",
+   "looked_up": "2026-11-28T13:01:32+00:00",
    "max_lpa": 40.0,
    "min_lpa": 25.0,
    "sources": [
@@ -8317,11 +8312,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "emfica-pharmaceuticals-private-limited|fullstack|l1": {
-   "expires": "2026-11-28T12:50:14.404314+00:00",
-   "looked_up": "2026-11-09T13:01:27+00:00",
-   "status": "not_found"
   },
   "emiloventures-private-limited|devops|l1": {
    "expires": "2026-12-02T15:02:06.404796+00:00",
@@ -11940,11 +11930,6 @@
    "status": "found",
    "year": 2026
   },
-  "hmh-india|swe|l1": {
-   "expires": "2026-11-28T12:21:07.065664+00:00",
-   "looked_up": "2026-11-19T11:01:19+00:00",
-   "status": "not_found"
-  },
   "hmhlearn|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13729,8 +13714,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T04:23:23.270369+00:00",
-   "looked_up": "2026-11-28T12:01:35+00:00",
+   "expires": "2027-02-19T15:11:44.622660+00:00",
+   "looked_up": "2026-11-28T13:01:32+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
