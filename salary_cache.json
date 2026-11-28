@@ -5666,8 +5666,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T08:11:37.085343+00:00",
-   "looked_up": "2026-11-28T17:01:33+00:00",
+   "expires": "2027-03-04T03:48:58.301059+00:00",
+   "looked_up": "2026-11-28T18:01:21+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -13684,8 +13684,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T23:23:01.995155+00:00",
-   "looked_up": "2026-11-28T17:01:33+00:00",
+   "expires": "2027-02-23T03:04:04.313689+00:00",
+   "looked_up": "2026-11-28T18:01:21+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
@@ -18364,11 +18364,6 @@
    "status": "found",
    "year": 2024
   },
-  "octolabs-india|swe|l1": {
-   "expires": "2026-11-28T17:44:47.432842+00:00",
-   "looked_up": "2026-11-17T11:01:25+00:00",
-   "status": "not_found"
-  },
   "odox-softhub|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -19287,11 +19282,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "pepsico|data|l1": {
-   "expires": "2026-11-28T17:15:01.993343+00:00",
-   "looked_up": "2026-11-19T12:01:21+00:00",
-   "status": "not_found"
   },
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
@@ -20926,11 +20916,6 @@
   "real-jobs-consulting-services2|swe|l1": {
    "expires": "2026-11-28T18:03:18.584955+00:00",
    "looked_up": "2026-11-12T11:01:28+00:00",
-   "status": "not_found"
-  },
-  "real-time-applications-center|mobile|l1": {
-   "expires": "2026-11-28T17:57:38.048866+00:00",
-   "looked_up": "2026-11-13T12:01:45+00:00",
    "status": "not_found"
   },
   "real-time-applications-center|swe|l1": {
