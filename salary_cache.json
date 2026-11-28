@@ -1081,11 +1081,6 @@
    "looked_up": "2026-11-16T18:01:20+00:00",
    "status": "not_found"
   },
-  "alcon|security|l1": {
-   "expires": "2026-11-28T14:40:25.668069+00:00",
-   "looked_up": "2026-11-11T18:01:20+00:00",
-   "status": "not_found"
-  },
   "algohire|swe|l1": {
    "expires": "2026-12-03T00:21:46.803668+00:00",
    "looked_up": "2026-11-16T09:01:46+00:00",
@@ -5681,8 +5676,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T21:38:07.377309+00:00",
-   "looked_up": "2026-11-28T14:01:28+00:00",
+   "expires": "2027-02-26T15:31:59.271652+00:00",
+   "looked_up": "2026-11-28T15:01:25+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7276,8 +7271,8 @@
   "deloitte|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T08:18:09.387490+00:00",
-   "looked_up": "2026-11-28T14:01:28+00:00",
+   "expires": "2027-02-21T08:03:21.381036+00:00",
+   "looked_up": "2026-11-28T15:01:25+00:00",
    "max_lpa": 40.0,
    "min_lpa": 25.0,
    "sources": [
@@ -13704,8 +13699,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T06:42:24.860095+00:00",
-   "looked_up": "2026-11-28T14:01:28+00:00",
+   "expires": "2027-02-25T23:36:59.946513+00:00",
+   "looked_up": "2026-11-28T15:01:25+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
