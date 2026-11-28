@@ -2372,11 +2372,6 @@
    "status": "found",
    "year": 2025
   },
-  "artechllc|devops|l1": {
-   "expires": "2026-11-28T11:33:50.280599+00:00",
-   "looked_up": "2026-11-13T07:01:23+00:00",
-   "status": "not_found"
-  },
   "artechllc|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -3592,11 +3587,6 @@
    "looked_up": "2026-11-22T09:01:18+00:00",
    "status": "not_found"
   },
-  "black-and-veatch|swe|l1": {
-   "expires": "2026-11-28T11:49:14.137635+00:00",
-   "looked_up": "2026-11-11T17:01:24+00:00",
-   "status": "not_found"
-  },
   "blackhawk-network-india|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -4502,8 +4492,8 @@
   "capace-software-private-limited|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T17:35:21.268919+00:00",
-   "looked_up": "2026-11-28T11:01:28+00:00",
+   "expires": "2027-02-22T03:35:27.565939+00:00",
+   "looked_up": "2026-11-28T12:01:35+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -5701,8 +5691,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T02:10:33.574890+00:00",
-   "looked_up": "2026-11-28T11:01:28+00:00",
+   "expires": "2027-02-20T22:33:15.328166+00:00",
+   "looked_up": "2026-11-28T12:01:35+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7301,8 +7291,8 @@
   "deloitte|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T13:26:23.248848+00:00",
-   "looked_up": "2026-11-28T11:01:28+00:00",
+   "expires": "2027-02-19T21:10:39.714422+00:00",
+   "looked_up": "2026-11-28T12:01:35+00:00",
    "max_lpa": 40.0,
    "min_lpa": 25.0,
    "sources": [
@@ -13739,8 +13729,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T07:24:48.633622+00:00",
-   "looked_up": "2026-11-28T11:01:28+00:00",
+   "expires": "2027-02-27T04:23:23.270369+00:00",
+   "looked_up": "2026-11-28T12:01:35+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
