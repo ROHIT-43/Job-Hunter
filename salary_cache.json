@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T05:44:10.549377+00:00",
-   "looked_up": "2026-11-28T19:22:06+00:00",
+   "expires": "2027-03-02T10:52:09.338282+00:00",
+   "looked_up": "2026-11-28T20:01:21+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3070,11 +3070,6 @@
    "looked_up": "2026-11-18T11:01:25+00:00",
    "status": "not_found"
   },
-  "bank-of-america|swe|l1": {
-   "expires": "2026-11-28T19:53:35.897931+00:00",
-   "looked_up": "2026-11-09T18:01:28+00:00",
-   "status": "not_found"
-  },
   "bank-of-america|swe|l3": {
    "basis": "ctc",
    "confidence": "low",
@@ -3411,8 +3406,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T07:26:00.040592+00:00",
-   "looked_up": "2026-11-28T19:22:06+00:00",
+   "expires": "2027-03-04T14:19:40.861177+00:00",
+   "looked_up": "2026-11-28T20:01:21+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -5675,8 +5670,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T10:17:19.004162+00:00",
-   "looked_up": "2026-11-28T19:22:06+00:00",
+   "expires": "2027-03-05T09:49:01.471230+00:00",
+   "looked_up": "2026-11-28T20:01:21+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -13693,8 +13688,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T13:53:10.697987+00:00",
-   "looked_up": "2026-11-28T19:22:06+00:00",
+   "expires": "2027-02-25T11:34:28.336764+00:00",
+   "looked_up": "2026-11-28T20:01:21+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
@@ -14155,11 +14150,6 @@
   "jobgether|swe|l1": {
    "expires": "2026-12-10T08:48:58.878773+00:00",
    "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
-  },
-  "jobgether|swe|l2": {
-   "expires": "2026-11-28T19:37:52.954913+00:00",
-   "looked_up": "2026-11-18T03:01:25+00:00",
    "status": "not_found"
   },
   "joblet-ai|devops|l1": {
@@ -19039,11 +19029,6 @@
    "looked_up": "2026-11-12T08:01:23+00:00",
    "status": "not_found"
   },
-  "parcel-apps|swe|l1": {
-   "expires": "2026-11-28T19:50:00.447659+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
-   "status": "not_found"
-  },
   "parexel|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -21466,11 +21451,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "rskind|swe|l1": {
-   "expires": "2026-11-28T19:30:16.683129+00:00",
-   "looked_up": "2026-11-12T13:01:20+00:00",
-   "status": "not_found"
   },
   "rsmultixindia|swe|l1": {
    "expires": "2026-11-29T02:58:24.279319+00:00",
