@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T00:53:53.492407+00:00",
-   "looked_up": "2026-11-29T10:01:22+00:00",
+   "expires": "2027-03-05T03:33:42.774437+00:00",
+   "looked_up": "2026-11-29T11:01:21+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -599,8 +599,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T11:22:29.406805+00:00",
-   "looked_up": "2026-11-29T10:01:22+00:00",
+   "expires": "2027-03-01T15:52:24.235207+00:00",
+   "looked_up": "2026-11-29T11:01:21+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3381,8 +3381,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T20:15:27.276363+00:00",
-   "looked_up": "2026-11-29T10:01:22+00:00",
+   "expires": "2027-03-04T06:14:26.097857+00:00",
+   "looked_up": "2026-11-29T11:01:21+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -12689,11 +12689,6 @@
    "status": "found",
    "year": 2026
   },
-  "iitjobs|erp|l1": {
-   "expires": "2026-11-29T10:41:37.268862+00:00",
-   "looked_up": "2026-11-18T11:01:25+00:00",
-   "status": "not_found"
-  },
   "iitjobs|swe|l1": {
    "expires": "2026-12-02T00:25:22.862322+00:00",
    "looked_up": "2026-11-20T05:01:23+00:00",
@@ -14016,11 +14011,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "jobgether|erp|l1": {
-   "expires": "2026-11-29T10:41:17.700503+00:00",
-   "looked_up": "2026-11-12T05:01:17+00:00",
-   "status": "not_found"
   },
   "jobgether|swe|l1": {
    "expires": "2026-12-10T08:48:58.878773+00:00",
@@ -25603,11 +25593,6 @@
   "tussle-digital|fullstack|l1": {
    "expires": "2026-12-02T15:45:57.247702+00:00",
    "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
-  },
-  "tvaram|swe|l1": {
-   "expires": "2026-11-29T10:14:45.047623+00:00",
-   "looked_up": "2026-11-16T09:01:46+00:00",
    "status": "not_found"
   },
   "tvh|devops|l1": {
