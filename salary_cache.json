@@ -105,8 +105,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-20T17:48:17.626326+00:00",
-   "looked_up": "2026-11-29T06:01:28+00:00",
+   "expires": "2027-02-26T06:09:21.993625+00:00",
+   "looked_up": "2026-11-29T07:01:23+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T16:02:46.769510+00:00",
-   "looked_up": "2026-11-29T06:01:28+00:00",
+   "expires": "2027-02-21T14:16:43.898270+00:00",
+   "looked_up": "2026-11-29T07:01:23+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3386,8 +3386,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T10:11:23.419236+00:00",
-   "looked_up": "2026-11-29T06:01:28+00:00",
+   "expires": "2027-03-05T08:25:00.122501+00:00",
+   "looked_up": "2026-11-29T07:01:23+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -5154,11 +5154,6 @@
    "looked_up": "2026-11-12T13:01:20+00:00",
    "status": "not_found"
   },
-  "cibc-india|swe|l1": {
-   "expires": "2026-11-29T06:40:23.172243+00:00",
-   "looked_up": "2026-11-12T13:01:20+00:00",
-   "status": "not_found"
-  },
   "ciena|security|l1": {
    "expires": "2026-12-08T07:31:52.415947+00:00",
    "looked_up": "2026-11-19T12:01:21+00:00",
@@ -5635,8 +5630,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T06:20:38.720601+00:00",
-   "looked_up": "2026-11-29T06:01:28+00:00",
+   "expires": "2027-03-04T17:48:31.485759+00:00",
+   "looked_up": "2026-11-29T07:01:23+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -14559,11 +14554,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "kiongroup|devops|l1": {
-   "expires": "2026-11-29T06:21:40.437484+00:00",
-   "looked_up": "2026-11-12T07:01:24+00:00",
-   "status": "not_found"
   },
   "kiongroup|erp|l1": {
    "expires": "2026-12-05T19:11:01.035001+00:00",
