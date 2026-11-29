@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T23:35:21.478658+00:00",
-   "looked_up": "2026-11-29T00:01:22+00:00",
+   "expires": "2027-02-28T22:19:20.999060+00:00",
+   "looked_up": "2026-11-29T00:38:24+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3396,8 +3396,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T11:41:26.898171+00:00",
-   "looked_up": "2026-11-29T00:01:22+00:00",
+   "expires": "2027-02-27T04:52:50.938915+00:00",
+   "looked_up": "2026-11-29T00:38:24+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -5655,8 +5655,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T15:19:06.067410+00:00",
-   "looked_up": "2026-11-29T00:01:22+00:00",
+   "expires": "2027-02-25T11:50:13.117974+00:00",
+   "looked_up": "2026-11-29T00:38:24+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7300,11 +7300,6 @@
   "delta-ssi|swe|l1": {
    "expires": "2026-12-09T02:30:18.776020+00:00",
    "looked_up": "2026-11-20T10:01:15+00:00",
-   "status": "not_found"
-  },
-  "delta-technology-hub|erp|l1": {
-   "expires": "2026-11-29T00:24:26.532946+00:00",
-   "looked_up": "2026-11-09T10:01:22+00:00",
    "status": "not_found"
   },
   "deltek|swe|l1": {
@@ -12684,11 +12679,6 @@
    "status": "found",
    "year": 2025
   },
-  "iepcc-solutions|swe|l1": {
-   "expires": "2026-11-29T00:37:29.349943+00:00",
-   "looked_up": "2026-11-16T05:01:39+00:00",
-   "status": "not_found"
-  },
   "igrs-iit-madras|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13653,8 +13643,8 @@
   "itbees-global-private-limited|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T17:14:36.244394+00:00",
-   "looked_up": "2026-11-29T00:01:22+00:00",
+   "expires": "2027-03-05T18:12:01.115123+00:00",
+   "looked_up": "2026-11-29T00:38:24+00:00",
    "max_lpa": 1.0,
    "min_lpa": 1.0,
    "sources": [
@@ -20434,11 +20424,6 @@
    "status": "found",
    "year": 2026
   },
-  "quantum-integrators-group-llc|erp|l1": {
-   "expires": "2026-11-29T00:20:46.317842+00:00",
-   "looked_up": "2026-11-19T21:01:22+00:00",
-   "status": "not_found"
-  },
   "quantum-integrators-group-llc|swe|l1": {
    "expires": "2026-11-29T00:54:44.687543+00:00",
    "looked_up": "2026-11-19T14:01:19+00:00",
@@ -20462,11 +20447,6 @@
     }
    ],
    "status": "found"
-  },
-  "quartyl|swe|l1": {
-   "expires": "2026-11-29T00:35:11.348758+00:00",
-   "looked_up": "2026-11-15T06:01:17+00:00",
-   "status": "not_found"
   },
   "quectel-wireless-solutions|swe|l1": {
    "expires": "2026-12-08T00:43:33.750683+00:00",
