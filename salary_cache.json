@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T10:51:19.270775+00:00",
-   "looked_up": "2026-11-29T14:01:24+00:00",
+   "expires": "2027-02-21T18:45:34.418735+00:00",
+   "looked_up": "2026-11-29T15:01:31+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -589,8 +589,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T07:07:16.273098+00:00",
-   "looked_up": "2026-11-29T14:01:24+00:00",
+   "expires": "2027-03-01T23:17:43.365194+00:00",
+   "looked_up": "2026-11-29T15:01:31+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3366,8 +3366,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T05:17:31.878904+00:00",
-   "looked_up": "2026-11-29T14:01:24+00:00",
+   "expires": "2027-02-23T07:17:50.554296+00:00",
+   "looked_up": "2026-11-29T15:01:31+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -7875,11 +7875,6 @@
    "looked_up": "2026-11-17T04:01:21+00:00",
    "status": "not_found"
   },
-  "dwellfi|devops|l1": {
-   "expires": "2026-11-29T14:21:51.682151+00:00",
-   "looked_up": "2026-11-21T10:01:16+00:00",
-   "status": "not_found"
-  },
   "e-soft-it-soluitons|fullstack|l1": {
    "expires": "2026-12-09T01:02:52.070879+00:00",
    "looked_up": "2026-11-19T11:01:19+00:00",
@@ -8091,11 +8086,6 @@
   "elitesquad-ai|devops|l1": {
    "expires": "2026-11-30T04:41:19.479753+00:00",
    "looked_up": "2026-11-16T14:01:26+00:00",
-   "status": "not_found"
-  },
-  "elitesquad-ai|swe|l1": {
-   "expires": "2026-11-29T14:10:24.317054+00:00",
-   "looked_up": "2026-11-16T07:01:31+00:00",
    "status": "not_found"
   },
   "eloeloapp|mobile|l1": {
@@ -18909,8 +18899,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T16:37:02.498983+00:00",
-   "looked_up": "2026-11-29T14:01:24+00:00",
+   "expires": "2027-02-28T02:39:17.712992+00:00",
+   "looked_up": "2026-11-29T15:01:31+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -19413,11 +19403,6 @@
   "portage-point-partners|devops|l1": {
    "expires": "2026-12-01T07:33:21.403929+00:00",
    "looked_up": "2026-11-14T18:01:20+00:00",
-   "status": "not_found"
-  },
-  "portal26|swe|l1": {
-   "expires": "2026-11-29T14:21:56.654257+00:00",
-   "looked_up": "2026-11-17T20:01:25+00:00",
    "status": "not_found"
   },
   "positiwise|devops|l1": {
@@ -25032,11 +25017,6 @@
     }
    ],
    "status": "found"
-  },
-  "tirun-travel-marketing|swe|l1": {
-   "expires": "2026-11-29T14:48:38.159615+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
   },
   "tns|swe|l1": {
    "basis": "ctc",
