@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T04:15:46.680594+00:00",
-   "looked_up": "2026-11-29T22:01:25+00:00",
+   "expires": "2027-02-24T13:22:29.323213+00:00",
+   "looked_up": "2026-11-29T23:01:30+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -4001,11 +4001,6 @@
    ],
    "status": "found"
   },
-  "break-the-code-company|frontend|l1": {
-   "expires": "2026-11-29T22:53:05.908424+00:00",
-   "looked_up": "2026-11-11T01:01:23+00:00",
-   "status": "not_found"
-  },
   "brevo|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5277,11 +5272,6 @@
   "claranet-india|devops|l1": {
    "expires": "2026-12-07T20:19:21.981687+00:00",
    "looked_up": "2026-11-18T15:01:28+00:00",
-   "status": "not_found"
-  },
-  "clevertap|security|l1": {
-   "expires": "2026-11-29T22:53:41.297407+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
    "status": "not_found"
   },
   "clickhouseinc|fullstack|l1": {
@@ -13684,8 +13674,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T07:35:04.360421+00:00",
-   "looked_up": "2026-11-29T22:01:25+00:00",
+   "expires": "2027-03-05T20:21:47.214563+00:00",
+   "looked_up": "2026-11-29T23:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -18804,8 +18794,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T02:18:07.296525+00:00",
-   "looked_up": "2026-11-29T22:01:25+00:00",
+   "expires": "2027-02-25T23:19:20.263488+00:00",
+   "looked_up": "2026-11-29T23:01:30+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -22705,11 +22695,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "solidcam-india1|swe|l1": {
-   "expires": "2026-11-29T22:26:25.948435+00:00",
-   "looked_up": "2026-11-19T07:01:25+00:00",
-   "status": "not_found"
   },
   "solvative|data|l1": {
    "expires": "2026-12-04T05:08:05.475898+00:00",
