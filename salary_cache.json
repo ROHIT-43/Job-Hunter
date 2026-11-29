@@ -105,8 +105,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T17:52:20.450399+00:00",
-   "looked_up": "2026-11-29T05:01:19+00:00",
+   "expires": "2027-02-20T17:48:17.626326+00:00",
+   "looked_up": "2026-11-29T06:01:28+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T20:13:26.885964+00:00",
-   "looked_up": "2026-11-29T05:01:19+00:00",
+   "expires": "2027-02-25T16:02:46.769510+00:00",
+   "looked_up": "2026-11-29T06:01:28+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -1807,11 +1807,6 @@
   "anovia-inc|swe|l1": {
    "expires": "2026-12-08T03:14:04.937754+00:00",
    "looked_up": "2026-11-17T08:01:21+00:00",
-   "status": "not_found"
-  },
-  "anr-business-consulting|fullstack|l1": {
-   "expires": "2026-11-29T05:57:51.174229+00:00",
-   "looked_up": "2026-11-19T18:01:19+00:00",
    "status": "not_found"
   },
   "anr-business-consulting|mobile|l1": {
@@ -3391,8 +3386,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T14:55:52.719166+00:00",
-   "looked_up": "2026-11-29T05:01:19+00:00",
+   "expires": "2027-02-27T10:11:23.419236+00:00",
+   "looked_up": "2026-11-29T06:01:28+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -3988,11 +3983,6 @@
   "bp|devops|l1": {
    "expires": "2026-12-02T15:40:35.906363+00:00",
    "looked_up": "2026-11-17T12:01:31+00:00",
-   "status": "not_found"
-  },
-  "brace-infotech|devops|l1": {
-   "expires": "2026-11-29T05:27:22.236172+00:00",
-   "looked_up": "2026-11-16T07:01:31+00:00",
    "status": "not_found"
   },
   "bracketsagency|fullstack|l1": {
@@ -5645,8 +5635,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T17:34:29.328876+00:00",
-   "looked_up": "2026-11-29T05:01:19+00:00",
+   "expires": "2027-02-21T06:20:38.720601+00:00",
+   "looked_up": "2026-11-29T06:01:28+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -11757,11 +11747,6 @@
    ],
    "status": "found"
   },
-  "hirealpha|erp|l1": {
-   "expires": "2026-11-29T05:12:11.844848+00:00",
-   "looked_up": "2026-11-17T10:01:29+00:00",
-   "status": "not_found"
-  },
   "hireflexperts|frontend|l1": {
    "expires": "2026-12-12T10:00:50.792596+00:00",
    "looked_up": "2026-11-23T12:01:35+00:00",
@@ -15797,11 +15782,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "management-education-research-institute-meri-new-delhi|swe|l1": {
-   "expires": "2026-11-29T05:48:50.323994+00:00",
-   "looked_up": "2026-11-19T02:01:16+00:00",
-   "status": "not_found"
   },
   "manning-global-gmbh|devops|l1": {
    "basis": "posted",
@@ -24652,11 +24632,6 @@
    "status": "found",
    "year": 2020
   },
-  "tesco-technology|security|l1": {
-   "expires": "2026-11-29T05:16:54.579176+00:00",
-   "looked_up": "2026-11-13T10:01:23+00:00",
-   "status": "not_found"
-  },
   "tesco-technology|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -25683,11 +25658,6 @@
   "turium-ai|erp|l1": {
    "expires": "2026-12-10T00:06:10.401977+00:00",
    "looked_up": "2026-11-23T01:01:38+00:00",
-   "status": "not_found"
-  },
-  "turium-ai|fullstack|l1": {
-   "expires": "2026-11-29T05:53:06.898352+00:00",
-   "looked_up": "2026-11-13T07:01:23+00:00",
    "status": "not_found"
   },
   "turtil|fullstack|l1": {
