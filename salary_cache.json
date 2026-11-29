@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T12:44:02.413290+00:00",
-   "looked_up": "2026-11-29T12:01:29+00:00",
+   "expires": "2027-03-05T20:17:17.675022+00:00",
+   "looked_up": "2026-11-29T13:01:25+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -594,8 +594,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T16:57:46.544705+00:00",
-   "looked_up": "2026-11-29T12:01:29+00:00",
+   "expires": "2027-02-25T01:53:25.952067+00:00",
+   "looked_up": "2026-11-29T13:01:25+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -640,11 +640,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "advent-electronics-pte-ltd|swe|l1": {
-   "expires": "2026-11-29T12:11:15.421097+00:00",
-   "looked_up": "2026-11-12T07:01:24+00:00",
-   "status": "not_found"
   },
   "adzzat|fullstack|l1": {
    "expires": "2026-11-30T04:42:54.544086+00:00",
@@ -3376,8 +3371,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T20:28:32.883161+00:00",
-   "looked_up": "2026-11-29T12:01:29+00:00",
+   "expires": "2027-03-01T23:49:55.966320+00:00",
+   "looked_up": "2026-11-29T13:01:25+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -3919,11 +3914,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "bot-tech|erp|l1": {
-   "expires": "2026-11-29T12:51:04.019241+00:00",
-   "looked_up": "2026-11-18T08:01:17+00:00",
-   "status": "not_found"
   },
   "botsync|swe|l1": {
    "basis": "base",
@@ -16602,11 +16592,6 @@
    "looked_up": "2026-11-23T11:01:24+00:00",
    "status": "not_found"
   },
-  "mondelezinternational|swe|l1": {
-   "expires": "2026-11-29T12:59:39.929278+00:00",
-   "looked_up": "2026-11-18T12:01:21+00:00",
-   "status": "not_found"
-  },
   "monetunes|swe|l1": {
    "expires": "2026-12-01T11:56:26.274044+00:00",
    "looked_up": "2026-11-11T15:01:22+00:00",
@@ -18612,11 +18597,6 @@
    "status": "found",
    "year": 2025
   },
-  "orange-business|devops|l1": {
-   "expires": "2026-11-29T12:33:32.938778+00:00",
-   "looked_up": "2026-11-19T12:01:21+00:00",
-   "status": "not_found"
-  },
   "orange-business|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -18939,8 +18919,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T15:55:38.074837+00:00",
-   "looked_up": "2026-11-29T12:01:29+00:00",
+   "expires": "2027-02-27T14:09:39.743254+00:00",
+   "looked_up": "2026-11-29T13:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -21966,11 +21946,6 @@
    ],
    "status": "found"
   },
-  "sealed-air-corporation|data|l1": {
-   "expires": "2026-11-29T12:55:03.568342+00:00",
-   "looked_up": "2026-11-11T23:01:29+00:00",
-   "status": "not_found"
-  },
   "searchboxed|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -23096,11 +23071,6 @@
   "ssm-infotech-solutions-pvt--ltd-|swe|l1": {
    "expires": "2026-12-06T20:20:01.315357+00:00",
    "looked_up": "2026-11-18T06:01:19+00:00",
-   "status": "not_found"
-  },
-  "stafingo|erp|l1": {
-   "expires": "2026-11-29T12:58:41.355448+00:00",
-   "looked_up": "2026-11-19T07:01:25+00:00",
    "status": "not_found"
   },
   "stageworks-in|swe|l1": {
