@@ -105,8 +105,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T06:09:21.993625+00:00",
-   "looked_up": "2026-11-29T07:01:23+00:00",
+   "expires": "2027-03-04T12:55:21.090154+00:00",
+   "looked_up": "2026-11-29T08:01:46+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T14:16:43.898270+00:00",
-   "looked_up": "2026-11-29T07:01:23+00:00",
+   "expires": "2027-02-26T20:55:35.677547+00:00",
+   "looked_up": "2026-11-29T08:01:46+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3386,8 +3386,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T08:25:00.122501+00:00",
-   "looked_up": "2026-11-29T07:01:23+00:00",
+   "expires": "2027-02-26T15:26:11.039987+00:00",
+   "looked_up": "2026-11-29T08:01:46+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -4456,11 +4456,6 @@
     }
    ],
    "status": "found"
-  },
-  "capco|frontend|l1": {
-   "expires": "2026-11-29T07:57:56.778123+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
   },
   "capco|swe|l1": {
    "basis": "base",
@@ -6080,11 +6075,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "complest|fullstack|l1": {
-   "expires": "2026-11-29T07:18:12.772105+00:00",
-   "looked_up": "2026-11-15T16:01:19+00:00",
-   "status": "not_found"
   },
   "complest|swe|l1": {
    "expires": "2026-11-29T18:09:45.439087+00:00",
@@ -8146,11 +8136,6 @@
   "eloeloapp|mobile|l1": {
    "expires": "2026-12-07T06:28:49.147174+00:00",
    "looked_up": "2026-11-18T11:01:25+00:00",
-   "status": "not_found"
-  },
-  "emagine|erp|l1": {
-   "expires": "2026-11-29T07:45:49.697450+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
    "status": "not_found"
   },
   "emagine|swe|l1": {
