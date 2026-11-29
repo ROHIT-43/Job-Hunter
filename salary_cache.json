@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T03:33:42.774437+00:00",
-   "looked_up": "2026-11-29T11:01:21+00:00",
+   "expires": "2027-02-21T12:44:02.413290+00:00",
+   "looked_up": "2026-11-29T12:01:29+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -184,11 +184,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "aatmunn-ai|swe|l1": {
-   "expires": "2026-11-29T11:47:09.465405+00:00",
-   "looked_up": "2026-11-11T01:01:23+00:00",
-   "status": "not_found"
   },
   "abc-fitness|data|l2": {
    "basis": "posted",
@@ -599,8 +594,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T15:52:24.235207+00:00",
-   "looked_up": "2026-11-29T11:01:21+00:00",
+   "expires": "2027-02-24T16:57:46.544705+00:00",
+   "looked_up": "2026-11-29T12:01:29+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3381,8 +3376,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T06:14:26.097857+00:00",
-   "looked_up": "2026-11-29T11:01:21+00:00",
+   "expires": "2027-03-04T20:28:32.883161+00:00",
+   "looked_up": "2026-11-29T12:01:29+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -6488,11 +6483,6 @@
     }
    ],
    "status": "found"
-  },
-  "crossinghurdles|fullstack|l1": {
-   "expires": "2026-11-29T11:13:30.519409+00:00",
-   "looked_up": "2026-11-11T10:01:29+00:00",
-   "status": "not_found"
   },
   "crossinghurdles|mobile|l1": {
    "expires": "2026-12-09T13:52:56.341539+00:00",
@@ -13287,11 +13277,6 @@
    "status": "found",
    "year": 2025
   },
-  "insixti|fullstack|l1": {
-   "expires": "2026-11-29T11:42:43.134353+00:00",
-   "looked_up": "2026-11-11T11:01:40+00:00",
-   "status": "not_found"
-  },
   "inspire-automations-private-limited|swe|l1": {
    "expires": "2026-12-05T13:30:43.421249+00:00",
    "looked_up": "2026-11-19T18:01:19+00:00",
@@ -18950,6 +18935,20 @@
    ],
    "status": "found",
    "year": 2021
+  },
+  "paytoroast|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-02-27T15:55:38.074837+00:00",
+   "looked_up": "2026-11-29T12:01:29+00:00",
+   "max_lpa": 20.0,
+   "min_lpa": 20.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "payu|data|l1": {
    "basis": "ctc",
