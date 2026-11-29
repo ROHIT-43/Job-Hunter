@@ -105,8 +105,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T12:55:21.090154+00:00",
-   "looked_up": "2026-11-29T08:01:46+00:00",
+   "expires": "2027-03-03T04:09:37.015271+00:00",
+   "looked_up": "2026-11-29T08:46:34+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -604,8 +604,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T20:55:35.677547+00:00",
-   "looked_up": "2026-11-29T08:01:46+00:00",
+   "expires": "2027-03-06T01:33:37.411608+00:00",
+   "looked_up": "2026-11-29T08:46:34+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3386,8 +3386,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T15:26:11.039987+00:00",
-   "looked_up": "2026-11-29T08:01:46+00:00",
+   "expires": "2027-02-21T06:32:55.598192+00:00",
+   "looked_up": "2026-11-29T08:46:34+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -8185,11 +8185,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "emerson|erp|l1": {
-   "expires": "2026-11-29T08:05:17.336207+00:00",
-   "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
   },
   "emerson|swe|l1": {
    "basis": "ctc",
@@ -13971,11 +13966,6 @@
    "looked_up": "2026-11-19T09:01:21+00:00",
    "status": "not_found"
   },
-  "job-sphere-india|security|l1": {
-   "expires": "2026-11-29T08:32:00.554890+00:00",
-   "looked_up": "2026-11-19T22:01:35+00:00",
-   "status": "not_found"
-  },
   "job-sphere-india|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -18816,11 +18806,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "paisabazaar|data|l1": {
-   "expires": "2026-11-29T08:34:52.100089+00:00",
-   "looked_up": "2026-11-16T12:01:23+00:00",
-   "status": "not_found"
   },
   "pal.tech|data|l1": {
    "basis": "ctc",
