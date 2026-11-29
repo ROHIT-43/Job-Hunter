@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T15:34:31.031338+00:00",
-   "looked_up": "2026-11-29T17:01:31+00:00",
+   "expires": "2027-02-24T06:12:45.420882+00:00",
+   "looked_up": "2026-11-29T17:50:55+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -589,8 +589,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T06:56:09.583742+00:00",
-   "looked_up": "2026-11-29T17:01:31+00:00",
+   "expires": "2027-03-03T09:52:14.997584+00:00",
+   "looked_up": "2026-11-29T17:50:55+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -1518,11 +1518,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "american-express-global-business-travel|swe|l1": {
-   "expires": "2026-11-29T17:17:38.956641+00:00",
-   "looked_up": "2026-11-19T23:01:38+00:00",
-   "status": "not_found"
   },
   "american-express|devops|l2": {
    "basis": "ctc",
@@ -14259,11 +14254,6 @@
    "status": "found",
    "year": 2026
   },
-  "kaidoko|devops|l1": {
-   "expires": "2026-11-29T17:18:15.635364+00:00",
-   "looked_up": "2026-11-13T13:01:23+00:00",
-   "status": "not_found"
-  },
   "kainos|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -18879,8 +18869,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T11:12:46.801596+00:00",
-   "looked_up": "2026-11-29T17:01:31+00:00",
+   "expires": "2027-03-02T01:41:07.013701+00:00",
+   "looked_up": "2026-11-29T17:50:55+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
