@@ -100,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T03:56:01.993829+00:00",
-   "looked_up": "2026-11-29T20:01:21+00:00",
+   "expires": "2027-02-25T22:45:03.117735+00:00",
+   "looked_up": "2026-11-29T21:01:22+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -11201,11 +11201,6 @@
    "status": "found",
    "year": 2026
   },
-  "hclsoftware|erp|l1": {
-   "expires": "2026-11-29T20:17:40.739518+00:00",
-   "looked_up": "2026-11-20T08:01:18+00:00",
-   "status": "not_found"
-  },
   "hclsoftware|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13689,8 +13684,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T07:33:59.440892+00:00",
-   "looked_up": "2026-11-29T20:01:21+00:00",
+   "expires": "2027-02-28T05:08:40.499089+00:00",
+   "looked_up": "2026-11-29T21:01:22+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14228,11 +14223,6 @@
   "kaitongo-inc|data|l1": {
    "expires": "2026-12-05T15:38:46.678516+00:00",
    "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
-  },
-  "kaliper-tech|swe|l1": {
-   "expires": "2026-11-29T20:32:12.691519+00:00",
-   "looked_up": "2026-11-12T08:01:23+00:00",
    "status": "not_found"
   },
   "kannanware|erp|l1": {
@@ -18814,8 +18804,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T16:20:39.042558+00:00",
-   "looked_up": "2026-11-29T20:01:21+00:00",
+   "expires": "2027-03-01T08:15:39.696599+00:00",
+   "looked_up": "2026-11-29T21:01:22+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -19318,11 +19308,6 @@
   "portage-point-partners|devops|l1": {
    "expires": "2026-12-01T07:33:21.403929+00:00",
    "looked_up": "2026-11-14T18:01:20+00:00",
-   "status": "not_found"
-  },
-  "positiwise|devops|l1": {
-   "expires": "2026-11-29T20:34:52.845037+00:00",
-   "looked_up": "2026-11-19T10:01:15+00:00",
    "status": "not_found"
   },
   "postaresume|devops|l1": {
@@ -25776,11 +25761,6 @@
     }
    ],
    "status": "found"
-  },
-  "usefulbi-corporation|devops|l1": {
-   "expires": "2026-11-29T20:04:41.724924+00:00",
-   "looked_up": "2026-11-11T06:01:26+00:00",
-   "status": "not_found"
   },
   "ustglobal|data|l1": {
    "basis": "ctc",
