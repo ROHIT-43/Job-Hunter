@@ -1,10 +1,5 @@
 {
  "entries": {
-  "360technology-usa|swe|l1": {
-   "expires": "2026-11-29T09:34:17.335473+00:00",
-   "looked_up": "2026-11-13T07:01:23+00:00",
-   "status": "not_found"
-  },
   "3m|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -105,8 +100,8 @@
   "797th-llc|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-20T17:26:53.827202+00:00",
-   "looked_up": "2026-11-29T09:01:22+00:00",
+   "expires": "2027-03-02T00:53:53.492407+00:00",
+   "looked_up": "2026-11-29T10:01:22+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -604,8 +599,8 @@
   "aditya-birla-capital|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T09:04:32.766102+00:00",
-   "looked_up": "2026-11-29T09:01:22+00:00",
+   "expires": "2027-03-03T11:22:29.406805+00:00",
+   "looked_up": "2026-11-29T10:01:22+00:00",
    "max_lpa": 1.3,
    "min_lpa": 1.3,
    "sources": [
@@ -3386,8 +3381,8 @@
   "bhawaniestates|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T11:20:35.221168+00:00",
-   "looked_up": "2026-11-29T09:01:22+00:00",
+   "expires": "2027-03-03T20:15:27.276363+00:00",
+   "looked_up": "2026-11-29T10:01:22+00:00",
    "max_lpa": 4.2,
    "min_lpa": 3.6,
    "sources": [
@@ -3830,11 +3825,6 @@
   "boardapp|devops|l1": {
    "expires": "2026-12-04T07:50:46.639916+00:00",
    "looked_up": "2026-11-16T18:01:20+00:00",
-   "status": "not_found"
-  },
-  "boardapp|swe|l1": {
-   "expires": "2026-11-29T09:52:28.725612+00:00",
-   "looked_up": "2026-11-17T18:01:39+00:00",
    "status": "not_found"
   },
   "boeing|fullstack|l1": {
@@ -11676,11 +11666,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "highbrow-technology-inc|erp|l1": {
-   "expires": "2026-11-29T09:03:13.817402+00:00",
-   "looked_up": "2026-11-17T18:01:39+00:00",
-   "status": "not_found"
   },
   "highlevel|fullstack|l1": {
    "basis": "ctc",
@@ -23728,11 +23713,6 @@
   "talent-to-job|frontend|l1": {
    "expires": "2026-11-30T03:26:49.914647+00:00",
    "looked_up": "2026-11-13T06:01:22+00:00",
-   "status": "not_found"
-  },
-  "talent-to-job|fullstack|l1": {
-   "expires": "2026-11-29T09:47:13.436204+00:00",
-   "looked_up": "2026-11-13T07:57:00+00:00",
    "status": "not_found"
   },
   "talentgigs|devops|l1": {
