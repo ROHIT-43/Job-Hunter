@@ -2320,8 +2320,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T17:39:57.844753+00:00",
-   "looked_up": "2026-11-30T07:01:24+00:00",
+   "expires": "2027-02-28T17:52:46.491099+00:00",
+   "looked_up": "2026-11-30T08:01:23+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -2652,11 +2652,6 @@
    ],
    "status": "found"
   },
-  "atsmantra|data|l1": {
-   "expires": "2026-11-30T07:03:01.663493+00:00",
-   "looked_up": "2026-11-17T05:01:20+00:00",
-   "status": "not_found"
-  },
   "atsmantra|swe|l1": {
    "expires": "2026-12-12T23:30:17.937613+00:00",
    "looked_up": "2026-11-23T06:01:23+00:00",
@@ -2827,11 +2822,6 @@
   "avgamingstudios|swe|l1": {
    "expires": "2026-12-06T22:10:42.059664+00:00",
    "looked_up": "2026-11-20T10:01:15+00:00",
-   "status": "not_found"
-  },
-  "aviacaodeangola|frontend|l1": {
-   "expires": "2026-11-30T07:42:04.682154+00:00",
-   "looked_up": "2026-11-12T20:01:21+00:00",
    "status": "not_found"
   },
   "avisysservices|erp|l1": {
@@ -5549,8 +5539,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T17:48:31.485759+00:00",
-   "looked_up": "2026-11-29T07:01:23+00:00",
+   "expires": "2027-03-03T17:43:48.360319+00:00",
+   "looked_up": "2026-11-30T08:01:23+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -9412,11 +9402,6 @@
    "status": "found",
    "year": 2023
   },
-  "fiserv|devops|l1": {
-   "expires": "2026-11-30T07:48:10.626665+00:00",
-   "looked_up": "2026-11-11T11:01:40+00:00",
-   "status": "not_found"
-  },
   "fis|data|l2": {
    "basis": "base",
    "confidence": "low",
@@ -9536,11 +9521,6 @@
     }
    ],
    "status": "found"
-  },
-  "flat-ride-engineering|swe|l1": {
-   "expires": "2026-11-30T07:05:40.186192+00:00",
-   "looked_up": "2026-11-10T09:01:24+00:00",
-   "status": "not_found"
   },
   "flexera|swe|l1": {
    "basis": "ctc",
@@ -10030,11 +10010,6 @@
   "geektrust|data|l1": {
    "expires": "2026-11-30T23:23:55.195191+00:00",
    "looked_up": "2026-11-17T07:01:21+00:00",
-   "status": "not_found"
-  },
-  "gemba-concepts|devops|l1": {
-   "expires": "2026-11-30T07:29:13.139065+00:00",
-   "looked_up": "2026-11-20T17:01:23+00:00",
    "status": "not_found"
   },
   "geminatesolutions|fullstack|l1": {
@@ -12013,8 +11988,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T13:38:04.576147+00:00",
-   "looked_up": "2026-11-30T07:01:24+00:00",
+   "expires": "2027-03-05T04:53:56.544508+00:00",
+   "looked_up": "2026-11-30T08:01:23+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13613,8 +13588,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T02:29:38.515479+00:00",
-   "looked_up": "2026-11-30T07:01:24+00:00",
+   "expires": "2027-02-22T15:03:52.542731+00:00",
+   "looked_up": "2026-11-30T08:01:23+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -13908,11 +13883,6 @@
     }
    ],
    "status": "found"
-  },
-  "joinsaarthi|devops|l1": {
-   "expires": "2026-11-30T07:22:51.791807+00:00",
-   "looked_up": "2026-11-17T05:01:20+00:00",
-   "status": "not_found"
   },
   "joinsaarthi|swe|l1": {
    "basis": "ctc",
@@ -16887,11 +16857,6 @@
    "looked_up": "2026-11-21T00:01:21+00:00",
    "status": "not_found"
   },
-  "nam-info-inc|data|l1": {
-   "expires": "2026-11-30T07:47:05.533546+00:00",
-   "looked_up": "2026-11-20T06:01:21+00:00",
-   "status": "not_found"
-  },
   "naresh-i-technologies|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -18728,8 +18693,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T05:21:35.425602+00:00",
-   "looked_up": "2026-11-30T07:01:24+00:00",
+   "expires": "2027-02-22T02:41:43.746337+00:00",
+   "looked_up": "2026-11-30T08:01:23+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -21642,11 +21607,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "scigon|security|l1": {
-   "expires": "2026-11-30T07:25:41.573630+00:00",
-   "looked_up": "2026-11-17T21:01:22+00:00",
-   "status": "not_found"
   },
   "sciplaygames|swe|l1": {
    "basis": "base",
@@ -25301,8 +25261,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T08:09:28.668285+00:00",
-   "looked_up": "2026-11-30T07:01:24+00:00",
+   "expires": "2027-02-25T06:03:34.796031+00:00",
+   "looked_up": "2026-11-30T08:01:23+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
