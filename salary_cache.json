@@ -149,11 +149,6 @@
    "looked_up": "2026-11-20T14:01:25+00:00",
    "status": "not_found"
   },
-  "9sprints|data|l1": {
-   "expires": "2026-11-30T11:27:15.789446+00:00",
-   "looked_up": "2026-11-12T08:01:23+00:00",
-   "status": "not_found"
-  },
   "aaaglobal|swe|l1": {
    "expires": "2026-12-01T21:35:55.989749+00:00",
    "looked_up": "2026-11-19T09:01:21+00:00",
@@ -2315,8 +2310,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T16:59:12.272024+00:00",
-   "looked_up": "2026-11-30T11:01:34+00:00",
+   "expires": "2027-03-04T14:42:48.520530+00:00",
+   "looked_up": "2026-11-30T12:01:36+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -4997,11 +4992,6 @@
    "status": "found",
    "year": 2026
   },
-  "cgi|mobile|l1": {
-   "expires": "2026-11-30T11:24:07.409268+00:00",
-   "looked_up": "2026-11-18T17:01:21+00:00",
-   "status": "not_found"
-  },
   "cgi|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -5236,11 +5226,6 @@
   "claranet-india|devops|l1": {
    "expires": "2026-12-07T20:19:21.981687+00:00",
    "looked_up": "2026-11-18T15:01:28+00:00",
-   "status": "not_found"
-  },
-  "clickhouseinc|fullstack|l1": {
-   "expires": "2026-11-30T11:18:55.167807+00:00",
-   "looked_up": "2026-11-10T07:01:26+00:00",
    "status": "not_found"
   },
   "clinisys|swe|l1": {
@@ -5529,8 +5514,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T18:27:05.955621+00:00",
-   "looked_up": "2026-11-30T11:01:34+00:00",
+   "expires": "2027-02-26T21:58:44.376442+00:00",
+   "looked_up": "2026-11-30T12:01:36+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -6149,11 +6134,6 @@
   "continental-industry|swe|l1": {
    "expires": "2026-12-07T18:01:02.198623+00:00",
    "looked_up": "2026-11-23T05:01:20+00:00",
-   "status": "not_found"
-  },
-  "contrast-capital-management|fullstack|l1": {
-   "expires": "2026-11-30T11:13:31.662643+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
    "status": "not_found"
   },
   "convegenius|data|l1": {
@@ -7940,11 +7920,6 @@
   "edurun-virtuoso-pvt-ltd|devops|l1": {
    "expires": "2026-12-12T19:58:44.230611+00:00",
    "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
-  },
-  "edurun-virtuoso-pvt-ltd|erp|l1": {
-   "expires": "2026-11-30T11:25:06.344467+00:00",
-   "looked_up": "2026-11-10T09:01:24+00:00",
    "status": "not_found"
   },
   "effulgent-inc|fullstack|l1": {
@@ -11624,11 +11599,6 @@
    "looked_up": "2026-11-16T14:01:26+00:00",
    "status": "not_found"
   },
-  "homiebytes|mobile|l1": {
-   "expires": "2026-11-30T11:28:52.695191+00:00",
-   "looked_up": "2026-11-20T21:01:17+00:00",
-   "status": "not_found"
-  },
   "honeywell-aerospace|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -11968,8 +11938,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T09:02:58.568277+00:00",
-   "looked_up": "2026-11-30T11:01:34+00:00",
+   "expires": "2027-02-28T07:52:52.990016+00:00",
+   "looked_up": "2026-11-30T12:01:36+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13568,8 +13538,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T12:29:18.829232+00:00",
-   "looked_up": "2026-11-30T11:01:34+00:00",
+   "expires": "2027-03-03T21:10:56.330947+00:00",
+   "looked_up": "2026-11-30T12:01:36+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -22216,11 +22186,6 @@
    ],
    "status": "found"
   },
-  "skillsncr|fullstack|l1": {
-   "expires": "2026-11-30T11:19:41.379629+00:00",
-   "looked_up": "2026-11-17T16:01:28+00:00",
-   "status": "not_found"
-  },
   "skoollagejobs|frontend|l1": {
    "expires": "2026-12-02T20:44:25.494424+00:00",
    "looked_up": "2026-11-14T07:01:19+00:00",
@@ -25216,8 +25181,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T17:08:29.281115+00:00",
-   "looked_up": "2026-11-30T11:01:34+00:00",
+   "expires": "2027-02-28T21:39:21.491275+00:00",
+   "looked_up": "2026-11-30T12:01:36+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
