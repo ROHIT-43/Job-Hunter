@@ -839,11 +839,6 @@
    "looked_up": "2026-11-20T17:01:23+00:00",
    "status": "not_found"
   },
-  "air-arabia|devops|l1": {
-   "expires": "2026-11-30T12:37:40.978792+00:00",
-   "looked_up": "2026-11-19T19:01:18+00:00",
-   "status": "not_found"
-  },
   "air-arabia|mobile|l1": {
    "expires": "2026-12-10T16:42:26.222549+00:00",
    "looked_up": "2026-11-20T18:01:29+00:00",
@@ -1100,11 +1095,6 @@
   "allicabank|security|l1": {
    "expires": "2026-12-05T00:27:40.297078+00:00",
    "looked_up": "2026-11-18T20:01:24+00:00",
-   "status": "not_found"
-  },
-  "allimetech|swe|l1": {
-   "expires": "2026-11-30T12:47:35.417824+00:00",
-   "looked_up": "2026-11-20T17:01:23+00:00",
    "status": "not_found"
   },
   "allstateindia|swe|l1": {
@@ -2310,8 +2300,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T14:42:48.520530+00:00",
-   "looked_up": "2026-11-30T12:01:36+00:00",
+   "expires": "2027-03-04T18:34:02.145100+00:00",
+   "looked_up": "2026-11-30T13:01:30+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5514,8 +5504,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T21:58:44.376442+00:00",
-   "looked_up": "2026-11-30T12:01:36+00:00",
+   "expires": "2027-02-25T01:02:11.936740+00:00",
+   "looked_up": "2026-11-30T13:01:30+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -11938,8 +11928,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T07:52:52.990016+00:00",
-   "looked_up": "2026-11-30T12:01:36+00:00",
+   "expires": "2027-02-28T14:24:43.391551+00:00",
+   "looked_up": "2026-11-30T13:01:30+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13538,8 +13528,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T21:10:56.330947+00:00",
-   "looked_up": "2026-11-30T12:01:36+00:00",
+   "expires": "2027-02-22T16:18:55.043802+00:00",
+   "looked_up": "2026-11-30T13:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -20518,11 +20508,6 @@
    "status": "found",
    "year": null
   },
-  "redseal-co|swe|l2": {
-   "expires": "2026-11-30T12:02:51.968521+00:00",
-   "looked_up": "2026-11-18T06:01:19+00:00",
-   "status": "not_found"
-  },
   "referral-by-nk|swe|l1": {
    "expires": "2026-12-10T23:58:55.950972+00:00",
    "looked_up": "2026-11-21T13:01:20+00:00",
@@ -25181,8 +25166,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T21:39:21.491275+00:00",
-   "looked_up": "2026-11-30T12:01:36+00:00",
+   "expires": "2027-03-03T10:24:09.047848+00:00",
+   "looked_up": "2026-11-30T13:01:30+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -25515,11 +25500,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "urva-ai|swe|l1": {
-   "expires": "2026-11-30T12:36:11.801461+00:00",
-   "looked_up": "2026-11-15T16:01:19+00:00",
-   "status": "not_found"
   },
   "usdcllc|swe|l1": {
    "basis": "posted",
