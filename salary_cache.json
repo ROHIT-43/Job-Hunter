@@ -2295,8 +2295,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T00:02:55.725809+00:00",
-   "looked_up": "2026-11-30T20:01:35+00:00",
+   "expires": "2027-03-02T20:25:12.822697+00:00",
+   "looked_up": "2026-11-30T21:01:24+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5479,8 +5479,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T00:49:33.368564+00:00",
-   "looked_up": "2026-11-30T20:01:35+00:00",
+   "expires": "2027-03-03T23:27:18.520264+00:00",
+   "looked_up": "2026-11-30T21:01:24+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -11878,8 +11878,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T17:07:24.201772+00:00",
-   "looked_up": "2026-11-30T20:01:35+00:00",
+   "expires": "2027-02-28T08:04:09.865341+00:00",
+   "looked_up": "2026-11-30T21:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13734,11 +13734,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "johnson-controls|swe|l3": {
-   "expires": "2026-11-30T21:00:13.155553+00:00",
-   "looked_up": "2026-11-18T09:01:19+00:00",
-   "status": "not_found"
   },
   "joinanyscale|swe|l1": {
    "expires": "2026-12-07T11:52:49.729496+00:00",
@@ -20968,6 +20963,20 @@
    "status": "found",
    "year": 2026
   },
+  "safeaiglobal|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-02-26T17:05:10.913833+00:00",
+   "looked_up": "2026-11-30T21:01:24+00:00",
+   "max_lpa": 45.0,
+   "min_lpa": 36.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "saffiretech|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -21773,11 +21782,6 @@
     }
    ],
    "status": "found"
-  },
-  "shodh-ai|swe|l1": {
-   "expires": "2026-11-30T20:51:41.534876+00:00",
-   "looked_up": "2026-11-13T09:01:24+00:00",
-   "status": "not_found"
   },
   "shoghi-communication|swe|l1": {
    "expires": "2026-12-01T04:14:12.387727+00:00",
@@ -25041,8 +25045,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T08:05:25.258612+00:00",
-   "looked_up": "2026-11-30T20:01:35+00:00",
+   "expires": "2027-02-25T23:43:14.768236+00:00",
+   "looked_up": "2026-11-30T21:01:24+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
