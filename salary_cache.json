@@ -2320,8 +2320,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T08:21:07.290702+00:00",
-   "looked_up": "2026-11-30T09:01:45+00:00",
+   "expires": "2027-03-05T16:11:48.755685+00:00",
+   "looked_up": "2026-11-30T10:01:25+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5023,11 +5023,6 @@
    "status": "found",
    "year": 2026
   },
-  "cgtsolutions|devops|l1": {
-   "expires": "2026-11-30T09:24:42.835054+00:00",
-   "looked_up": "2026-11-13T06:01:22+00:00",
-   "status": "not_found"
-  },
   "cgtsolutions|security|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -5539,8 +5534,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T20:25:14.402237+00:00",
-   "looked_up": "2026-11-30T09:01:45+00:00",
+   "expires": "2027-02-22T21:07:26.223637+00:00",
+   "looked_up": "2026-11-30T10:01:25+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7661,11 +7656,6 @@
   "dp-jewellers|frontend|l1": {
    "expires": "2026-12-06T15:24:29.102670+00:00",
    "looked_up": "2026-11-21T14:01:22+00:00",
-   "status": "not_found"
-  },
-  "dripcapital|swe|l1": {
-   "expires": "2026-11-30T09:33:31.782883+00:00",
-   "looked_up": "2026-11-22T14:01:24+00:00",
    "status": "not_found"
   },
   "drishticon|swe|l1": {
@@ -11546,11 +11536,6 @@
    "looked_up": "2026-11-18T06:01:19+00:00",
    "status": "not_found"
   },
-  "hirojet|data|l1": {
-   "expires": "2026-11-30T09:35:00.215867+00:00",
-   "looked_up": "2026-11-18T07:01:34+00:00",
-   "status": "not_found"
-  },
   "hirojet|swe|l1": {
    "expires": "2026-12-06T11:35:36.938079+00:00",
    "looked_up": "2026-11-22T18:01:23+00:00",
@@ -11988,8 +11973,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T08:32:29.432853+00:00",
-   "looked_up": "2026-11-30T09:01:45+00:00",
+   "expires": "2027-02-26T04:28:25.997051+00:00",
+   "looked_up": "2026-11-30T10:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13588,8 +13573,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T02:30:20.670551+00:00",
-   "looked_up": "2026-11-30T09:01:45+00:00",
+   "expires": "2027-02-26T17:36:33.468684+00:00",
+   "looked_up": "2026-11-30T10:01:25+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14952,11 +14937,6 @@
     }
    ],
    "status": "found"
-  },
-  "locus-sh|swe|l2": {
-   "expires": "2026-11-30T09:09:34.333541+00:00",
-   "looked_up": "2026-11-12T08:01:23+00:00",
-   "status": "not_found"
   },
   "logitech|data|l1": {
    "basis": "ctc",
@@ -18693,8 +18673,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T04:49:11.480623+00:00",
-   "looked_up": "2026-11-30T09:01:45+00:00",
+   "expires": "2027-02-23T23:32:12.913851+00:00",
+   "looked_up": "2026-11-30T10:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -25256,8 +25236,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T01:05:53.598891+00:00",
-   "looked_up": "2026-11-30T09:01:45+00:00",
+   "expires": "2027-03-05T23:56:18.070370+00:00",
+   "looked_up": "2026-11-30T10:01:25+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -25275,11 +25255,6 @@
   "tussle-digital|fullstack|l1": {
    "expires": "2026-12-02T15:45:57.247702+00:00",
    "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
-  },
-  "tvh|devops|l1": {
-   "expires": "2026-11-30T09:20:59.648222+00:00",
-   "looked_up": "2026-11-13T11:01:24+00:00",
    "status": "not_found"
   },
   "tyson-foods|data|l1": {
