@@ -2320,8 +2320,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T14:50:34.613685+00:00",
-   "looked_up": "2026-11-30T06:01:26+00:00",
+   "expires": "2027-02-26T17:39:57.844753+00:00",
+   "looked_up": "2026-11-30T07:01:24+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -11957,11 +11957,6 @@
    "looked_up": "2026-11-18T19:01:17+00:00",
    "status": "not_found"
   },
-  "huntingcubeai|swe|l1": {
-   "expires": "2026-11-30T06:46:00.951121+00:00",
-   "looked_up": "2026-11-13T03:01:20+00:00",
-   "status": "not_found"
-  },
   "huntingcubeai|swe|l2": {
    "expires": "2026-11-30T21:14:31.382368+00:00",
    "looked_up": "2026-11-17T07:01:21+00:00",
@@ -12018,8 +12013,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T10:51:23.397319+00:00",
-   "looked_up": "2026-11-30T06:01:26+00:00",
+   "expires": "2027-03-02T13:38:04.576147+00:00",
+   "looked_up": "2026-11-30T07:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13618,8 +13613,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T13:42:44.278639+00:00",
-   "looked_up": "2026-11-30T06:01:26+00:00",
+   "expires": "2027-03-01T02:29:38.515479+00:00",
+   "looked_up": "2026-11-30T07:01:24+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -18733,8 +18728,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T12:12:01.178944+00:00",
-   "looked_up": "2026-11-30T06:01:26+00:00",
+   "expires": "2027-03-04T05:21:35.425602+00:00",
+   "looked_up": "2026-11-30T07:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -18974,11 +18969,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "person-centred-software|swe|l1": {
-   "expires": "2026-11-30T06:59:34.633126+00:00",
-   "looked_up": "2026-11-16T12:01:23+00:00",
-   "status": "not_found"
   },
   "phenomai|swe|l2": {
    "basis": "ctc",
@@ -19992,11 +19982,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "qualitrol|swe|l1": {
-   "expires": "2026-11-30T06:02:46.915615+00:00",
-   "looked_up": "2026-11-22T12:01:19+00:00",
-   "status": "not_found"
   },
   "qualys|security|l1": {
    "basis": "base",
@@ -25312,6 +25297,20 @@
    "expires": "2026-12-10T00:06:10.401977+00:00",
    "looked_up": "2026-11-23T01:01:38+00:00",
    "status": "not_found"
+  },
+  "turnix|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-02-22T08:09:28.668285+00:00",
+   "looked_up": "2026-11-30T07:01:24+00:00",
+   "max_lpa": 3.0,
+   "min_lpa": 3.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "turtil|fullstack|l1": {
    "expires": "2026-12-08T01:41:54.509442+00:00",
