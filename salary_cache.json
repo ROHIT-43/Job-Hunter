@@ -3202,11 +3202,6 @@
    "looked_up": "2026-11-19T11:01:19+00:00",
    "status": "not_found"
   },
-  "batteryflow|swe|l1": {
-   "expires": "2026-11-30T02:47:48.381731+00:00",
-   "looked_up": "2026-11-20T08:01:18+00:00",
-   "status": "not_found"
-  },
   "bayone-solutions|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5279,11 +5274,6 @@
    "looked_up": "2026-11-10T07:01:26+00:00",
    "status": "not_found"
   },
-  "clinfocus|swe|l1": {
-   "expires": "2026-11-30T02:26:04.330528+00:00",
-   "looked_up": "2026-11-09T12:01:22+00:00",
-   "status": "not_found"
-  },
   "clinisys|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5684,11 +5674,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "cognidrive-technologies|swe|l1": {
-   "expires": "2026-11-30T03:00:05.842160+00:00",
-   "looked_up": "2026-11-20T22:01:16+00:00",
-   "status": "not_found"
   },
   "cognitedata|swe|l1": {
    "expires": "2026-12-01T21:31:50.909599+00:00",
@@ -13659,8 +13644,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T18:08:56.955495+00:00",
-   "looked_up": "2026-11-30T02:01:26+00:00",
+   "expires": "2027-02-21T03:58:26.733549+00:00",
+   "looked_up": "2026-11-30T03:01:19+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -18774,8 +18759,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T22:12:28.839777+00:00",
-   "looked_up": "2026-11-30T02:01:26+00:00",
+   "expires": "2027-02-28T06:14:24.782165+00:00",
+   "looked_up": "2026-11-30T03:01:19+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -23157,11 +23142,6 @@
    "status": "found",
    "year": 2026
   },
-  "sunamy-ai|fullstack|l1": {
-   "expires": "2026-11-30T02:32:41.757326+00:00",
-   "looked_up": "2026-11-10T10:01:20+00:00",
-   "status": "not_found"
-  },
   "sunkingglobal|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -26599,11 +26579,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "vois|security|l1": {
-   "expires": "2026-11-30T02:18:49.503175+00:00",
-   "looked_up": "2026-11-17T18:01:39+00:00",
-   "status": "not_found"
   },
   "vois|swe|l1": {
    "basis": "base",
