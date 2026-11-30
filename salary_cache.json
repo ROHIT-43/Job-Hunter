@@ -2295,8 +2295,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T20:25:12.822697+00:00",
-   "looked_up": "2026-11-30T21:01:24+00:00",
+   "expires": "2027-02-26T00:05:32.299279+00:00",
+   "looked_up": "2026-11-30T22:01:24+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5479,8 +5479,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T23:27:18.520264+00:00",
-   "looked_up": "2026-11-30T21:01:24+00:00",
+   "expires": "2027-02-24T01:12:29.648183+00:00",
+   "looked_up": "2026-11-30T22:01:24+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -11822,11 +11822,6 @@
    "looked_up": "2026-11-18T19:01:17+00:00",
    "status": "not_found"
   },
-  "huntingcubeai|swe|l2": {
-   "expires": "2026-11-30T21:14:31.382368+00:00",
-   "looked_up": "2026-11-17T07:01:21+00:00",
-   "status": "not_found"
-  },
   "huronconsulting|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -11878,8 +11873,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T08:04:09.865341+00:00",
-   "looked_up": "2026-11-30T21:01:24+00:00",
+   "expires": "2027-03-02T18:20:48.228609+00:00",
+   "looked_up": "2026-11-30T22:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -19810,11 +19805,6 @@
    "status": "found",
    "year": 2022
   },
-  "quantanova-technologies-llp|swe|l1": {
-   "expires": "2026-11-30T21:23:19.359530+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
-  },
   "quanteon-solutions|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20966,8 +20956,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T17:05:10.913833+00:00",
-   "looked_up": "2026-11-30T21:01:24+00:00",
+   "expires": "2027-03-06T01:15:35.495806+00:00",
+   "looked_up": "2026-11-30T22:01:24+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -25045,8 +25035,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T23:43:14.768236+00:00",
-   "looked_up": "2026-11-30T21:01:24+00:00",
+   "expires": "2027-02-24T21:27:38.691892+00:00",
+   "looked_up": "2026-11-30T22:01:24+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
