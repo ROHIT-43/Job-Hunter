@@ -565,11 +565,6 @@
    "status": "found",
    "year": 2026
   },
-  "adhiyamaan-college-of-education-hosur|swe|l1": {
-   "expires": "2026-11-30T03:15:36.540339+00:00",
-   "looked_up": "2026-11-11T16:01:21+00:00",
-   "status": "not_found"
-  },
   "aditiconsulting|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13644,8 +13639,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T03:58:26.733549+00:00",
-   "looked_up": "2026-11-30T03:01:19+00:00",
+   "expires": "2027-02-21T11:57:07.746445+00:00",
+   "looked_up": "2026-11-30T04:01:25+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -18759,8 +18754,8 @@
   "paytoroast|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T06:14:24.782165+00:00",
-   "looked_up": "2026-11-30T03:01:19+00:00",
+   "expires": "2027-02-24T15:02:34.692043+00:00",
+   "looked_up": "2026-11-30T04:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -23479,11 +23474,6 @@
    "looked_up": "2026-11-16T07:01:31+00:00",
    "status": "not_found"
   },
-  "talent-to-job|frontend|l1": {
-   "expires": "2026-11-30T03:26:49.914647+00:00",
-   "looked_up": "2026-11-13T06:01:22+00:00",
-   "status": "not_found"
-  },
   "talentgigs|devops|l1": {
    "expires": "2026-12-02T10:18:51.833134+00:00",
    "looked_up": "2026-11-20T12:01:22+00:00",
@@ -26030,11 +26020,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "valuelabs|fullstack|l1": {
-   "expires": "2026-11-30T03:19:10.902394+00:00",
-   "looked_up": "2026-11-16T12:01:23+00:00",
-   "status": "not_found"
   },
   "valuelabs|swe|l1": {
    "basis": "ctc",
