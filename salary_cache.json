@@ -2300,8 +2300,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T20:47:22.674527+00:00",
-   "looked_up": "2026-11-30T14:01:53+00:00",
+   "expires": "2027-02-27T10:29:12.256150+00:00",
+   "looked_up": "2026-11-30T15:01:30+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5504,8 +5504,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T04:34:03.892762+00:00",
-   "looked_up": "2026-11-30T14:01:53+00:00",
+   "expires": "2027-02-22T00:58:50.947604+00:00",
+   "looked_up": "2026-11-30T15:01:30+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -11245,11 +11245,6 @@
    ],
    "status": "found"
   },
-  "helloparent|swe|l3": {
-   "expires": "2026-11-30T14:25:29.666852+00:00",
-   "looked_up": "2026-11-16T08:06:20+00:00",
-   "status": "not_found"
-  },
   "helpshift|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -11923,8 +11918,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T12:30:52.827437+00:00",
-   "looked_up": "2026-11-30T14:01:53+00:00",
+   "expires": "2027-02-24T17:43:25.209529+00:00",
+   "looked_up": "2026-11-30T15:01:30+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13518,8 +13513,8 @@
   "jansoftglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T05:47:38.829194+00:00",
-   "looked_up": "2026-11-30T14:01:53+00:00",
+   "expires": "2027-03-01T22:31:29.644588+00:00",
+   "looked_up": "2026-11-30T15:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 2.4,
    "sources": [
@@ -25131,8 +25126,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T00:27:43.480294+00:00",
-   "looked_up": "2026-11-30T14:01:53+00:00",
+   "expires": "2027-03-07T13:44:50.930387+00:00",
+   "looked_up": "2026-11-30T15:01:30+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -27401,11 +27396,6 @@
   "youpackwelyft|swe|l1": {
    "expires": "2026-12-02T09:36:32.126177+00:00",
    "looked_up": "2026-11-15T11:01:21+00:00",
-   "status": "not_found"
-  },
-  "youstable|fullstack|l1": {
-   "expires": "2026-11-30T14:55:04.536781+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
    "status": "not_found"
   },
   "yulu|data|l1": {
