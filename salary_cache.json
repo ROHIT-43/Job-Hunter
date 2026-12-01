@@ -1137,11 +1137,6 @@
    "status": "found",
    "year": 2025
   },
-  "alphacom-systems-and-solutions-private-limited|data|l1": {
-   "expires": "2026-12-01T05:49:00.108595+00:00",
-   "looked_up": "2026-11-11T05:01:21+00:00",
-   "status": "not_found"
-  },
   "alphadelving|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -4205,11 +4200,6 @@
    "looked_up": "2026-11-16T07:01:31+00:00",
    "status": "not_found"
   },
-  "buxton-consulting|erp|l1": {
-   "expires": "2026-12-01T05:28:29.485872+00:00",
-   "looked_up": "2026-11-18T10:01:16+00:00",
-   "status": "not_found"
-  },
   "bytebeam|swe|l1": {
    "expires": "2026-12-05T02:11:55.362112+00:00",
    "looked_up": "2026-11-19T12:01:21+00:00",
@@ -5444,8 +5434,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T18:47:00.074938+00:00",
-   "looked_up": "2026-12-01T05:01:22+00:00",
+   "expires": "2027-03-07T08:07:59.473005+00:00",
+   "looked_up": "2026-12-01T06:01:23+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7974,11 +7964,6 @@
     }
    ],
    "status": "found"
-  },
-  "engel-global|erp|l1": {
-   "expires": "2026-12-01T05:04:49.736826+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
-   "status": "not_found"
   },
   "englishyaari|swe|l1": {
    "basis": "posted",
@@ -11747,11 +11732,6 @@
    "looked_up": "2026-11-14T19:01:17+00:00",
    "status": "not_found"
   },
-  "huntingcubeai|fullstack|l2": {
-   "expires": "2026-12-01T05:56:10.622167+00:00",
-   "looked_up": "2026-11-18T19:01:17+00:00",
-   "status": "not_found"
-  },
   "huronconsulting|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -14979,11 +14959,6 @@
    "status": "found",
    "year": 2025
   },
-  "lumibyte-ai|fullstack|l1": {
-   "expires": "2026-12-01T05:48:03.287464+00:00",
-   "looked_up": "2026-11-12T06:01:20+00:00",
-   "status": "not_found"
-  },
   "luminoguru|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -16014,11 +15989,6 @@
   },
   "minfy|security|l1": {
    "expires": "2026-12-01T09:25:49.338349+00:00",
-   "looked_up": "2026-11-13T13:01:23+00:00",
-   "status": "not_found"
-  },
-  "minimed-diabetes|data|l1": {
-   "expires": "2026-12-01T05:22:37.531696+00:00",
    "looked_up": "2026-11-13T13:01:23+00:00",
    "status": "not_found"
   },
@@ -18184,11 +18154,6 @@
     }
    ],
    "status": "found"
-  },
-  "osf-digital|erp|l1": {
-   "expires": "2026-12-01T05:22:13.552630+00:00",
-   "looked_up": "2026-11-16T14:01:26+00:00",
-   "status": "not_found"
   },
   "osf-digital|swe|l1": {
    "basis": "ctc",
@@ -20868,11 +20833,25 @@
    "status": "found",
    "year": 2026
   },
+  "safeaiglobal|devops|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-02T04:46:56.225751+00:00",
+   "looked_up": "2026-12-01T06:01:23+00:00",
+   "max_lpa": 45.0,
+   "min_lpa": 36.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T16:24:36.990529+00:00",
-   "looked_up": "2026-12-01T05:01:22+00:00",
+   "expires": "2027-02-28T03:49:22.791530+00:00",
+   "looked_up": "2026-12-01T06:01:23+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -24920,8 +24899,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T23:54:41.752330+00:00",
-   "looked_up": "2026-12-01T05:01:22+00:00",
+   "expires": "2027-02-27T03:30:17.591182+00:00",
+   "looked_up": "2026-12-01T06:01:23+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
