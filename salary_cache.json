@@ -744,11 +744,6 @@
    "status": "found",
    "year": 2025
   },
-  "ailogic-neural-network-pvt-ltd|swe|l1": {
-   "expires": "2026-12-01T16:51:14.142200+00:00",
-   "looked_up": "2026-11-16T06:01:18+00:00",
-   "status": "not_found"
-  },
   "aimleap|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8772,8 +8767,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T18:17:28.433819+00:00",
-   "looked_up": "2026-12-01T16:01:22+00:00",
+   "expires": "2027-03-05T21:35:45.556559+00:00",
+   "looked_up": "2026-12-01T17:01:31+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -11662,11 +11657,6 @@
    "looked_up": "2026-11-14T11:01:22+00:00",
    "status": "not_found"
   },
-  "huntingcubeai|frontend|l1": {
-   "expires": "2026-12-01T16:14:28.489014+00:00",
-   "looked_up": "2026-11-14T19:01:17+00:00",
-   "status": "not_found"
-  },
   "huronconsulting|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -14296,8 +14286,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T11:28:45.084237+00:00",
-   "looked_up": "2026-12-01T16:01:22+00:00",
+   "expires": "2027-02-26T02:39:51.506864+00:00",
+   "looked_up": "2026-12-01T17:01:31+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -17303,11 +17293,6 @@
    "looked_up": "2026-11-18T13:57:48+00:00",
    "status": "not_found"
   },
-  "ntt-data-business-solutions|swe|l1": {
-   "expires": "2026-12-01T16:46:30.057958+00:00",
-   "looked_up": "2026-11-18T12:01:21+00:00",
-   "status": "not_found"
-  },
   "ntt-data-inc|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -18676,11 +18661,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "phu-my-3-bot-power-company|frontend|l1": {
-   "expires": "2026-12-01T16:54:52.741161+00:00",
-   "looked_up": "2026-11-11T14:01:27+00:00",
-   "status": "not_found"
   },
   "pioneer-machines-&amp;-automation-pvt.-ltd.|swe|l1": {
    "expires": "2026-12-03T23:49:24.184601+00:00",
@@ -20700,8 +20680,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T22:42:46.753047+00:00",
-   "looked_up": "2026-12-01T16:01:22+00:00",
+   "expires": "2027-02-26T12:05:20.972591+00:00",
+   "looked_up": "2026-12-01T17:01:31+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20714,8 +20694,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T21:16:06.467277+00:00",
-   "looked_up": "2026-12-01T16:01:22+00:00",
+   "expires": "2027-02-28T23:19:27.318327+00:00",
+   "looked_up": "2026-12-01T17:01:31+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -26312,11 +26292,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "webboostsolutions|frontend|l1": {
-   "expires": "2026-12-01T16:51:57.983439+00:00",
-   "looked_up": "2026-11-14T07:01:19+00:00",
-   "status": "not_found"
   },
   "webindia-inc|data|l1": {
    "basis": "ctc",
