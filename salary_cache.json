@@ -2295,8 +2295,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T18:18:43.671537+00:00",
-   "looked_up": "2026-11-30T23:01:29+00:00",
+   "expires": "2027-03-07T16:04:11.159515+00:00",
+   "looked_up": "2026-12-01T00:01:24+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5474,8 +5474,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T05:26:21.691647+00:00",
-   "looked_up": "2026-11-30T23:01:29+00:00",
+   "expires": "2027-02-23T05:27:25.971933+00:00",
+   "looked_up": "2026-12-01T00:01:24+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -6859,11 +6859,6 @@
    "status": "found",
    "year": 2025
   },
-  "decskill|erp|l1": {
-   "expires": "2026-11-30T23:55:36.548760+00:00",
-   "looked_up": "2026-11-11T12:01:23+00:00",
-   "status": "not_found"
-  },
   "dedalus-group|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -7778,11 +7773,6 @@
     }
    ],
    "status": "found"
-  },
-  "eci-software--solutions|swe|l2": {
-   "expires": "2026-11-30T23:57:12.565984+00:00",
-   "looked_up": "2026-11-12T18:01:22+00:00",
-   "status": "not_found"
   },
   "ecolab|swe|l1": {
    "basis": "base",
@@ -9902,11 +9892,6 @@
    "looked_up": "2026-11-19T07:01:25+00:00",
    "status": "not_found"
   },
-  "geektrust|data|l1": {
-   "expires": "2026-11-30T23:23:55.195191+00:00",
-   "looked_up": "2026-11-17T07:01:21+00:00",
-   "status": "not_found"
-  },
   "geminatesolutions|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -11863,8 +11848,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T20:20:45.686106+00:00",
-   "looked_up": "2026-11-30T23:01:29+00:00",
+   "expires": "2027-02-23T06:32:13.617544+00:00",
+   "looked_up": "2026-12-01T00:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -20936,8 +20921,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T09:11:46.304983+00:00",
-   "looked_up": "2026-11-30T23:01:29+00:00",
+   "expires": "2027-02-22T07:14:58.936803+00:00",
+   "looked_up": "2026-12-01T00:01:24+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -25015,8 +25000,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T19:38:55.355027+00:00",
-   "looked_up": "2026-11-30T23:01:29+00:00",
+   "expires": "2027-02-28T04:56:27.075254+00:00",
+   "looked_up": "2026-12-01T00:01:24+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -26022,11 +26007,6 @@
     }
    ],
    "status": "found"
-  },
-  "virtualconnect-inc|security|l1": {
-   "expires": "2026-11-30T23:16:38.064243+00:00",
-   "looked_up": "2026-11-11T10:01:29+00:00",
-   "status": "not_found"
   },
   "virtusa|erp|l1": {
    "basis": "ctc",
@@ -27797,9 +27777,9 @@
   }
  },
  "meta": {
-  "day": "2026-11-30",
-  "lookups_month": 2679,
+  "day": "2026-12-01",
+  "lookups_month": 0,
   "lookups_today": 0,
-  "month": "2026-11"
+  "month": "2026-12"
  }
 }
