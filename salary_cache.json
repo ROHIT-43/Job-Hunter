@@ -8797,8 +8797,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T08:54:32.492392+00:00",
-   "looked_up": "2026-12-01T10:01:21+00:00",
+   "expires": "2027-03-06T12:25:23.724891+00:00",
+   "looked_up": "2026-12-01T11:01:22+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -14346,8 +14346,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T22:13:30.223047+00:00",
-   "looked_up": "2026-12-01T10:01:21+00:00",
+   "expires": "2027-03-05T08:17:51.940596+00:00",
+   "looked_up": "2026-12-01T11:01:22+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -17476,11 +17476,6 @@
    "status": "found",
    "year": 2026
   },
-  "nuvo-aeon-diamond-jewellery-pvt-ltd|swe|l1": {
-   "expires": "2026-12-01T10:13:51.375270+00:00",
-   "looked_up": "2026-11-17T05:01:20+00:00",
-   "status": "not_found"
-  },
   "nvent|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -18246,11 +18241,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "parallelteam|data|l1": {
-   "expires": "2026-12-01T11:00:46.577235+00:00",
-   "looked_up": "2026-11-12T08:01:23+00:00",
-   "status": "not_found"
   },
   "parexel|swe|l1": {
    "basis": "base",
@@ -20780,8 +20770,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T19:15:02.032893+00:00",
-   "looked_up": "2026-12-01T10:01:21+00:00",
+   "expires": "2027-03-04T04:14:51.268448+00:00",
+   "looked_up": "2026-12-01T11:01:22+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20794,8 +20784,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T22:54:55.423272+00:00",
-   "looked_up": "2026-12-01T10:01:21+00:00",
+   "expires": "2027-02-23T20:19:22.484681+00:00",
+   "looked_up": "2026-12-01T11:01:22+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
