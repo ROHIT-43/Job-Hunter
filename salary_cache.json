@@ -8792,8 +8792,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T16:32:44.307361+00:00",
-   "looked_up": "2026-12-01T13:01:24+00:00",
+   "expires": "2027-03-06T03:54:19.946415+00:00",
+   "looked_up": "2026-12-01T14:01:37+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -9723,11 +9723,6 @@
     }
    ],
    "status": "found"
-  },
-  "garmin-technologies-india-official|security|l1": {
-   "expires": "2026-12-01T14:00:45.525811+00:00",
-   "looked_up": "2026-11-16T13:01:25+00:00",
-   "status": "not_found"
   },
   "gartner|frontend|l1": {
    "basis": "ctc",
@@ -13265,11 +13260,6 @@
    "status": "found",
    "year": 2026
   },
-  "j-s-held|swe|l1": {
-   "expires": "2026-12-01T13:39:41.478744+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
-   "status": "not_found"
-  },
   "jabil|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -14331,8 +14321,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T16:34:35.820326+00:00",
-   "looked_up": "2026-12-01T13:01:24+00:00",
+   "expires": "2027-03-07T12:57:11.947890+00:00",
+   "looked_up": "2026-12-01T14:01:37+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -18959,11 +18949,6 @@
    "status": "found",
    "year": 2025
   },
-  "prithvi-industries|swe|l1": {
-   "expires": "2026-12-01T13:04:39.275179+00:00",
-   "looked_up": "2026-11-16T09:01:46+00:00",
-   "status": "not_found"
-  },
   "prithvi-technologies-llc|data|l1": {
    "expires": "2026-12-09T07:06:26.122178+00:00",
    "looked_up": "2026-11-18T15:01:28+00:00",
@@ -20745,8 +20730,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T01:42:07.513503+00:00",
-   "looked_up": "2026-12-01T13:01:24+00:00",
+   "expires": "2027-02-26T15:46:29.538220+00:00",
+   "looked_up": "2026-12-01T14:01:37+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20759,8 +20744,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T10:59:49.395395+00:00",
-   "looked_up": "2026-12-01T13:01:24+00:00",
+   "expires": "2027-03-06T10:50:30.969233+00:00",
+   "looked_up": "2026-12-01T14:01:37+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
