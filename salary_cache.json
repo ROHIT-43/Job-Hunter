@@ -7073,11 +7073,6 @@
    "looked_up": "2026-11-16T11:01:23+00:00",
    "status": "not_found"
   },
-  "descprotechnologies|swe|l1": {
-   "expires": "2026-12-01T08:47:00.421022+00:00",
-   "looked_up": "2026-11-19T07:01:25+00:00",
-   "status": "not_found"
-  },
   "descrptive|fullstack|l1": {
    "expires": "2026-12-09T11:59:47.055906+00:00",
    "looked_up": "2026-11-20T06:01:21+00:00",
@@ -8817,8 +8812,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-01-26T02:46:59.013519+00:00",
-   "looked_up": "2026-11-03T12:01:28+00:00",
+   "expires": "2027-02-27T08:50:07.907148+00:00",
+   "looked_up": "2026-12-01T09:01:30+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -14371,8 +14366,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T06:51:04.220309+00:00",
-   "looked_up": "2026-12-01T08:01:31+00:00",
+   "expires": "2027-03-01T20:45:42.931099+00:00",
+   "looked_up": "2026-12-01T09:01:30+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20198,11 +20193,6 @@
    "status": "found",
    "year": 2023
   },
-  "recro-io|fullstack|l1": {
-   "expires": "2026-12-01T09:00:10.641204+00:00",
-   "looked_up": "2026-11-16T05:01:39+00:00",
-   "status": "not_found"
-  },
   "recro-io|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20618,11 +20608,6 @@
    "looked_up": "2026-11-23T12:01:35+00:00",
    "status": "not_found"
   },
-  "role-nest|mobile|l1": {
-   "expires": "2026-12-01T08:23:14.780331+00:00",
-   "looked_up": "2026-11-17T13:01:24+00:00",
-   "status": "not_found"
-  },
   "routemobile|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20820,8 +20805,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T03:00:00.297264+00:00",
-   "looked_up": "2026-12-01T08:01:31+00:00",
+   "expires": "2027-03-01T01:23:08.611604+00:00",
+   "looked_up": "2026-12-01T09:01:30+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20834,8 +20819,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T05:30:44.127530+00:00",
-   "looked_up": "2026-12-01T08:01:31+00:00",
+   "expires": "2027-03-03T03:54:05.322435+00:00",
+   "looked_up": "2026-12-01T09:01:30+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
