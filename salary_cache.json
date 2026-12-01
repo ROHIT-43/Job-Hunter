@@ -139,11 +139,6 @@
    ],
    "status": "found"
   },
-  "9nexus|erp|l1": {
-   "expires": "2026-12-01T15:48:23.952845+00:00",
-   "looked_up": "2026-11-16T08:06:20+00:00",
-   "status": "not_found"
-  },
   "9nexus|swe|l1": {
    "expires": "2026-12-02T05:36:02.802164+00:00",
    "looked_up": "2026-11-20T14:01:25+00:00",
@@ -8777,8 +8772,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T10:54:29.981663+00:00",
-   "looked_up": "2026-12-01T15:01:27+00:00",
+   "expires": "2027-02-23T18:17:28.433819+00:00",
+   "looked_up": "2026-12-01T16:01:22+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -12975,11 +12970,6 @@
    "status": "found",
    "year": 2025
   },
-  "iouring|swe|l1": {
-   "expires": "2026-12-01T15:27:57.336244+00:00",
-   "looked_up": "2026-11-17T04:01:21+00:00",
-   "status": "not_found"
-  },
   "iqvia-india|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -14306,8 +14296,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T23:49:12.392351+00:00",
-   "looked_up": "2026-12-01T15:01:27+00:00",
+   "expires": "2027-03-01T11:28:45.084237+00:00",
+   "looked_up": "2026-12-01T16:01:22+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20710,8 +20700,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T12:15:36.397138+00:00",
-   "looked_up": "2026-12-01T15:01:27+00:00",
+   "expires": "2027-02-26T22:42:46.753047+00:00",
+   "looked_up": "2026-12-01T16:01:22+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20724,8 +20714,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T08:16:45.895272+00:00",
-   "looked_up": "2026-12-01T15:01:27+00:00",
+   "expires": "2027-03-06T21:16:06.467277+00:00",
+   "looked_up": "2026-12-01T16:01:22+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -22342,11 +22332,6 @@
   "sporensprouts|data|l1": {
    "expires": "2026-12-05T03:21:22.368227+00:00",
    "looked_up": "2026-11-15T22:01:18+00:00",
-   "status": "not_found"
-  },
-  "sporensprouts|erp|l2": {
-   "expires": "2026-12-01T15:01:45.696235+00:00",
-   "looked_up": "2026-11-21T22:01:19+00:00",
    "status": "not_found"
   },
   "squareshift|security|l1": {
@@ -25475,11 +25460,6 @@
   "vanguard-india|swe|l1": {
    "expires": "2026-12-04T18:15:51.624692+00:00",
    "looked_up": "2026-11-17T06:01:18+00:00",
-   "status": "not_found"
-  },
-  "vanguard-india|swe|l3": {
-   "expires": "2026-12-01T15:33:41.822110+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
    "status": "not_found"
   },
   "vanguard|swe|l1": {
