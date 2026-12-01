@@ -2601,11 +2601,6 @@
    ],
    "status": "found"
   },
-  "auronix-tech|swe|l1": {
-   "expires": "2026-12-01T20:15:31.613215+00:00",
-   "looked_up": "2026-11-16T11:01:23+00:00",
-   "status": "not_found"
-  },
   "authentica|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -5905,11 +5900,6 @@
    "status": "found",
    "year": 2026
   },
-  "conas-consulting-pvt-ltd|devops|l1": {
-   "expires": "2026-12-01T20:39:30.825850+00:00",
-   "looked_up": "2026-11-16T12:01:23+00:00",
-   "status": "not_found"
-  },
   "conduent|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8747,8 +8737,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T07:51:49.545622+00:00",
-   "looked_up": "2026-12-01T20:01:21+00:00",
+   "expires": "2027-03-08T02:37:40.997201+00:00",
+   "looked_up": "2026-12-01T21:01:26+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -9275,8 +9265,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T01:04:02.296359+00:00",
-   "looked_up": "2026-12-01T20:01:21+00:00",
+   "expires": "2027-02-27T16:21:44.399803+00:00",
+   "looked_up": "2026-12-01T21:01:26+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -10600,11 +10590,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "guseducationindia|erp|l1": {
-   "expires": "2026-12-01T20:16:30.734927+00:00",
-   "looked_up": "2026-11-12T10:01:17+00:00",
-   "status": "not_found"
   },
   "gusti-leder-stores-gmbh|swe|l1": {
    "basis": "posted",
@@ -14280,8 +14265,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T09:56:54.630020+00:00",
-   "looked_up": "2026-12-01T20:01:21+00:00",
+   "expires": "2027-03-03T21:22:19.261834+00:00",
+   "looked_up": "2026-12-01T21:01:26+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -14290,11 +14275,6 @@
     }
    ],
    "status": "found"
-  },
-  "kyndryl|swe|l1": {
-   "expires": "2026-12-01T20:10:35.476807+00:00",
-   "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
   },
   "l&amp;t-technology-services-limited|fullstack|l1": {
    "basis": "ctc",
@@ -18416,8 +18396,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T19:50:18.132548+00:00",
-   "looked_up": "2026-12-01T20:01:21+00:00",
+   "expires": "2027-02-25T08:44:35.421885+00:00",
+   "looked_up": "2026-12-01T21:01:26+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20664,8 +20644,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T11:00:14.534361+00:00",
-   "looked_up": "2026-12-01T20:01:21+00:00",
+   "expires": "2027-03-01T05:07:24.732554+00:00",
+   "looked_up": "2026-12-01T21:01:26+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -24189,11 +24169,6 @@
    "status": "found",
    "year": 2025
   },
-  "tigergate|fullstack|l1": {
-   "expires": "2026-12-01T20:05:02.358581+00:00",
-   "looked_up": "2026-11-13T06:01:22+00:00",
-   "status": "not_found"
-  },
   "timesofev|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -26245,8 +26220,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T12:05:58.873061+00:00",
-   "looked_up": "2026-12-01T20:01:21+00:00",
+   "expires": "2027-03-01T11:40:55.699767+00:00",
+   "looked_up": "2026-12-01T21:01:26+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
