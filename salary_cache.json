@@ -1669,11 +1669,6 @@
    "looked_up": "2026-11-16T13:01:25+00:00",
    "status": "not_found"
   },
-  "anav3d|swe|l1": {
-   "expires": "2026-12-01T01:00:13.666191+00:00",
-   "looked_up": "2026-11-17T06:01:18+00:00",
-   "status": "not_found"
-  },
   "andor-tech|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -1964,11 +1959,6 @@
   "appsforbharat|frontend|l1": {
    "expires": "2026-12-03T07:42:42.443778+00:00",
    "looked_up": "2026-11-17T06:01:18+00:00",
-   "status": "not_found"
-  },
-  "appsteaninfotech|swe|l1": {
-   "expires": "2026-12-01T00:38:51.244938+00:00",
-   "looked_up": "2026-11-11T11:01:40+00:00",
    "status": "not_found"
   },
   "aptiv|security|l1": {
@@ -2295,8 +2285,8 @@
   "artha-business-suite|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T16:04:11.159515+00:00",
-   "looked_up": "2026-12-01T00:01:24+00:00",
+   "expires": "2027-03-05T06:37:21.412002+00:00",
+   "looked_up": "2026-12-01T01:01:28+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -5474,8 +5464,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T05:27:25.971933+00:00",
-   "looked_up": "2026-12-01T00:01:24+00:00",
+   "expires": "2027-03-03T23:44:58.759293+00:00",
+   "looked_up": "2026-12-01T01:01:28+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -7296,11 +7286,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "digicert-inc-|security|l1": {
-   "expires": "2026-12-01T00:32:08.160738+00:00",
-   "looked_up": "2026-11-17T07:01:21+00:00",
-   "status": "not_found"
   },
   "digicert-inc-|swe|l1": {
    "basis": "ctc",
@@ -11848,8 +11833,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T06:32:13.617544+00:00",
-   "looked_up": "2026-12-01T00:01:24+00:00",
+   "expires": "2027-02-24T05:53:00.008462+00:00",
+   "looked_up": "2026-12-01T01:01:28+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -20921,8 +20906,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-22T07:14:58.936803+00:00",
-   "looked_up": "2026-12-01T00:01:24+00:00",
+   "expires": "2027-02-25T03:33:07.280393+00:00",
+   "looked_up": "2026-12-01T01:01:28+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -24926,11 +24911,6 @@
    "status": "found",
    "year": 2026
   },
-  "trioptus|swe|l1": {
-   "expires": "2026-12-01T00:41:18.863723+00:00",
-   "looked_up": "2026-11-19T14:01:19+00:00",
-   "status": "not_found"
-  },
   "tripjack-official|swe|l1": {
    "basis": "ctc",
    "confidence": "medium",
@@ -25000,8 +24980,8 @@
   "turnix|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T04:56:27.075254+00:00",
-   "looked_up": "2026-12-01T00:01:24+00:00",
+   "expires": "2027-03-04T08:01:56.784313+00:00",
+   "looked_up": "2026-12-01T01:01:28+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -26096,11 +26076,6 @@
    "status": "found",
    "year": 2025
   },
-  "visionet-systems-inc-|devops|l1": {
-   "expires": "2026-12-01T00:55:23.849779+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
-   "status": "not_found"
-  },
   "visionone-access|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -26891,11 +26866,6 @@
   "wisdomai-inc|swe|l1": {
    "expires": "2026-12-09T04:15:55.041065+00:00",
    "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
-  },
-  "wissen-technology|data|l1": {
-   "expires": "2026-12-01T00:15:23.439670+00:00",
-   "looked_up": "2026-11-12T18:01:22+00:00",
    "status": "not_found"
   },
   "wissen-technology|swe|l1": {
