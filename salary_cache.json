@@ -144,11 +144,6 @@
    "looked_up": "2026-11-20T14:01:25+00:00",
    "status": "not_found"
   },
-  "aaaglobal|swe|l1": {
-   "expires": "2026-12-01T21:35:55.989749+00:00",
-   "looked_up": "2026-11-19T09:01:21+00:00",
-   "status": "not_found"
-  },
   "aartek-software-solutons-pvt-ltd-|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5489,11 +5484,6 @@
    "status": "found",
    "year": 2025
   },
-  "cognitedata|swe|l1": {
-   "expires": "2026-12-01T21:31:50.909599+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
-  },
   "cogniter-technologies|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -7044,11 +7034,6 @@
    "looked_up": "2026-11-19T14:01:19+00:00",
    "status": "not_found"
   },
-  "devrabbit-it-solutions|fullstack|l1": {
-   "expires": "2026-12-01T21:03:15.679814+00:00",
-   "looked_up": "2026-11-16T05:01:39+00:00",
-   "status": "not_found"
-  },
   "devryxa|frontend|l1": {
    "expires": "2026-12-03T06:22:13.904316+00:00",
    "looked_up": "2026-11-13T21:01:23+00:00",
@@ -8406,11 +8391,6 @@
    "looked_up": "2026-11-21T07:01:20+00:00",
    "status": "not_found"
   },
-  "etherealexplorationguild|swe|l1": {
-   "expires": "2026-12-01T21:42:16.189749+00:00",
-   "looked_up": "2026-11-11T06:01:26+00:00",
-   "status": "not_found"
-  },
   "eunoia-designtech|swe|l1": {
    "expires": "2026-12-09T03:14:17.580917+00:00",
    "looked_up": "2026-11-23T09:01:38+00:00",
@@ -8737,8 +8717,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T02:37:40.997201+00:00",
-   "looked_up": "2026-12-01T21:01:26+00:00",
+   "expires": "2027-02-23T09:20:53.472340+00:00",
+   "looked_up": "2026-12-01T22:01:18+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -9265,8 +9245,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T16:21:44.399803+00:00",
-   "looked_up": "2026-12-01T21:01:26+00:00",
+   "expires": "2027-03-02T00:26:41.465750+00:00",
+   "looked_up": "2026-12-01T22:01:18+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -14265,8 +14245,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T21:22:19.261834+00:00",
-   "looked_up": "2026-12-01T21:01:26+00:00",
+   "expires": "2027-03-06T21:13:17.692671+00:00",
+   "looked_up": "2026-12-01T22:01:18+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -18396,8 +18376,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T08:44:35.421885+00:00",
-   "looked_up": "2026-12-01T21:01:26+00:00",
+   "expires": "2027-02-23T10:29:53.156932+00:00",
+   "looked_up": "2026-12-01T22:01:18+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20644,8 +20624,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T05:07:24.732554+00:00",
-   "looked_up": "2026-12-01T21:01:26+00:00",
+   "expires": "2027-03-07T12:05:37.574797+00:00",
+   "looked_up": "2026-12-01T22:01:18+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -26220,8 +26200,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T11:40:55.699767+00:00",
-   "looked_up": "2026-12-01T21:01:26+00:00",
+   "expires": "2027-02-26T16:41:53.288487+00:00",
+   "looked_up": "2026-12-01T22:01:18+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
