@@ -1598,11 +1598,6 @@
    "looked_up": "2026-11-13T07:01:23+00:00",
    "status": "not_found"
   },
-  "amtrix-infotech-pvt-ltd|fullstack|l1": {
-   "expires": "2026-12-01T11:29:24.365271+00:00",
-   "looked_up": "2026-11-19T22:01:35+00:00",
-   "status": "not_found"
-  },
   "analogyxbi|data|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -8797,8 +8792,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T12:25:23.724891+00:00",
-   "looked_up": "2026-12-01T11:01:22+00:00",
+   "expires": "2027-02-23T18:34:58.693487+00:00",
+   "looked_up": "2026-12-01T11:50:16+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -10483,11 +10478,6 @@
     }
    ],
    "status": "found"
-  },
-  "greatindiansweets|frontend|l1": {
-   "expires": "2026-12-01T11:19:56.072909+00:00",
-   "looked_up": "2026-11-12T08:01:23+00:00",
-   "status": "not_found"
   },
   "greenway-health|swe|l1": {
    "basis": "ctc",
@@ -14346,8 +14336,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T08:17:51.940596+00:00",
-   "looked_up": "2026-12-01T11:01:22+00:00",
+   "expires": "2027-02-23T10:13:23.930873+00:00",
+   "looked_up": "2026-12-01T11:50:16+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -18145,11 +18135,6 @@
    "looked_up": "2026-11-17T10:01:29+00:00",
    "status": "not_found"
   },
-  "p-i-v-o-t-security|security|l1": {
-   "expires": "2026-12-01T11:25:46.066635+00:00",
-   "looked_up": "2026-11-23T04:01:18+00:00",
-   "status": "not_found"
-  },
   "p360|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20770,8 +20755,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T04:14:51.268448+00:00",
-   "looked_up": "2026-12-01T11:01:22+00:00",
+   "expires": "2027-03-01T18:08:38.805346+00:00",
+   "looked_up": "2026-12-01T11:50:16+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20784,8 +20769,8 @@
   "safeaiglobal|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T20:19:22.484681+00:00",
-   "looked_up": "2026-12-01T11:01:22+00:00",
+   "expires": "2027-03-07T16:01:43.343785+00:00",
+   "looked_up": "2026-12-01T11:50:16+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
