@@ -760,11 +760,6 @@
    "status": "found",
    "year": 2025
   },
-  "ainholding|mobile|l1": {
-   "expires": "2026-12-02T07:28:57.446888+00:00",
-   "looked_up": "2026-11-19T13:01:27+00:00",
-   "status": "not_found"
-  },
   "aiprise|frontend|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -6081,11 +6076,6 @@
    ],
    "status": "found"
   },
-  "creators-mind|frontend|l1": {
-   "expires": "2026-12-02T07:59:12.126151+00:00",
-   "looked_up": "2026-11-18T16:01:21+00:00",
-   "status": "not_found"
-  },
   "creators-mind|swe|l1": {
    "expires": "2026-12-08T20:13:48.204253+00:00",
    "looked_up": "2026-11-18T19:01:17+00:00",
@@ -8677,8 +8667,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T14:35:37.456342+00:00",
-   "looked_up": "2026-12-02T07:01:21+00:00",
+   "expires": "2027-03-02T14:39:04.036603+00:00",
+   "looked_up": "2026-12-02T08:01:18+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -9205,8 +9195,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T17:29:14.095969+00:00",
-   "looked_up": "2026-12-02T07:01:21+00:00",
+   "expires": "2027-02-28T19:11:28.738078+00:00",
+   "looked_up": "2026-12-02T08:01:18+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -12931,11 +12921,6 @@
   "isecurion|security|l1": {
    "expires": "2026-12-09T08:24:54.658148+00:00",
    "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
-  },
-  "ishift4cloud|devops|l1": {
-   "expires": "2026-12-02T07:54:25.198979+00:00",
-   "looked_up": "2026-11-14T01:01:38+00:00",
    "status": "not_found"
   },
   "itbees-global-private-limited|frontend|l1": {
@@ -17477,11 +17462,6 @@
    "looked_up": "2026-11-18T02:01:20+00:00",
    "status": "not_found"
   },
-  "omygontechnology|swe|l1": {
-   "expires": "2026-12-02T07:25:36.508741+00:00",
-   "looked_up": "2026-11-23T04:01:18+00:00",
-   "status": "not_found"
-  },
   "one-advanced|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -18261,8 +18241,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T15:47:46.244547+00:00",
-   "looked_up": "2026-12-02T07:01:21+00:00",
+   "expires": "2027-03-08T06:09:42.456928+00:00",
+   "looked_up": "2026-12-02T08:01:18+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -26035,8 +26015,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T16:10:20.751968+00:00",
-   "looked_up": "2026-12-02T07:01:21+00:00",
+   "expires": "2027-03-08T03:45:51.329265+00:00",
+   "looked_up": "2026-12-02T08:01:18+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
