@@ -4853,11 +4853,6 @@
    "status": "found",
    "year": 2025
   },
-  "cibc-india|security|l1": {
-   "expires": "2026-12-02T20:17:15.668939+00:00",
-   "looked_up": "2026-11-12T13:01:20+00:00",
-   "status": "not_found"
-  },
   "ciena|security|l1": {
    "expires": "2026-12-08T07:31:52.415947+00:00",
    "looked_up": "2026-11-19T12:01:21+00:00",
@@ -5243,8 +5238,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T11:35:03.855773+00:00",
-   "looked_up": "2026-12-02T20:01:22+00:00",
+   "expires": "2027-03-05T21:08:11.345752+00:00",
+   "looked_up": "2026-12-02T21:01:21+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -10623,8 +10618,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T15:47:40.380885+00:00",
-   "looked_up": "2026-12-02T20:01:22+00:00",
+   "expires": "2027-03-02T05:41:36.079619+00:00",
+   "looked_up": "2026-12-02T21:01:21+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -18546,11 +18541,6 @@
    "looked_up": "2026-11-23T06:01:23+00:00",
    "status": "not_found"
   },
-  "prayosha-automation-private-limited|frontend|l1": {
-   "expires": "2026-12-02T20:43:20.823208+00:00",
-   "looked_up": "2026-11-17T10:01:29+00:00",
-   "status": "not_found"
-  },
   "prem-software|fullstack|l1": {
    "expires": "2026-12-04T23:08:10.842819+00:00",
    "looked_up": "2026-11-14T13:01:16+00:00",
@@ -20155,8 +20145,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T01:04:09.532185+00:00",
-   "looked_up": "2026-12-02T20:01:22+00:00",
+   "expires": "2027-02-25T22:50:39.769241+00:00",
+   "looked_up": "2026-12-02T21:01:21+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -21456,11 +21446,6 @@
    ],
    "status": "found"
   },
-  "skoollagejobs|frontend|l1": {
-   "expires": "2026-12-02T20:44:25.494424+00:00",
-   "looked_up": "2026-11-14T07:01:19+00:00",
-   "status": "not_found"
-  },
   "skyhighsecurity|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -22528,11 +22513,6 @@
    "looked_up": "2026-11-23T06:01:23+00:00",
    "status": "not_found"
   },
-  "tailormade-journeys-limited|fullstack|l1": {
-   "expires": "2026-12-02T20:55:05.559617+00:00",
-   "looked_up": "2026-11-20T17:01:23+00:00",
-   "status": "not_found"
-  },
   "tailormade-journeys-limited|swe|l1": {
    "expires": "2026-12-07T12:53:15.009874+00:00",
    "looked_up": "2026-11-21T20:01:20+00:00",
@@ -23246,8 +23226,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T22:08:11.744020+00:00",
-   "looked_up": "2026-12-02T20:01:22+00:00",
+   "expires": "2027-03-01T16:25:20.522701+00:00",
+   "looked_up": "2026-12-02T21:01:21+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25332,8 +25312,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T10:02:05.389115+00:00",
-   "looked_up": "2026-12-02T20:01:22+00:00",
+   "expires": "2027-03-02T09:58:39.792825+00:00",
+   "looked_up": "2026-12-02T21:01:21+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
