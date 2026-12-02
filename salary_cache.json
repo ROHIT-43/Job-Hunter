@@ -2363,11 +2363,6 @@
    "status": "found",
    "year": 2026
   },
-  "aspire-club-fuuast|swe|l1": {
-   "expires": "2026-12-02T14:12:14.681468+00:00",
-   "looked_up": "2026-11-19T14:01:19+00:00",
-   "status": "not_found"
-  },
   "aspirox-private-limited|swe|l1": {
    "expires": "2026-12-03T17:42:43.688203+00:00",
    "looked_up": "2026-11-23T04:01:18+00:00",
@@ -5273,8 +5268,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T02:45:56.726930+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-03-05T13:46:25.121728+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -6046,11 +6041,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "covet-it-inc|data|l1": {
-   "expires": "2026-12-02T14:40:43.371379+00:00",
-   "looked_up": "2026-11-17T16:01:28+00:00",
-   "status": "not_found"
   },
   "crawldigitally|swe|l1": {
    "basis": "posted",
@@ -9180,8 +9170,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T07:52:10.394195+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-03-01T06:32:14.683384+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -10438,11 +10428,6 @@
    "status": "found",
    "year": 2022
   },
-  "grull-space|swe|l1": {
-   "expires": "2026-12-02T14:48:07.911765+00:00",
-   "looked_up": "2026-11-22T20:01:32+00:00",
-   "status": "not_found"
-  },
   "gsk|devops|l1": {
    "expires": "2026-12-07T08:21:39.431085+00:00",
    "looked_up": "2026-11-19T14:01:19+00:00",
@@ -10683,8 +10668,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T06:42:37.069123+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-02-24T01:41:40.091334+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12160,11 +12145,6 @@
   "indian-institutes-of-public-health-iiphs|swe|l1": {
    "expires": "2026-12-07T01:31:31.485349+00:00",
    "looked_up": "2026-11-17T17:01:21+00:00",
-   "status": "not_found"
-  },
-  "indiasfutureinvestors|frontend|l1": {
-   "expires": "2026-12-02T14:31:51.674132+00:00",
-   "looked_up": "2026-11-18T21:01:15+00:00",
    "status": "not_found"
   },
   "indmoney|devops|l1": {
@@ -15027,11 +15007,6 @@
     }
    ],
    "status": "found"
-  },
-  "marshglobal|frontend|l1": {
-   "expires": "2026-12-02T14:23:46.967611+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
   },
   "marshglobal|security|l1": {
    "basis": "base",
@@ -18215,8 +18190,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T19:22:25.214382+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-03-02T01:49:08.852374+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20230,8 +20205,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T16:34:09.765825+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-03-09T00:14:52.403325+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -25413,8 +25388,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T05:49:42.412200+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-02-27T22:57:32.411421+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
@@ -25968,8 +25943,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T10:41:59.140845+00:00",
-   "looked_up": "2026-12-02T14:01:25+00:00",
+   "expires": "2027-02-24T21:22:19.742406+00:00",
+   "looked_up": "2026-12-02T15:01:26+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
