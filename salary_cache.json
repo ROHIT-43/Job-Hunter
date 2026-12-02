@@ -1699,11 +1699,6 @@
    "status": "found",
    "year": 2025
   },
-  "ansira|swe|l2": {
-   "expires": "2026-12-02T17:31:21.199158+00:00",
-   "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
-  },
   "antixx-techhub|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5253,8 +5248,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T02:42:09.105443+00:00",
-   "looked_up": "2026-12-02T17:01:23+00:00",
+   "expires": "2027-03-03T12:46:54.228533+00:00",
+   "looked_up": "2026-12-02T18:01:25+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -10643,8 +10638,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T15:29:25.218762+00:00",
-   "looked_up": "2026-12-02T17:01:23+00:00",
+   "expires": "2027-03-06T03:06:15.439611+00:00",
+   "looked_up": "2026-12-02T18:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -13760,11 +13755,6 @@
   "kiongroup|erp|l1": {
    "expires": "2026-12-05T19:11:01.035001+00:00",
    "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
-  },
-  "kiswok-industries-pvt-ltd|swe|l1": {
-   "expires": "2026-12-02T17:32:26.549168+00:00",
-   "looked_up": "2026-11-12T16:01:24+00:00",
    "status": "not_found"
   },
   "kizen-education|swe|l1": {
@@ -20180,8 +20170,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T22:31:54.956373+00:00",
-   "looked_up": "2026-12-02T17:01:23+00:00",
+   "expires": "2027-03-04T19:54:34.849101+00:00",
+   "looked_up": "2026-12-02T18:01:25+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -21484,11 +21474,6 @@
   "skoollagejobs|frontend|l1": {
    "expires": "2026-12-02T20:44:25.494424+00:00",
    "looked_up": "2026-11-14T07:01:19+00:00",
-   "status": "not_found"
-  },
-  "skoollagejobs|fullstack|l1": {
-   "expires": "2026-12-02T17:21:50.790004+00:00",
-   "looked_up": "2026-11-14T05:01:30+00:00",
    "status": "not_found"
   },
   "skyhighsecurity|swe|l1": {
@@ -23276,8 +23261,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T12:06:10.640478+00:00",
-   "looked_up": "2026-12-02T17:01:23+00:00",
+   "expires": "2027-02-23T22:52:09.099462+00:00",
+   "looked_up": "2026-12-02T18:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25362,8 +25347,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T21:49:33.687833+00:00",
-   "looked_up": "2026-12-02T17:01:23+00:00",
+   "expires": "2027-02-25T18:50:47.197148+00:00",
+   "looked_up": "2026-12-02T18:01:25+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
@@ -25917,8 +25902,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T12:33:05.724605+00:00",
-   "looked_up": "2026-12-02T17:01:23+00:00",
+   "expires": "2027-02-27T03:47:12.328189+00:00",
+   "looked_up": "2026-12-02T18:01:25+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
