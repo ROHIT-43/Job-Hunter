@@ -643,11 +643,6 @@
    "status": "found",
    "year": 2024
   },
-  "aero360-dronix|swe|l1": {
-   "expires": "2026-12-02T04:34:18.194655+00:00",
-   "looked_up": "2026-11-14T13:01:16+00:00",
-   "status": "not_found"
-  },
   "aervon|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -8692,8 +8687,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T04:16:07.746479+00:00",
-   "looked_up": "2026-12-02T04:01:14+00:00",
+   "expires": "2027-02-27T01:57:54.928253+00:00",
+   "looked_up": "2026-12-02T05:01:22+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -9220,8 +9215,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T14:27:50.296630+00:00",
-   "looked_up": "2026-12-02T04:01:14+00:00",
+   "expires": "2027-02-25T07:35:38.980909+00:00",
+   "looked_up": "2026-12-02T05:01:22+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -14180,8 +14175,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T08:59:45.147186+00:00",
-   "looked_up": "2026-12-02T04:01:14+00:00",
+   "expires": "2027-02-27T02:16:10.950860+00:00",
+   "looked_up": "2026-12-02T05:01:22+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -16165,11 +16160,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "mri-software-llc|swe|l3": {
-   "expires": "2026-12-02T04:26:58.023530+00:00",
-   "looked_up": "2026-11-11T17:01:24+00:00",
-   "status": "not_found"
   },
   "msci-inc|swe|l1": {
    "basis": "ctc",
@@ -18296,8 +18286,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T19:33:51.753006+00:00",
-   "looked_up": "2026-12-02T04:01:14+00:00",
+   "expires": "2027-03-09T02:45:18.858623+00:00",
+   "looked_up": "2026-12-02T05:01:22+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20529,8 +20519,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T02:41:04.796490+00:00",
-   "looked_up": "2026-12-02T04:01:14+00:00",
+   "expires": "2027-02-27T01:32:26.893435+00:00",
+   "looked_up": "2026-12-02T05:01:22+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -22095,11 +22085,6 @@
   "speedmart-india|fullstack|l1": {
    "expires": "2026-12-08T22:19:28.419912+00:00",
    "looked_up": "2026-11-18T16:01:21+00:00",
-   "status": "not_found"
-  },
-  "speedradio|swe|l1": {
-   "expires": "2026-12-02T04:20:53.827341+00:00",
-   "looked_up": "2026-11-17T07:01:21+00:00",
    "status": "not_found"
   },
   "spglobal|swe|l1": {
@@ -25307,11 +25292,6 @@
    "looked_up": "2026-11-20T12:01:22+00:00",
    "status": "not_found"
   },
-  "vensys-leap-engineering-services-coimbatore|swe|l1": {
-   "expires": "2026-12-02T04:32:41.496959+00:00",
-   "looked_up": "2026-11-12T02:58:54+00:00",
-   "status": "not_found"
-  },
   "venture-intelligence|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -26080,8 +26060,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T12:12:52.876660+00:00",
-   "looked_up": "2026-12-02T04:01:14+00:00",
+   "expires": "2027-03-03T19:42:19.975916+00:00",
+   "looked_up": "2026-12-02T05:01:22+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
@@ -27281,11 +27261,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "传音控股集团|mobile|l1": {
-   "expires": "2026-12-02T04:21:30.223077+00:00",
-   "looked_up": "2026-11-19T07:01:25+00:00",
-   "status": "not_found"
   }
  },
  "meta": {
