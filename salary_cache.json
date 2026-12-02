@@ -2403,11 +2403,6 @@
    "looked_up": "2026-11-18T10:01:16+00:00",
    "status": "not_found"
   },
-  "asymmetric-research|security|l1": {
-   "expires": "2026-12-02T19:21:01.718035+00:00",
-   "looked_up": "2026-11-13T20:01:24+00:00",
-   "status": "not_found"
-  },
   "athenahealth|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5248,8 +5243,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T03:17:28.868469+00:00",
-   "looked_up": "2026-12-02T19:01:23+00:00",
+   "expires": "2027-02-26T11:35:03.855773+00:00",
+   "looked_up": "2026-12-02T20:01:22+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5578,11 +5573,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "collegedunia|swe|l1": {
-   "expires": "2026-12-02T19:46:10.504592+00:00",
-   "looked_up": "2026-11-17T09:01:19+00:00",
-   "status": "not_found"
   },
   "collins-aerospace|swe|l1": {
    "basis": "ctc",
@@ -10633,8 +10623,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T13:31:17.668228+00:00",
-   "looked_up": "2026-12-02T19:01:23+00:00",
+   "expires": "2027-03-06T15:47:40.380885+00:00",
+   "looked_up": "2026-12-02T20:01:22+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20165,8 +20155,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T18:32:16.762023+00:00",
-   "looked_up": "2026-12-02T19:01:23+00:00",
+   "expires": "2027-03-04T01:04:09.532185+00:00",
+   "looked_up": "2026-12-02T20:01:22+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -23256,8 +23246,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T00:37:33.200267+00:00",
-   "looked_up": "2026-12-02T19:01:23+00:00",
+   "expires": "2027-03-05T22:08:11.744020+00:00",
+   "looked_up": "2026-12-02T20:01:22+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25342,8 +25332,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T01:13:20.267809+00:00",
-   "looked_up": "2026-12-02T19:01:23+00:00",
+   "expires": "2027-03-07T10:02:05.389115+00:00",
+   "looked_up": "2026-12-02T20:01:22+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
