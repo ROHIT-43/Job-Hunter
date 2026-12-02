@@ -3505,11 +3505,6 @@
    "status": "found",
    "year": 2026
   },
-  "bmc-software|swe|l1": {
-   "expires": "2026-12-02T16:38:37.811531+00:00",
-   "looked_up": "2026-11-12T16:01:24+00:00",
-   "status": "not_found"
-  },
   "bnp-paribas|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5028,11 +5023,6 @@
    "status": "found",
    "year": 2025
   },
-  "citi|devops|l1": {
-   "expires": "2026-12-02T16:11:18.792469+00:00",
-   "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
-  },
   "clanxai|swe|l1": {
    "expires": "2026-12-04T18:19:28.400296+00:00",
    "looked_up": "2026-11-17T06:01:18+00:00",
@@ -5263,8 +5253,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T19:29:09.649276+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-03-07T02:42:09.105443+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -9155,8 +9145,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T23:45:21.898552+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-02-26T08:09:09.359654+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -10653,8 +10643,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T05:21:35.537273+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-03-02T15:29:25.218762+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -18175,8 +18165,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T19:30:01.232612+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-03-04T09:50:27.104408+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20190,8 +20180,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T22:32:03.905309+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-03-02T22:31:54.956373+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -23018,11 +23008,6 @@
    "looked_up": "2026-11-19T12:01:21+00:00",
    "status": "not_found"
   },
-  "tech-talent-consulting|erp|l1": {
-   "expires": "2026-12-02T16:25:37.781312+00:00",
-   "looked_up": "2026-11-12T16:01:24+00:00",
-   "status": "not_found"
-  },
   "techcognics-pvt-ltd|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -23291,8 +23276,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T12:52:03.216896+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-03-04T12:06:10.640478+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25377,8 +25362,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T07:36:13.575376+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-02-25T21:49:33.687833+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
@@ -25932,8 +25917,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T12:41:54.842814+00:00",
-   "looked_up": "2026-12-02T16:01:14+00:00",
+   "expires": "2027-03-08T12:33:05.724605+00:00",
+   "looked_up": "2026-12-02T17:01:23+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
