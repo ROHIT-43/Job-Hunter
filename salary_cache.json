@@ -5273,10 +5273,10 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-21T08:06:41.637127+00:00",
-   "looked_up": "2026-11-19T10:01:15+00:00",
-   "max_lpa": 25.0,
-   "min_lpa": 25.0,
+   "expires": "2027-03-01T19:27:47.400978+00:00",
+   "looked_up": "2026-12-02T13:01:24+00:00",
+   "max_lpa": 60.0,
+   "min_lpa": 60.0,
    "sources": [
     {
      "title": "LinkedIn job posting"
@@ -9185,8 +9185,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T06:23:08.547262+00:00",
-   "looked_up": "2026-12-02T12:01:21+00:00",
+   "expires": "2027-03-01T09:39:31.151981+00:00",
+   "looked_up": "2026-12-02T13:01:24+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -12521,11 +12521,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "infratech-insights|mobile|l1": {
-   "expires": "2026-12-02T12:55:57.554841+00:00",
-   "looked_up": "2026-11-16T14:01:26+00:00",
-   "status": "not_found"
   },
   "ingrain-systems-inc|swe|l1": {
    "expires": "2026-12-04T00:54:21.792035+00:00",
@@ -18216,8 +18211,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T06:04:00.972373+00:00",
-   "looked_up": "2026-12-02T12:01:21+00:00",
+   "expires": "2027-03-02T21:20:03.846694+00:00",
+   "looked_up": "2026-12-02T13:01:24+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -22236,11 +22231,6 @@
    "status": "found",
    "year": 2025
   },
-  "strateworks-the-business-it-hub|swe|l1": {
-   "expires": "2026-12-02T12:44:31.976701+00:00",
-   "looked_up": "2026-11-14T09:01:18+00:00",
-   "status": "not_found"
-  },
   "stripe|swe|l1": {
    "basis": "base",
    "confidence": "medium",
@@ -25424,8 +25414,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T00:08:42.622275+00:00",
-   "looked_up": "2026-12-02T12:01:21+00:00",
+   "expires": "2027-03-02T20:35:31.104784+00:00",
+   "looked_up": "2026-12-02T13:01:24+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
@@ -25979,8 +25969,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T16:45:04.840282+00:00",
-   "looked_up": "2026-12-02T12:01:21+00:00",
+   "expires": "2027-02-28T18:17:37.636370+00:00",
+   "looked_up": "2026-12-02T13:01:24+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
