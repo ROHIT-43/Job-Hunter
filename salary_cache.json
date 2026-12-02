@@ -713,11 +713,6 @@
    "looked_up": "2026-11-14T00:01:25+00:00",
    "status": "not_found"
   },
-  "ai-mploy|security|l1": {
-   "expires": "2026-12-01T23:16:57.636071+00:00",
-   "looked_up": "2026-11-19T12:01:21+00:00",
-   "status": "not_found"
-  },
   "ai-vidya|swe|l1": {
    "expires": "2026-12-13T21:40:24.017091+00:00",
    "looked_up": "2026-11-23T06:01:23+00:00",
@@ -6679,11 +6674,6 @@
    "status": "found",
    "year": 2026
   },
-  "dbg-technology-india-pvt-ltd|swe|l1": {
-   "expires": "2026-12-01T23:12:02.477435+00:00",
-   "looked_up": "2026-11-16T09:01:46+00:00",
-   "status": "not_found"
-  },
   "dbs-bank|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8712,8 +8702,8 @@
   "factori-com|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T16:02:05.393100+00:00",
-   "looked_up": "2026-12-01T23:01:25+00:00",
+   "expires": "2027-02-28T22:58:43.611012+00:00",
+   "looked_up": "2026-12-02T00:01:25+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -9240,8 +9230,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T04:07:09.165841+00:00",
-   "looked_up": "2026-12-01T23:01:25+00:00",
+   "expires": "2027-02-27T19:34:24.201683+00:00",
+   "looked_up": "2026-12-02T00:01:25+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -9421,11 +9411,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "fnz|security|l1": {
-   "expires": "2026-12-01T23:44:45.006824+00:00",
-   "looked_up": "2026-11-18T10:01:16+00:00",
-   "status": "not_found"
   },
   "fnz|swe|l1": {
    "basis": "ctc",
@@ -12607,11 +12592,6 @@
    "looked_up": "2026-11-16T14:01:26+00:00",
    "status": "not_found"
   },
-  "infynova|swe|l1": {
-   "expires": "2026-12-01T23:46:35.962240+00:00",
-   "looked_up": "2026-11-11T17:01:24+00:00",
-   "status": "not_found"
-  },
   "ingrain-systems-inc|swe|l1": {
    "expires": "2026-12-04T00:54:21.792035+00:00",
    "looked_up": "2026-11-20T06:01:21+00:00",
@@ -12700,11 +12680,6 @@
   "innovatz-solutions-global|swe|l1": {
    "expires": "2026-12-11T14:02:26.828313+00:00",
    "looked_up": "2026-11-21T14:01:22+00:00",
-   "status": "not_found"
-  },
-  "insight-global|data|l1": {
-   "expires": "2026-12-01T23:33:26.293884+00:00",
-   "looked_up": "2026-11-16T16:01:21+00:00",
    "status": "not_found"
   },
   "insight-global|erp|l1": {
@@ -14240,8 +14215,8 @@
   "kuvaka|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T17:14:05.599426+00:00",
-   "looked_up": "2026-12-01T23:01:25+00:00",
+   "expires": "2027-03-01T06:37:20.316862+00:00",
+   "looked_up": "2026-12-02T00:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -17754,11 +17729,6 @@
    "looked_up": "2026-11-20T12:01:22+00:00",
    "status": "not_found"
   },
-  "optimuminfo|swe|l1": {
-   "expires": "2026-12-01T23:48:21.558731+00:00",
-   "looked_up": "2026-11-12T07:01:24+00:00",
-   "status": "not_found"
-  },
   "optumindia|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -18371,8 +18341,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T02:07:11.357266+00:00",
-   "looked_up": "2026-12-01T23:01:25+00:00",
+   "expires": "2027-03-07T03:34:56.139424+00:00",
+   "looked_up": "2026-12-02T00:01:25+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20614,8 +20584,8 @@
   "safeaiglobal|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-23T03:00:15.417075+00:00",
-   "looked_up": "2026-12-01T23:01:25+00:00",
+   "expires": "2027-03-04T08:11:18.958821+00:00",
+   "looked_up": "2026-12-02T00:01:25+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20690,11 +20660,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "sago-mrx|data|l1": {
-   "expires": "2026-12-01T23:35:21.750720+00:00",
-   "looked_up": "2026-11-12T10:01:17+00:00",
-   "status": "not_found"
   },
   "sahajanandinfotech|mobile|l1": {
    "basis": "ctc",
@@ -22034,11 +21999,6 @@
   "solvative|data|l1": {
    "expires": "2026-12-04T05:08:05.475898+00:00",
    "looked_up": "2026-11-15T05:01:21+00:00",
-   "status": "not_found"
-  },
-  "solventumhealth|swe|l1": {
-   "expires": "2026-12-02T00:01:22.204726+00:00",
-   "looked_up": "2026-11-21T18:01:28+00:00",
    "status": "not_found"
   },
   "sonata-software|devops|l1": {
@@ -26190,8 +26150,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T22:00:59.947481+00:00",
-   "looked_up": "2026-12-01T23:01:25+00:00",
+   "expires": "2027-02-28T10:00:24.496528+00:00",
+   "looked_up": "2026-12-02T00:01:25+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
@@ -27399,7 +27359,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-01",
+  "day": "2026-12-02",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
