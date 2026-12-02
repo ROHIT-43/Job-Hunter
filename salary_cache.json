@@ -3769,11 +3769,6 @@
    "status": "found",
    "year": 2026
   },
-  "bp|devops|l1": {
-   "expires": "2026-12-02T15:40:35.906363+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
-   "status": "not_found"
-  },
   "bracketsagency|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -5268,8 +5263,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T13:46:25.121728+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-02-24T19:29:09.649276+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -6172,11 +6167,6 @@
   "cruciallogics|devops|l1": {
    "expires": "2026-12-08T08:55:19.039354+00:00",
    "looked_up": "2026-11-18T07:01:34+00:00",
-   "status": "not_found"
-  },
-  "cult.fit|security|l1": {
-   "expires": "2026-12-02T15:47:28.623644+00:00",
-   "looked_up": "2026-11-16T10:01:23+00:00",
    "status": "not_found"
   },
   "cult.fit|swe|l2": {
@@ -7761,11 +7751,6 @@
    "status": "found",
    "year": 2025
   },
-  "emiloventures-private-limited|devops|l1": {
-   "expires": "2026-12-02T15:02:06.404796+00:00",
-   "looked_up": "2026-11-14T06:01:18+00:00",
-   "status": "not_found"
-  },
   "emriom-solutions|erp|l1": {
    "expires": "2026-12-07T05:29:16.945549+00:00",
    "looked_up": "2026-11-18T11:01:25+00:00",
@@ -9170,8 +9155,8 @@
   "flavor-catalyst-f-b-consultancy|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T06:32:14.683384+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-02-28T23:45:21.898552+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -10668,8 +10653,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T01:41:40.091334+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-02-25T05:21:35.537273+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -18190,8 +18175,8 @@
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T01:49:08.852374+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-02-26T19:30:01.232612+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.2,
    "sources": [
@@ -20205,8 +20190,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T00:14:52.403325+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-03-04T22:32:03.905309+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -21028,11 +21013,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "seeclearstudio|frontend|l1": {
-   "expires": "2026-12-02T15:40:39.821894+00:00",
-   "looked_up": "2026-11-15T18:01:34+00:00",
-   "status": "not_found"
   },
   "segula-technologies|swe|l1": {
    "expires": "2026-12-03T02:32:19.316451+00:00",
@@ -23308,6 +23288,20 @@
    "status": "found",
    "year": 2025
   },
+  "tensorscore|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-02-24T12:52:03.216896+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
+   "max_lpa": 15.0,
+   "min_lpa": 10.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "teradata|devops|l1": {
    "basis": "base",
    "confidence": "low",
@@ -24432,11 +24426,6 @@
    "looked_up": "2026-11-23T11:01:24+00:00",
    "status": "not_found"
   },
-  "tussle-digital|fullstack|l1": {
-   "expires": "2026-12-02T15:45:57.247702+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
-  },
   "tyson-foods|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -25388,8 +25377,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T22:57:32.411421+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-03-09T07:36:13.575376+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
@@ -25943,8 +25932,8 @@
   "weareuplers|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T21:22:19.742406+00:00",
-   "looked_up": "2026-12-02T15:01:26+00:00",
+   "expires": "2027-03-05T12:41:54.842814+00:00",
+   "looked_up": "2026-12-02T16:01:14+00:00",
    "max_lpa": 50.0,
    "min_lpa": 35.0,
    "sources": [
@@ -25985,11 +25974,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "webs-it-solution|frontend|l1": {
-   "expires": "2026-12-02T15:07:41.068626+00:00",
-   "looked_up": "2026-11-13T07:01:23+00:00",
-   "status": "not_found"
   },
   "wedmegood|swe|l1": {
    "basis": "ctc",
