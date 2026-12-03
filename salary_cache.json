@@ -3072,11 +3072,6 @@
    "status": "found",
    "year": 2026
   },
-  "bcg-x|swe|l1": {
-   "expires": "2026-12-02T23:34:01.770303+00:00",
-   "looked_up": "2026-11-19T15:01:18+00:00",
-   "status": "not_found"
-  },
   "bcits-private-limited|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -4702,11 +4697,6 @@
    "status": "found",
    "year": 2024
   },
-  "cencoraglobal|swe|l2": {
-   "expires": "2026-12-02T23:26:51.745011+00:00",
-   "looked_up": "2026-11-16T12:01:23+00:00",
-   "status": "not_found"
-  },
   "centera-tech|fullstack|l1": {
    "basis": "base",
    "confidence": "low",
@@ -5238,8 +5228,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T11:23:27.042855+00:00",
-   "looked_up": "2026-12-02T23:01:28+00:00",
+   "expires": "2027-03-04T14:36:09.359923+00:00",
+   "looked_up": "2026-12-03T00:01:25+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -10608,8 +10598,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T02:38:38.600945+00:00",
-   "looked_up": "2026-12-02T23:01:28+00:00",
+   "expires": "2027-03-01T21:23:43.390657+00:00",
+   "looked_up": "2026-12-03T00:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20135,8 +20125,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T23:51:14.034112+00:00",
-   "looked_up": "2026-12-02T23:01:28+00:00",
+   "expires": "2027-02-24T05:26:20.044601+00:00",
+   "looked_up": "2026-12-03T00:01:25+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -23216,8 +23206,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T11:35:58.049355+00:00",
-   "looked_up": "2026-12-02T23:01:28+00:00",
+   "expires": "2027-02-28T05:53:00.948962+00:00",
+   "looked_up": "2026-12-03T00:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25297,8 +25287,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T14:49:40.019443+00:00",
-   "looked_up": "2026-12-02T23:01:28+00:00",
+   "expires": "2027-03-06T11:22:02.321507+00:00",
+   "looked_up": "2026-12-03T00:01:25+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
@@ -26019,11 +26009,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "welocalize|swe|l1": {
-   "expires": "2026-12-02T23:16:05.409283+00:00",
-   "looked_up": "2026-11-18T09:01:19+00:00",
-   "status": "not_found"
   },
   "western-digital|swe|l1": {
    "basis": "ctc",
@@ -27046,7 +27031,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
