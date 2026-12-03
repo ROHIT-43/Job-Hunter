@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T17:53:44.074274+00:00",
-   "looked_up": "2026-12-03T13:01:22+00:00",
+   "expires": "2027-03-05T23:58:27.641004+00:00",
+   "looked_up": "2026-12-03T13:28:38+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1712,8 +1712,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T02:27:20.802326+00:00",
-   "looked_up": "2026-12-03T13:01:22+00:00",
+   "expires": "2027-02-27T08:40:48.763805+00:00",
+   "looked_up": "2026-12-03T13:28:38+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -9863,11 +9863,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "globant|data|l1": {
-   "expires": "2026-12-03T13:02:05.094437+00:00",
-   "looked_up": "2026-11-13T13:01:23+00:00",
-   "status": "not_found"
   },
   "globant|erp|l1": {
    "expires": "2026-12-05T20:42:55.821071+00:00",
@@ -20018,8 +20013,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T00:05:37.898839+00:00",
-   "looked_up": "2026-12-03T13:01:22+00:00",
+   "expires": "2027-03-08T21:07:53.229259+00:00",
+   "looked_up": "2026-12-03T13:28:38+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -20909,8 +20904,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T14:59:06.024950+00:00",
-   "looked_up": "2026-12-03T13:01:22+00:00",
+   "expires": "2027-03-09T18:59:02.151836+00:00",
+   "looked_up": "2026-12-03T13:28:38+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -23083,8 +23078,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T13:41:02.670765+00:00",
-   "looked_up": "2026-12-03T13:01:22+00:00",
+   "expires": "2027-03-03T17:19:30.016979+00:00",
+   "looked_up": "2026-12-03T13:28:38+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
