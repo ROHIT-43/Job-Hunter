@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T15:41:50.985362+00:00",
-   "looked_up": "2026-12-03T11:01:26+00:00",
+   "expires": "2027-03-01T04:08:03.494861+00:00",
+   "looked_up": "2026-12-03T12:01:23+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1712,8 +1712,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T12:39:17.074206+00:00",
-   "looked_up": "2026-12-03T11:01:26+00:00",
+   "expires": "2027-03-06T10:09:23.366085+00:00",
+   "looked_up": "2026-12-03T12:01:23+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -10546,8 +10546,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T00:09:04.925417+00:00",
-   "looked_up": "2026-12-03T11:01:26+00:00",
+   "expires": "2027-03-01T12:41:01.173138+00:00",
+   "looked_up": "2026-12-03T12:01:23+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -17661,11 +17661,6 @@
    "status": "found",
    "year": 2024
   },
-  "osfin-ai|devops|l1": {
-   "expires": "2026-12-03T11:03:44.886896+00:00",
-   "looked_up": "2026-11-17T13:01:24+00:00",
-   "status": "not_found"
-  },
   "osheeva|swe|l1": {
    "expires": "2026-12-04T19:31:12.586431+00:00",
    "looked_up": "2026-11-19T15:01:18+00:00",
@@ -20038,8 +20033,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T11:09:02.746814+00:00",
-   "looked_up": "2026-12-03T11:01:26+00:00",
+   "expires": "2027-03-08T11:50:25.930354+00:00",
+   "looked_up": "2026-12-03T12:01:23+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -20929,8 +20924,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T04:37:30.539322+00:00",
-   "looked_up": "2026-12-03T11:01:26+00:00",
+   "expires": "2027-02-28T00:10:56.986952+00:00",
+   "looked_up": "2026-12-03T12:01:23+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -23103,8 +23098,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T10:06:29.888285+00:00",
-   "looked_up": "2026-12-03T11:01:26+00:00",
+   "expires": "2027-03-09T00:52:57.118358+00:00",
+   "looked_up": "2026-12-03T12:01:23+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
