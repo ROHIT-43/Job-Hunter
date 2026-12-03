@@ -1698,8 +1698,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T09:20:52.428180+00:00",
-   "looked_up": "2026-12-03T08:01:20+00:00",
+   "expires": "2027-02-25T13:50:52.860159+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -5207,8 +5207,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T05:05:52.654555+00:00",
-   "looked_up": "2026-12-03T08:01:20+00:00",
+   "expires": "2027-02-25T18:50:52.505038+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5812,11 +5812,6 @@
     }
    ],
    "status": "found"
-  },
-  "connectwise|swe|l2": {
-   "expires": "2026-12-03T08:42:06.704781+00:00",
-   "looked_up": "2026-11-23T11:01:24+00:00",
-   "status": "not_found"
   },
   "connexiongroup|swe|l1": {
    "basis": "ctc",
@@ -10542,8 +10537,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T10:32:55.161024+00:00",
-   "looked_up": "2026-12-03T08:01:20+00:00",
+   "expires": "2027-03-04T21:34:11.370757+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20039,8 +20034,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T16:53:24.073019+00:00",
-   "looked_up": "2026-12-03T08:01:20+00:00",
+   "expires": "2027-03-04T08:49:12.387804+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -20649,11 +20644,6 @@
    "status": "found",
    "year": 2026
   },
-  "scale_wave|data|l1": {
-   "expires": "2026-12-03T08:10:08.209714+00:00",
-   "looked_up": "2026-11-16T08:06:20+00:00",
-   "status": "not_found"
-  },
   "scan-it-|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20931,6 +20921,20 @@
    ],
    "status": "found",
    "year": 2025
+  },
+  "shade-energy|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-02-27T05:44:16.672310+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
+   "max_lpa": 3.0,
+   "min_lpa": 3.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "sharda-consultancy-services-staffingsoftwareservices|devops|l1": {
    "basis": "posted",
@@ -23100,8 +23104,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T19:45:25.951741+00:00",
-   "looked_up": "2026-12-03T08:01:20+00:00",
+   "expires": "2027-03-09T21:06:53.884369+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -24297,11 +24301,6 @@
    ],
    "status": "found"
   },
-  "uffizio-india-software|devops|l1": {
-   "expires": "2026-12-03T08:25:44.360923+00:00",
-   "looked_up": "2026-11-19T20:01:16+00:00",
-   "status": "not_found"
-  },
   "uipath|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -25181,8 +25180,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T11:51:34.159691+00:00",
-   "looked_up": "2026-12-03T08:01:20+00:00",
+   "expires": "2027-03-04T18:03:15.531516+00:00",
+   "looked_up": "2026-12-03T09:01:18+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
