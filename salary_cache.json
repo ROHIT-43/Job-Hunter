@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T05:07:15.625415+00:00",
-   "looked_up": "2026-12-03T14:01:39+00:00",
+   "expires": "2027-03-10T01:16:16.119174+00:00",
+   "looked_up": "2026-12-03T15:01:24+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -710,11 +710,6 @@
   "agdova-technologies|swe|l1": {
    "expires": "2026-12-10T05:28:23.708608+00:00",
    "looked_up": "2026-11-19T20:01:16+00:00",
-   "status": "not_found"
-  },
-  "agilent-technologies|swe|l1": {
-   "expires": "2026-12-03T14:16:39.846876+00:00",
-   "looked_up": "2026-11-14T00:01:25+00:00",
    "status": "not_found"
   },
   "ai-vidya|swe|l1": {
@@ -1712,8 +1707,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T23:48:07.624368+00:00",
-   "looked_up": "2026-12-03T14:01:39+00:00",
+   "expires": "2027-02-25T16:43:47.354610+00:00",
+   "looked_up": "2026-12-03T15:01:24+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -2269,11 +2264,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "ascendion|frontend|l1": {
-   "expires": "2026-12-03T14:41:22.401793+00:00",
-   "looked_up": "2026-11-17T10:01:29+00:00",
-   "status": "not_found"
   },
   "ascendion|fullstack|l1": {
    "basis": "ctc",
@@ -16485,11 +16475,6 @@
    "looked_up": "2026-11-18T13:01:19+00:00",
    "status": "not_found"
   },
-  "neurodrift|data|l1": {
-   "expires": "2026-12-03T14:32:54.234918+00:00",
-   "looked_up": "2026-11-19T08:01:19+00:00",
-   "status": "not_found"
-  },
   "neurodrift|fullstack|l1": {
    "expires": "2026-12-05T13:10:19.927674+00:00",
    "looked_up": "2026-11-15T03:01:25+00:00",
@@ -20904,8 +20889,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T08:27:32.752997+00:00",
-   "looked_up": "2026-12-03T14:01:39+00:00",
+   "expires": "2027-03-07T12:06:44.043158+00:00",
+   "looked_up": "2026-12-03T15:01:24+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -23078,8 +23063,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T00:41:48.305109+00:00",
-   "looked_up": "2026-12-03T14:01:39+00:00",
+   "expires": "2027-03-04T03:51:29.501753+00:00",
+   "looked_up": "2026-12-03T15:01:24+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
