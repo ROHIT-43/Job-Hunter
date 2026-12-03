@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T05:56:15.181238+00:00",
-   "looked_up": "2026-12-03T10:01:21+00:00",
+   "expires": "2027-02-25T15:41:50.985362+00:00",
+   "looked_up": "2026-12-03T11:01:26+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1712,8 +1712,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T11:11:51.126600+00:00",
-   "looked_up": "2026-12-03T10:01:21+00:00",
+   "expires": "2027-02-24T12:39:17.074206+00:00",
+   "looked_up": "2026-12-03T11:01:26+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -3979,11 +3979,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "broalldone|swe|l1": {
-   "expires": "2026-12-03T10:39:37.589860+00:00",
-   "looked_up": "2026-11-16T20:01:18+00:00",
-   "status": "not_found"
   },
   "broccoli-com|swe|l2": {
    "expires": "2026-12-07T15:33:49.482838+00:00",
@@ -10551,8 +10546,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T13:21:21.001951+00:00",
-   "looked_up": "2026-12-03T10:01:21+00:00",
+   "expires": "2027-03-10T00:09:04.925417+00:00",
+   "looked_up": "2026-12-03T11:01:26+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -14485,11 +14480,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "lswpl|swe|l1": {
-   "expires": "2026-12-03T10:55:32.559673+00:00",
-   "looked_up": "2026-11-23T10:01:22+00:00",
-   "status": "not_found"
   },
   "ltimindtree|swe|l1": {
    "basis": "ctc",
@@ -20048,8 +20038,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T05:08:50.688597+00:00",
-   "looked_up": "2026-12-03T10:01:21+00:00",
+   "expires": "2027-02-26T11:09:02.746814+00:00",
+   "looked_up": "2026-12-03T11:01:26+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -20939,8 +20929,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T23:56:53.939875+00:00",
-   "looked_up": "2026-12-03T10:01:21+00:00",
+   "expires": "2027-02-28T04:37:30.539322+00:00",
+   "looked_up": "2026-12-03T11:01:26+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -21358,11 +21348,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "skywebtech|frontend|l1": {
-   "expires": "2026-12-03T10:25:30.363060+00:00",
-   "looked_up": "2026-11-13T13:01:23+00:00",
-   "status": "not_found"
   },
   "slbglobal|swe|l1": {
    "basis": "ctc",
@@ -23118,8 +23103,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T20:08:12.166787+00:00",
-   "looked_up": "2026-12-03T10:01:21+00:00",
+   "expires": "2027-02-25T10:06:29.888285+00:00",
+   "looked_up": "2026-12-03T11:01:26+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -26268,11 +26253,6 @@
     }
    ],
    "status": "found"
-  },
-  "yachtlocharter|fullstack|l1": {
-   "expires": "2026-12-03T10:12:10.550693+00:00",
-   "looked_up": "2026-11-13T11:01:24+00:00",
-   "status": "not_found"
   },
   "yaliaerospace|swe|l1": {
    "expires": "2026-12-10T05:45:52.356133+00:00",
