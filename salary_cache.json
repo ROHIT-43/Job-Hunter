@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T04:08:03.494861+00:00",
-   "looked_up": "2026-12-03T12:01:23+00:00",
+   "expires": "2027-02-28T17:53:44.074274+00:00",
+   "looked_up": "2026-12-03T13:01:22+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1712,8 +1712,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T10:09:23.366085+00:00",
-   "looked_up": "2026-12-03T12:01:23+00:00",
+   "expires": "2027-03-04T02:27:20.802326+00:00",
+   "looked_up": "2026-12-03T13:01:22+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -5872,11 +5872,6 @@
   "continental-industry|swe|l1": {
    "expires": "2026-12-07T18:01:02.198623+00:00",
    "looked_up": "2026-11-23T05:01:20+00:00",
-   "status": "not_found"
-  },
-  "convegenius|data|l1": {
-   "expires": "2026-12-03T12:25:29.238021+00:00",
-   "looked_up": "2026-11-16T08:06:20+00:00",
    "status": "not_found"
   },
   "convergint-asia-pacific|swe|l1": {
@@ -10546,8 +10541,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T12:41:01.173138+00:00",
-   "looked_up": "2026-12-03T12:01:23+00:00",
+   "expires": "2027-03-04T06:09:06.679615+00:00",
+   "looked_up": "2026-12-03T13:01:22+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12097,11 +12092,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "infoblox|security|l1": {
-   "expires": "2026-12-03T12:59:50.649484+00:00",
-   "looked_up": "2026-11-13T17:01:26+00:00",
-   "status": "not_found"
   },
   "infoblox|swe|l1": {
    "basis": "ctc",
@@ -16526,11 +16516,6 @@
    "status": "found",
    "year": 2026
   },
-  "nextdealnow|mobile|l1": {
-   "expires": "2026-12-03T12:09:29.613319+00:00",
-   "looked_up": "2026-11-17T21:01:22+00:00",
-   "status": "not_found"
-  },
   "nextpowerinc|devops|l1": {
    "expires": "2026-12-04T14:55:29.428975+00:00",
    "looked_up": "2026-11-20T10:01:15+00:00",
@@ -20033,8 +20018,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T11:50:25.930354+00:00",
-   "looked_up": "2026-12-03T12:01:23+00:00",
+   "expires": "2027-03-05T00:05:37.898839+00:00",
+   "looked_up": "2026-12-03T13:01:22+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -20924,8 +20909,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T00:10:56.986952+00:00",
-   "looked_up": "2026-12-03T12:01:23+00:00",
+   "expires": "2027-02-25T14:59:06.024950+00:00",
+   "looked_up": "2026-12-03T13:01:22+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -23098,8 +23083,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T00:52:57.118358+00:00",
-   "looked_up": "2026-12-03T12:01:23+00:00",
+   "expires": "2027-03-02T13:41:02.670765+00:00",
+   "looked_up": "2026-12-03T13:01:22+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25491,11 +25476,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "vysystems|frontend|l1": {
-   "expires": "2026-12-03T12:37:48.555775+00:00",
-   "looked_up": "2026-11-13T11:01:24+00:00",
-   "status": "not_found"
   },
   "vysystems|swe|l1": {
    "expires": "2026-12-08T14:46:36.059122+00:00",
