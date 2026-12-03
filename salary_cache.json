@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T01:16:16.119174+00:00",
-   "looked_up": "2026-12-03T15:01:24+00:00",
+   "expires": "2027-02-26T06:06:45.432336+00:00",
+   "looked_up": "2026-12-03T16:01:31+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1707,8 +1707,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T16:43:47.354610+00:00",
-   "looked_up": "2026-12-03T15:01:24+00:00",
+   "expires": "2027-03-06T16:30:39.449056+00:00",
+   "looked_up": "2026-12-03T16:01:31+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -2385,11 +2385,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "asurion-india-gcc1|data|l1": {
-   "expires": "2026-12-03T15:35:25.562892+00:00",
-   "looked_up": "2026-11-18T10:01:16+00:00",
-   "status": "not_found"
   },
   "asurion-india-gcc1|devops|l1": {
    "expires": "2026-12-09T04:35:22.115189+00:00",
@@ -5159,11 +5154,6 @@
   "coalition-against-financial-crime|frontend|l1": {
    "expires": "2026-12-03T18:46:24.901363+00:00",
    "looked_up": "2026-11-16T01:01:34+00:00",
-   "status": "not_found"
-  },
-  "code-rustlers|mobile|l1": {
-   "expires": "2026-12-03T15:55:03.528580+00:00",
-   "looked_up": "2026-11-14T07:01:19+00:00",
    "status": "not_found"
   },
   "code-vyasa|data|l1": {
@@ -9595,11 +9585,6 @@
   "georgia-it-inc-|swe|l1": {
    "expires": "2026-12-07T14:33:39.319161+00:00",
    "looked_up": "2026-11-17T18:01:39+00:00",
-   "status": "not_found"
-  },
-  "georgiatek-systems-inc|erp|l1": {
-   "expires": "2026-12-03T15:51:41.702720+00:00",
-   "looked_up": "2026-11-13T20:01:24+00:00",
    "status": "not_found"
   },
   "getvisitapp|fullstack|l1": {
@@ -20889,8 +20874,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T12:06:44.043158+00:00",
-   "looked_up": "2026-12-03T15:01:24+00:00",
+   "expires": "2027-03-06T13:23:17.849276+00:00",
+   "looked_up": "2026-12-03T16:01:31+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22360,6 +22345,20 @@
    "looked_up": "2026-11-16T07:01:31+00:00",
    "status": "not_found"
   },
+  "talentoj|mobile|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-04T18:10:30.602919+00:00",
+   "looked_up": "2026-12-03T16:01:31+00:00",
+   "max_lpa": 20.0,
+   "min_lpa": 12.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "talentrix-digital|swe|l1": {
    "expires": "2026-12-14T11:50:19.766825+00:00",
    "looked_up": "2026-11-23T13:01:22+00:00",
@@ -22969,11 +22968,6 @@
    "status": "found",
    "year": 2025
   },
-  "techsprout-ai-labs-private-limited|swe|l1": {
-   "expires": "2026-12-03T15:30:09.338127+00:00",
-   "looked_up": "2026-11-18T13:01:19+00:00",
-   "status": "not_found"
-  },
   "techwave-technology|fullstack|l1": {
    "expires": "2026-12-08T21:23:40.071078+00:00",
    "looked_up": "2026-11-18T07:01:34+00:00",
@@ -23405,8 +23399,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-01-30T14:00:37.091660+00:00",
-   "looked_up": "2026-11-03T16:01:30+00:00",
+   "expires": "2027-02-25T15:16:09.971233+00:00",
+   "looked_up": "2026-12-03T16:01:31+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
