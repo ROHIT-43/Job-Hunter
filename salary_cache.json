@@ -991,11 +991,6 @@
    "looked_up": "2026-11-16T18:01:20+00:00",
    "status": "not_found"
   },
-  "algohire|swe|l1": {
-   "expires": "2026-12-03T00:21:46.803668+00:00",
-   "looked_up": "2026-11-16T09:01:46+00:00",
-   "status": "not_found"
-  },
   "algoleap|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -1552,11 +1547,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "amplio-invest|fullstack|l1": {
-   "expires": "2026-12-03T00:47:28.713391+00:00",
-   "looked_up": "2026-11-13T07:01:23+00:00",
-   "status": "not_found"
   },
   "analogyxbi|data|l1": {
    "basis": "posted",
@@ -3048,11 +3038,6 @@
   },
   "basf|devops|l1": {
    "expires": "2026-12-10T00:57:49.296364+00:00",
-   "looked_up": "2026-11-19T11:01:19+00:00",
-   "status": "not_found"
-  },
-  "basf|erp|l1": {
-   "expires": "2026-12-03T00:19:34.191977+00:00",
    "looked_up": "2026-11-19T11:01:19+00:00",
    "status": "not_found"
   },
@@ -5228,8 +5213,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T14:36:09.359923+00:00",
-   "looked_up": "2026-12-03T00:01:25+00:00",
+   "expires": "2027-03-04T13:03:14.665535+00:00",
+   "looked_up": "2026-12-03T01:01:25+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -10598,8 +10583,8 @@
   "hashtag_socials|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T21:23:43.390657+00:00",
-   "looked_up": "2026-12-03T00:01:25+00:00",
+   "expires": "2027-02-25T01:29:22.557215+00:00",
+   "looked_up": "2026-12-03T01:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20125,8 +20110,8 @@
   "roi-hunt|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-24T05:26:20.044601+00:00",
-   "looked_up": "2026-12-03T00:01:25+00:00",
+   "expires": "2027-03-03T00:38:12.813330+00:00",
+   "looked_up": "2026-12-03T01:01:25+00:00",
    "max_lpa": 4.2,
    "min_lpa": 1.8,
    "sources": [
@@ -20673,11 +20658,6 @@
    "looked_up": "2026-11-19T01:01:20+00:00",
    "status": "not_found"
   },
-  "sarv-com|devops|l1": {
-   "expires": "2026-12-03T00:34:48.125681+00:00",
-   "looked_up": "2026-11-19T10:01:15+00:00",
-   "status": "not_found"
-  },
   "saskentechnologieslimited|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -21147,11 +21127,6 @@
     }
    ],
    "status": "found"
-  },
-  "shriramgeneralinsurance|swe|l1": {
-   "expires": "2026-12-03T00:20:37.337553+00:00",
-   "looked_up": "2026-11-13T07:57:00+00:00",
-   "status": "not_found"
   },
   "shyam-kumar-sahoo|swe|l1": {
    "basis": "ctc",
@@ -23206,8 +23181,8 @@
   "tensorscore|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T05:53:00.948962+00:00",
-   "looked_up": "2026-12-03T00:01:25+00:00",
+   "expires": "2027-02-25T21:04:21.056225+00:00",
+   "looked_up": "2026-12-03T01:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25287,8 +25262,8 @@
   "viralchilly|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T11:22:02.321507+00:00",
-   "looked_up": "2026-12-03T00:01:25+00:00",
+   "expires": "2027-02-25T19:25:16.617729+00:00",
+   "looked_up": "2026-12-03T01:01:25+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.2,
    "sources": [
