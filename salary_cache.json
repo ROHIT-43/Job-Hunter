@@ -641,8 +641,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T11:30:53.841453+00:00",
-   "looked_up": "2026-12-03T17:01:24+00:00",
+   "expires": "2027-03-05T07:05:15.434639+00:00",
+   "looked_up": "2026-12-03T18:01:39+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1707,8 +1707,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T13:16:46.760128+00:00",
-   "looked_up": "2026-12-03T17:01:24+00:00",
+   "expires": "2027-02-28T04:51:35.931087+00:00",
+   "looked_up": "2026-12-03T18:01:39+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -2350,11 +2350,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "aspirox-private-limited|swe|l1": {
-   "expires": "2026-12-03T17:42:43.688203+00:00",
-   "looked_up": "2026-11-23T04:01:18+00:00",
-   "status": "not_found"
   },
   "assesshub|fullstack|l1": {
    "basis": "posted",
@@ -14012,8 +14007,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T11:08:20.013463+00:00",
-   "looked_up": "2026-12-03T17:01:24+00:00",
+   "expires": "2027-03-03T19:54:54.468916+00:00",
+   "looked_up": "2026-12-03T18:01:39+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -17049,11 +17044,6 @@
    "status": "found",
    "year": 2026
   },
-  "nxtwave-future-ai-technology|mobile|l1": {
-   "expires": "2026-12-03T17:31:37.762290+00:00",
-   "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
-  },
   "o-hi-social-network|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -17240,11 +17230,6 @@
   "one-katha-at-a-time|swe|l1": {
    "expires": "2026-12-07T02:35:02.505363+00:00",
    "looked_up": "2026-11-16T18:01:20+00:00",
-   "status": "not_found"
-  },
-  "onehook|swe|l1": {
-   "expires": "2026-12-03T17:33:57.188604+00:00",
-   "looked_up": "2026-11-20T17:01:23+00:00",
    "status": "not_found"
   },
   "onehousehq|swe|l1": {
@@ -20888,8 +20873,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T10:44:17.994723+00:00",
-   "looked_up": "2026-12-03T17:01:24+00:00",
+   "expires": "2027-02-27T18:27:19.826170+00:00",
+   "looked_up": "2026-12-03T18:01:39+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22362,8 +22347,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T02:43:10.490314+00:00",
-   "looked_up": "2026-12-03T17:01:24+00:00",
+   "expires": "2027-02-26T07:40:18.267676+00:00",
+   "looked_up": "2026-12-03T18:01:39+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23413,8 +23398,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T13:15:37.453597+00:00",
-   "looked_up": "2026-12-03T17:01:24+00:00",
+   "expires": "2027-02-27T22:28:14.282944+00:00",
+   "looked_up": "2026-12-03T18:01:39+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
