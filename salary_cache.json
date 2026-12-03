@@ -460,11 +460,6 @@
    "status": "found",
    "year": null
   },
-  "acnovate-corporation|erp|l1": {
-   "expires": "2026-12-03T18:11:10.053369+00:00",
-   "looked_up": "2026-11-19T16:01:17+00:00",
-   "status": "not_found"
-  },
   "acttconnect20|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -641,8 +636,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T07:05:15.434639+00:00",
-   "looked_up": "2026-12-03T18:01:39+00:00",
+   "expires": "2027-03-01T08:23:17.585562+00:00",
+   "looked_up": "2026-12-03T19:01:19+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1707,8 +1702,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T04:51:35.931087+00:00",
-   "looked_up": "2026-12-03T18:01:39+00:00",
+   "expires": "2027-02-25T12:09:59.533274+00:00",
+   "looked_up": "2026-12-03T19:01:19+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -2712,11 +2707,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "avoca-ai|swe|l1": {
-   "expires": "2026-12-03T18:16:28.195223+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
   },
   "axalonsystems|swe|l1": {
    "basis": "posted",
@@ -5145,11 +5135,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "coalition-against-financial-crime|frontend|l1": {
-   "expires": "2026-12-03T18:46:24.901363+00:00",
-   "looked_up": "2026-11-16T01:01:34+00:00",
-   "status": "not_found"
   },
   "code-vyasa|data|l1": {
    "basis": "ctc",
@@ -14007,8 +13992,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T19:54:54.468916+00:00",
-   "looked_up": "2026-12-03T18:01:39+00:00",
+   "expires": "2027-03-07T14:01:35.533169+00:00",
+   "looked_up": "2026-12-03T19:01:19+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -15291,11 +15276,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "megawin-switchgear-private-limited|swe|l1": {
-   "expires": "2026-12-03T18:11:51.061738+00:00",
-   "looked_up": "2026-11-14T03:01:31+00:00",
-   "status": "not_found"
   },
   "meprotech|swe|l1": {
    "expires": "2026-12-09T01:51:46.592253+00:00",
@@ -20873,8 +20853,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T18:27:19.826170+00:00",
-   "looked_up": "2026-12-03T18:01:39+00:00",
+   "expires": "2027-02-27T10:49:04.214236+00:00",
+   "looked_up": "2026-12-03T19:01:19+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22347,8 +22327,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T07:40:18.267676+00:00",
-   "looked_up": "2026-12-03T18:01:39+00:00",
+   "expires": "2027-02-27T17:19:13.717607+00:00",
+   "looked_up": "2026-12-03T19:01:19+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23398,8 +23378,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T22:28:14.282944+00:00",
-   "looked_up": "2026-12-03T18:01:39+00:00",
+   "expires": "2027-03-09T00:01:09.660317+00:00",
+   "looked_up": "2026-12-03T19:01:19+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
