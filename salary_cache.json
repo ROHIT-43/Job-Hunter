@@ -5121,8 +5121,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T00:31:57.235870+00:00",
-   "looked_up": "2026-12-04T19:01:22+00:00",
+   "expires": "2027-03-03T07:53:29.580000+00:00",
+   "looked_up": "2026-12-04T20:01:18+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5782,8 +5782,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T04:53:03.418393+00:00",
-   "looked_up": "2026-12-04T19:01:22+00:00",
+   "expires": "2027-02-26T05:15:05.793471+00:00",
+   "looked_up": "2026-12-04T20:01:18+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -6970,11 +6970,6 @@
     }
    ],
    "status": "found"
-  },
-  "digitalindiacorporation|mobile|l1": {
-   "expires": "2026-12-04T19:45:53.008186+00:00",
-   "looked_up": "2026-11-17T05:01:20+00:00",
-   "status": "not_found"
   },
   "digitalmonkiot|mobile|l1": {
    "basis": "base",
@@ -10111,11 +10106,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "groveda-global|frontend|l1": {
-   "expires": "2026-12-04T19:42:46.354915+00:00",
-   "looked_up": "2026-11-23T09:01:38+00:00",
-   "status": "not_found"
   },
   "growthheist|devops|l1": {
    "basis": "posted",
@@ -16309,11 +16299,6 @@
    "status": "found",
    "year": 2026
   },
-  "neysaai|security|l1": {
-   "expires": "2026-12-04T19:26:50.298397+00:00",
-   "looked_up": "2026-11-22T05:01:19+00:00",
-   "status": "not_found"
-  },
   "nice-systems|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -17398,11 +17383,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "osheeva|swe|l1": {
-   "expires": "2026-12-04T19:31:12.586431+00:00",
-   "looked_up": "2026-11-19T15:01:18+00:00",
-   "status": "not_found"
   },
   "ottogroup-one-o|swe|l1": {
    "expires": "2026-12-08T05:08:18.478407+00:00",
@@ -19978,8 +19958,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T18:07:56.411131+00:00",
-   "looked_up": "2026-12-04T19:01:22+00:00",
+   "expires": "2027-03-10T09:38:50.418420+00:00",
+   "looked_up": "2026-12-04T20:01:18+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20138,8 +20118,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T10:17:28.380972+00:00",
-   "looked_up": "2026-12-04T19:01:22+00:00",
+   "expires": "2027-02-26T05:26:21.924739+00:00",
+   "looked_up": "2026-12-04T20:01:18+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22560,11 +22540,6 @@
    "status": "found",
    "year": 2026
   },
-  "tech-t7-innovations|swe|l1": {
-   "expires": "2026-12-04T19:20:59.885655+00:00",
-   "looked_up": "2026-11-19T12:01:21+00:00",
-   "status": "not_found"
-  },
   "techcognics-pvt-ltd|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -22837,8 +22812,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T23:17:12.184780+00:00",
-   "looked_up": "2026-12-04T19:01:22+00:00",
+   "expires": "2027-03-07T23:04:09.854924+00:00",
+   "looked_up": "2026-12-04T20:01:18+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
