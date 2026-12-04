@@ -4916,11 +4916,6 @@
    "status": "found",
    "year": 2025
   },
-  "clanxai|swe|l1": {
-   "expires": "2026-12-04T18:19:28.400296+00:00",
-   "looked_up": "2026-11-17T06:01:18+00:00",
-   "status": "not_found"
-  },
   "claranet-india|devops|l1": {
    "expires": "2026-12-07T20:19:21.981687+00:00",
    "looked_up": "2026-11-18T15:01:28+00:00",
@@ -5126,8 +5121,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T09:09:35.455650+00:00",
-   "looked_up": "2026-12-04T18:03:48+00:00",
+   "expires": "2027-02-26T00:31:57.235870+00:00",
+   "looked_up": "2026-12-04T19:01:22+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5787,8 +5782,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T19:16:55.683034+00:00",
-   "looked_up": "2026-12-04T18:03:48+00:00",
+   "expires": "2027-03-02T04:53:03.418393+00:00",
+   "looked_up": "2026-12-04T19:01:22+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -6800,11 +6795,6 @@
    "looked_up": "2026-11-20T12:01:22+00:00",
    "status": "not_found"
   },
-  "dgn-technologies-inc|erp|l1": {
-   "expires": "2026-12-04T18:11:28.336088+00:00",
-   "looked_up": "2026-11-17T10:01:29+00:00",
-   "status": "not_found"
-  },
   "dhl|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -7427,11 +7417,6 @@
   "edurun-virtuoso-pvt-ltd|devops|l1": {
    "expires": "2026-12-12T19:58:44.230611+00:00",
    "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
-  },
-  "effulgent-inc|fullstack|l1": {
-   "expires": "2026-12-04T19:00:10.356342+00:00",
-   "looked_up": "2026-11-17T04:01:21+00:00",
    "status": "not_found"
   },
   "eglogics-softech|swe|l1": {
@@ -12588,11 +12573,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "iris-software-inc.|devops|l1": {
-   "expires": "2026-12-04T18:42:41.512775+00:00",
-   "looked_up": "2026-11-19T19:01:18+00:00",
-   "status": "not_found"
   },
   "isecurion|security|l1": {
    "expires": "2026-12-09T08:24:54.658148+00:00",
@@ -18011,11 +17991,6 @@
    "status": "found",
    "year": 2024
   },
-  "pixelcode-technologies|security|l1": {
-   "expires": "2026-12-04T18:33:41.896719+00:00",
-   "looked_up": "2026-11-22T03:01:22+00:00",
-   "status": "not_found"
-  },
   "planfirma-technologies-private-limited|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20003,8 +19978,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-25T23:01:25.030649+00:00",
-   "looked_up": "2026-12-04T18:03:48+00:00",
+   "expires": "2027-02-27T18:07:56.411131+00:00",
+   "looked_up": "2026-12-04T19:01:22+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20163,8 +20138,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T07:42:22.939142+00:00",
-   "looked_up": "2026-12-04T18:03:48+00:00",
+   "expires": "2027-03-08T10:17:28.380972+00:00",
+   "looked_up": "2026-12-04T19:01:22+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22862,8 +22837,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T06:07:33.320260+00:00",
-   "looked_up": "2026-12-04T18:03:48+00:00",
+   "expires": "2027-02-27T23:17:12.184780+00:00",
+   "looked_up": "2026-12-04T19:01:22+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24659,11 +24634,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "vanguard-india|swe|l1": {
-   "expires": "2026-12-04T18:15:51.624692+00:00",
-   "looked_up": "2026-11-17T06:01:18+00:00",
-   "status": "not_found"
   },
   "vanguard|swe|l1": {
    "basis": "ctc",
