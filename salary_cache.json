@@ -5126,8 +5126,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T18:40:01.888990+00:00",
-   "looked_up": "2026-12-04T17:01:33+00:00",
+   "expires": "2027-03-05T10:03:11.793007+00:00",
+   "looked_up": "2026-12-04T17:57:46+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5787,8 +5787,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T02:03:25.362675+00:00",
-   "looked_up": "2026-12-04T17:01:33+00:00",
+   "expires": "2027-02-28T07:10:26.016137+00:00",
+   "looked_up": "2026-12-04T17:57:46+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -6373,11 +6373,6 @@
   "data-eminence|devops|l1": {
    "expires": "2026-12-05T08:14:00.001852+00:00",
    "looked_up": "2026-11-16T17:01:27+00:00",
-   "status": "not_found"
-  },
-  "data-eminence|mobile|l1": {
-   "expires": "2026-12-04T17:15:37.831952+00:00",
-   "looked_up": "2026-11-21T07:01:20+00:00",
    "status": "not_found"
   },
   "datamatics|security|l1": {
@@ -20008,8 +20003,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T19:49:53.407143+00:00",
-   "looked_up": "2026-12-04T17:01:33+00:00",
+   "expires": "2027-02-26T21:32:12.300967+00:00",
+   "looked_up": "2026-12-04T17:57:46+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20168,8 +20163,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T22:56:26.033950+00:00",
-   "looked_up": "2026-12-04T17:01:33+00:00",
+   "expires": "2027-03-04T18:01:40.394329+00:00",
+   "looked_up": "2026-12-04T17:57:46+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22867,8 +22862,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T03:25:17.517216+00:00",
-   "looked_up": "2026-12-04T17:01:33+00:00",
+   "expires": "2027-03-05T00:19:50.454321+00:00",
+   "looked_up": "2026-12-04T17:57:46+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
