@@ -631,8 +631,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T02:28:51.070956+00:00",
-   "looked_up": "2026-12-04T07:01:24+00:00",
+   "expires": "2027-02-28T04:27:49.132452+00:00",
+   "looked_up": "2026-12-04T08:01:32+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -3558,11 +3558,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "boardapp|devops|l1": {
-   "expires": "2026-12-04T07:50:46.639916+00:00",
-   "looked_up": "2026-11-16T18:01:20+00:00",
-   "status": "not_found"
   },
   "boeing|fullstack|l1": {
    "basis": "ctc",
@@ -9444,11 +9439,6 @@
    "status": "found",
    "year": 2026
   },
-  "geekssolutions|devops|l1": {
-   "expires": "2026-12-04T07:11:37.467131+00:00",
-   "looked_up": "2026-11-19T07:01:25+00:00",
-   "status": "not_found"
-  },
   "geminatesolutions|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -13922,8 +13912,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T12:12:12.421425+00:00",
-   "looked_up": "2026-12-04T07:01:24+00:00",
+   "expires": "2027-03-01T06:51:05.373708+00:00",
+   "looked_up": "2026-12-04T08:01:32+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -14177,11 +14167,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "littlebig-connection|swe|l1": {
-   "expires": "2026-12-04T07:04:49.947927+00:00",
-   "looked_up": "2026-11-17T13:01:24+00:00",
-   "status": "not_found"
   },
   "livesupr|swe|l1": {
    "basis": "posted",
@@ -16475,11 +16460,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "nikah-forever|swe|l1": {
-   "expires": "2026-12-04T07:11:33.161509+00:00",
-   "looked_up": "2026-11-18T11:01:25+00:00",
-   "status": "not_found"
   },
   "nike|swe|l1": {
    "basis": "ctc",
@@ -20738,8 +20718,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T21:21:50.008971+00:00",
-   "looked_up": "2026-12-04T07:01:24+00:00",
+   "expires": "2027-03-04T01:10:44.001835+00:00",
+   "looked_up": "2026-12-04T08:01:32+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22207,8 +22187,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T01:47:22.069005+00:00",
-   "looked_up": "2026-12-04T07:01:24+00:00",
+   "expires": "2027-02-27T12:29:27.030998+00:00",
+   "looked_up": "2026-12-04T08:01:32+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23248,8 +23228,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T14:22:15.298491+00:00",
-   "looked_up": "2026-12-04T07:01:24+00:00",
+   "expires": "2027-03-02T03:23:45.865458+00:00",
+   "looked_up": "2026-12-04T08:01:32+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -23909,11 +23889,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "trigent-software|devops|l1": {
-   "expires": "2026-12-04T07:49:14.749174+00:00",
-   "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
   },
   "trinet|swe|l1": {
    "basis": "ctc",
