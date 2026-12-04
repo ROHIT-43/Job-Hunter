@@ -631,8 +631,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T03:38:09.038889+00:00",
-   "looked_up": "2026-12-04T04:01:21+00:00",
+   "expires": "2027-03-08T12:09:18.129224+00:00",
+   "looked_up": "2026-12-04T05:01:26+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1697,8 +1697,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T17:14:23.209129+00:00",
-   "looked_up": "2026-12-04T04:01:21+00:00",
+   "expires": "2027-03-02T19:26:46.696402+00:00",
+   "looked_up": "2026-12-04T05:01:26+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -10967,11 +10967,6 @@
    "looked_up": "2026-11-17T07:01:21+00:00",
    "status": "not_found"
   },
-  "hiringhood|data|l1": {
-   "expires": "2026-12-04T04:39:55.600759+00:00",
-   "looked_up": "2026-11-18T06:01:19+00:00",
-   "status": "not_found"
-  },
   "hirojet|swe|l1": {
    "expires": "2026-12-06T11:35:36.938079+00:00",
    "looked_up": "2026-11-22T18:01:23+00:00",
@@ -12815,11 +12810,6 @@
    "looked_up": "2026-11-16T10:01:23+00:00",
    "status": "not_found"
   },
-  "izoologic|security|l1": {
-   "expires": "2026-12-04T04:12:48.865562+00:00",
-   "looked_up": "2026-11-18T06:01:19+00:00",
-   "status": "not_found"
-  },
   "izoologic|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13952,8 +13942,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T14:42:27.785330+00:00",
-   "looked_up": "2026-12-04T04:01:21+00:00",
+   "expires": "2027-03-10T18:38:52.953073+00:00",
+   "looked_up": "2026-12-04T05:01:26+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -20773,8 +20763,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T01:26:56.697646+00:00",
-   "looked_up": "2026-12-04T04:01:21+00:00",
+   "expires": "2027-03-05T09:21:51.269087+00:00",
+   "looked_up": "2026-12-04T05:01:26+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22247,8 +22237,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T05:26:23.790071+00:00",
-   "looked_up": "2026-12-04T04:01:21+00:00",
+   "expires": "2027-03-08T06:46:45.534103+00:00",
+   "looked_up": "2026-12-04T05:01:26+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23293,8 +23283,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T19:39:43.082200+00:00",
-   "looked_up": "2026-12-04T04:01:21+00:00",
+   "expires": "2027-03-03T00:19:29.733387+00:00",
+   "looked_up": "2026-12-04T05:01:26+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
