@@ -631,8 +631,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T12:09:18.129224+00:00",
-   "looked_up": "2026-12-04T05:01:26+00:00",
+   "expires": "2027-03-08T01:58:12.545447+00:00",
+   "looked_up": "2026-12-04T06:01:23+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -7051,11 +7051,6 @@
   "digitize-it-services|swe|l1": {
    "expires": "2026-12-13T07:31:45.336433+00:00",
    "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
-  },
-  "digy4official|fullstack|l1": {
-   "expires": "2026-12-04T05:06:25.892369+00:00",
-   "looked_up": "2026-11-22T22:01:25+00:00",
    "status": "not_found"
   },
   "dikshatechnologies|mobile|l1": {
@@ -13942,8 +13937,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T18:38:52.953073+00:00",
-   "looked_up": "2026-12-04T05:01:26+00:00",
+   "expires": "2027-03-10T17:19:37.731802+00:00",
+   "looked_up": "2026-12-04T06:01:23+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -20763,8 +20758,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T09:21:51.269087+00:00",
-   "looked_up": "2026-12-04T05:01:26+00:00",
+   "expires": "2027-03-02T12:22:16.631927+00:00",
+   "looked_up": "2026-12-04T06:01:23+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -21460,11 +21455,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "solvative|data|l1": {
-   "expires": "2026-12-04T05:08:05.475898+00:00",
-   "looked_up": "2026-11-15T05:01:21+00:00",
-   "status": "not_found"
   },
   "sonata-software|devops|l1": {
    "basis": "base",
@@ -22237,8 +22227,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T06:46:45.534103+00:00",
-   "looked_up": "2026-12-04T05:01:26+00:00",
+   "expires": "2027-03-07T14:25:11.442706+00:00",
+   "looked_up": "2026-12-04T06:01:23+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -22712,11 +22702,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "techdome-solutions|data|l1": {
-   "expires": "2026-12-04T05:22:45.574733+00:00",
-   "looked_up": "2026-11-13T13:01:23+00:00",
-   "status": "not_found"
   },
   "techmantranow|swe|l1": {
    "basis": "ctc",
@@ -23283,8 +23268,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T00:19:29.733387+00:00",
-   "looked_up": "2026-12-04T05:01:26+00:00",
+   "expires": "2027-03-01T15:32:59.336960+00:00",
+   "looked_up": "2026-12-04T06:01:23+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
