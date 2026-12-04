@@ -631,8 +631,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T04:27:49.132452+00:00",
-   "looked_up": "2026-12-04T08:01:32+00:00",
+   "expires": "2027-03-01T06:10:25.322172+00:00",
+   "looked_up": "2026-12-04T08:36:45+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -7602,11 +7602,6 @@
    ],
    "status": "found"
   },
-  "engradar|fullstack|l1": {
-   "expires": "2026-12-04T08:10:45.385751+00:00",
-   "looked_up": "2026-11-15T17:01:26+00:00",
-   "status": "not_found"
-  },
   "enigen-uk|data|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -10937,11 +10932,6 @@
    "looked_up": "2026-11-23T12:01:35+00:00",
    "status": "not_found"
   },
-  "hireflexperts|swe|l1": {
-   "expires": "2026-12-04T08:05:38.153105+00:00",
-   "looked_up": "2026-11-17T07:01:21+00:00",
-   "status": "not_found"
-  },
   "hirojet|swe|l1": {
    "expires": "2026-12-06T11:35:36.938079+00:00",
    "looked_up": "2026-11-22T18:01:23+00:00",
@@ -13912,8 +13902,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T06:51:05.373708+00:00",
-   "looked_up": "2026-12-04T08:01:32+00:00",
+   "expires": "2027-03-06T18:04:25.912035+00:00",
+   "looked_up": "2026-12-04T08:36:45+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -20718,8 +20708,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T01:10:44.001835+00:00",
-   "looked_up": "2026-12-04T08:01:32+00:00",
+   "expires": "2027-03-01T21:07:44.204913+00:00",
+   "looked_up": "2026-12-04T08:36:45+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22187,8 +22177,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T12:29:27.030998+00:00",
-   "looked_up": "2026-12-04T08:01:32+00:00",
+   "expires": "2027-03-09T09:31:17.524826+00:00",
+   "looked_up": "2026-12-04T08:36:45+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23228,8 +23218,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T03:23:45.865458+00:00",
-   "looked_up": "2026-12-04T08:01:32+00:00",
+   "expires": "2027-03-03T09:39:57.598228+00:00",
+   "looked_up": "2026-12-04T08:36:45+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
