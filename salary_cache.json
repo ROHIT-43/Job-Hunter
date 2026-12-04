@@ -798,11 +798,6 @@
    "looked_up": "2026-11-20T18:01:29+00:00",
    "status": "not_found"
   },
-  "air-arabia|swe|l1": {
-   "expires": "2026-12-04T16:11:08.993699+00:00",
-   "looked_up": "2026-11-17T15:01:31+00:00",
-   "status": "not_found"
-  },
   "airbnb|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -5112,11 +5107,6 @@
    "status": "found",
    "year": 2026
   },
-  "code-xq|swe|l1": {
-   "expires": "2026-12-04T16:31:56.017557+00:00",
-   "looked_up": "2026-11-18T11:01:25+00:00",
-   "status": "not_found"
-  },
   "codequery|fullstack|l1": {
    "basis": "base",
    "confidence": "low",
@@ -5136,8 +5126,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T20:10:16.560654+00:00",
-   "looked_up": "2026-12-04T16:01:24+00:00",
+   "expires": "2027-03-07T18:40:01.888990+00:00",
+   "looked_up": "2026-12-04T17:01:33+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5797,8 +5787,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T06:10:03.392244+00:00",
-   "looked_up": "2026-12-04T16:01:24+00:00",
+   "expires": "2027-03-02T02:03:25.362675+00:00",
+   "looked_up": "2026-12-04T17:01:33+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -9209,11 +9199,6 @@
    ],
    "status": "found",
    "year": 2022
-  },
-  "forrester-research|erp|l1": {
-   "expires": "2026-12-04T16:59:31.919080+00:00",
-   "looked_up": "2026-11-17T17:01:21+00:00",
-   "status": "not_found"
   },
   "forterro|swe|l1": {
    "basis": "ctc",
@@ -20023,8 +20008,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T23:04:36.510212+00:00",
-   "looked_up": "2026-12-04T16:01:24+00:00",
+   "expires": "2027-03-09T19:49:53.407143+00:00",
+   "looked_up": "2026-12-04T17:01:33+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20183,8 +20168,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T14:23:19.939695+00:00",
-   "looked_up": "2026-12-04T16:01:24+00:00",
+   "expires": "2027-03-02T22:56:26.033950+00:00",
+   "looked_up": "2026-12-04T17:01:33+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22872,6 +22857,20 @@
    "looked_up": "2026-12-03T15:01:24+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
+  "tensorscore|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-02-28T03:25:17.517216+00:00",
+   "looked_up": "2026-12-04T17:01:33+00:00",
+   "max_lpa": 20.0,
+   "min_lpa": 15.0,
    "sources": [
     {
      "title": "LinkedIn job posting"
