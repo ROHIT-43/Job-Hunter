@@ -1578,11 +1578,6 @@
    "status": "found",
    "year": 2026
   },
-  "anaptyss-inc|swe|l1": {
-   "expires": "2026-12-04T12:13:54.346085+00:00",
-   "looked_up": "2026-11-16T13:01:25+00:00",
-   "status": "not_found"
-  },
   "andor-tech|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5141,8 +5136,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T16:38:48.704688+00:00",
-   "looked_up": "2026-12-04T12:01:23+00:00",
+   "expires": "2027-03-05T14:14:08.651493+00:00",
+   "looked_up": "2026-12-04T13:01:27+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -13882,8 +13877,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T07:17:47.742315+00:00",
-   "looked_up": "2026-12-04T12:01:23+00:00",
+   "expires": "2027-02-27T21:49:47.867255+00:00",
+   "looked_up": "2026-12-04T13:01:27+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -20024,8 +20019,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T09:26:19.578383+00:00",
-   "looked_up": "2026-12-04T12:01:23+00:00",
+   "expires": "2027-03-09T22:42:14.114171+00:00",
+   "looked_up": "2026-12-04T13:01:27+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20184,8 +20179,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T04:53:49.685413+00:00",
-   "looked_up": "2026-12-04T12:01:23+00:00",
+   "expires": "2027-03-03T04:13:48.293028+00:00",
+   "looked_up": "2026-12-04T13:01:27+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22170,8 +22165,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T22:49:38.695101+00:00",
-   "looked_up": "2026-12-04T12:01:23+00:00",
+   "expires": "2027-02-28T17:48:05.693234+00:00",
+   "looked_up": "2026-12-04T13:01:27+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23211,8 +23206,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T19:37:40.739084+00:00",
-   "looked_up": "2026-12-04T12:01:23+00:00",
+   "expires": "2027-02-28T10:16:34.758656+00:00",
+   "looked_up": "2026-12-04T13:01:27+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -25556,11 +25551,6 @@
     }
    ],
    "status": "found"
-  },
-  "weekdayjobs|swe|l1": {
-   "expires": "2026-12-04T12:19:11.660815+00:00",
-   "looked_up": "2026-11-23T07:01:23+00:00",
-   "status": "not_found"
   },
   "welcometoasmcastings|swe|l1": {
    "basis": "posted",
