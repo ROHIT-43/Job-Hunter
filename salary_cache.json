@@ -631,8 +631,8 @@
   "aeroaegis|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T08:04:32.379388+00:00",
-   "looked_up": "2026-12-04T00:01:24+00:00",
+   "expires": "2027-03-04T04:40:23.296987+00:00",
+   "looked_up": "2026-12-04T01:02:18+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -1697,8 +1697,8 @@
   "anushtech|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T06:37:26.518099+00:00",
-   "looked_up": "2026-12-04T00:01:24+00:00",
+   "expires": "2027-02-27T03:24:54.975234+00:00",
+   "looked_up": "2026-12-04T01:02:18+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -11018,11 +11018,6 @@
    "status": "found",
    "year": 2026
   },
-  "hitachirail|swe|l1": {
-   "expires": "2026-12-04T00:31:00.983997+00:00",
-   "looked_up": "2026-11-18T19:01:17+00:00",
-   "status": "not_found"
-  },
   "hitasoft|mobile|l1": {
    "basis": "base",
    "confidence": "low",
@@ -12318,11 +12313,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "ingrain-systems-inc|swe|l1": {
-   "expires": "2026-12-04T00:54:21.792035+00:00",
-   "looked_up": "2026-11-20T06:01:21+00:00",
-   "status": "not_found"
   },
   "ingram-micro|swe|l1": {
    "basis": "base",
@@ -13982,8 +13972,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T13:04:52.791267+00:00",
-   "looked_up": "2026-12-04T00:01:24+00:00",
+   "expires": "2027-03-01T15:47:03.836658+00:00",
+   "looked_up": "2026-12-04T01:02:18+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -15375,11 +15365,6 @@
    ],
    "status": "found",
    "year": 2021
-  },
-  "midtownsoftware|swe|l1": {
-   "expires": "2026-12-04T00:07:10.998443+00:00",
-   "looked_up": "2026-11-20T06:01:21+00:00",
-   "status": "not_found"
   },
   "millennium-partners|swe|l1": {
    "basis": "ctc",
@@ -20828,8 +20813,8 @@
   "shade-energy|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T10:49:15.471560+00:00",
-   "looked_up": "2026-12-04T00:01:24+00:00",
+   "expires": "2027-03-06T07:50:06.602022+00:00",
+   "looked_up": "2026-12-04T01:02:18+00:00",
    "max_lpa": 3.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22302,8 +22287,8 @@
   "talentoj|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T23:35:03.137363+00:00",
-   "looked_up": "2026-12-04T00:01:24+00:00",
+   "expires": "2027-03-01T21:22:04.861967+00:00",
+   "looked_up": "2026-12-04T01:02:18+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -23348,8 +23333,8 @@
   "thealteroffice|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T15:32:58.409046+00:00",
-   "looked_up": "2026-12-04T00:01:24+00:00",
+   "expires": "2027-02-26T06:11:07.756326+00:00",
+   "looked_up": "2026-12-04T01:02:18+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -25512,11 +25497,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "weareallendigital|devops|l1": {
-   "expires": "2026-12-04T00:12:52.607610+00:00",
-   "looked_up": "2026-11-19T10:01:15+00:00",
-   "status": "not_found"
   },
   "weareallendigital|mobile|l1": {
    "basis": "base",
