@@ -5136,8 +5136,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T02:24:23.736709+00:00",
-   "looked_up": "2026-12-04T15:01:25+00:00",
+   "expires": "2027-03-03T20:10:16.560654+00:00",
+   "looked_up": "2026-12-04T16:01:24+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5797,8 +5797,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T19:41:55.228125+00:00",
-   "looked_up": "2026-12-04T15:01:25+00:00",
+   "expires": "2027-03-01T06:10:03.392244+00:00",
+   "looked_up": "2026-12-04T16:01:24+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -13891,8 +13891,8 @@
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T23:23:06.252356+00:00",
-   "looked_up": "2026-12-04T15:01:25+00:00",
+   "expires": "2027-03-08T10:51:20.767360+00:00",
+   "looked_up": "2026-12-04T16:01:24+00:00",
    "max_lpa": 3.6,
    "min_lpa": 2.4,
    "sources": [
@@ -16348,11 +16348,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "nextsdr|swe|l1": {
-   "expires": "2026-12-04T15:42:00.676046+00:00",
-   "looked_up": "2026-11-20T07:01:20+00:00",
-   "status": "not_found"
   },
   "neysaai|security|l1": {
    "expires": "2026-12-04T19:26:50.298397+00:00",
@@ -20028,8 +20023,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T13:52:54.619634+00:00",
-   "looked_up": "2026-12-04T15:01:25+00:00",
+   "expires": "2027-03-07T23:04:36.510212+00:00",
+   "looked_up": "2026-12-04T16:01:24+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20188,8 +20183,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T03:40:15.582188+00:00",
-   "looked_up": "2026-12-04T15:01:25+00:00",
+   "expires": "2027-03-03T14:23:19.939695+00:00",
+   "looked_up": "2026-12-04T16:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -21505,11 +21500,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "sourceright|swe|l1": {
-   "expires": "2026-12-04T15:53:40.664144+00:00",
-   "looked_up": "2026-11-19T13:01:27+00:00",
-   "status": "not_found"
   },
   "sourcingxpress|security|l1": {
    "basis": "posted",
