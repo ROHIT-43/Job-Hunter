@@ -5101,8 +5101,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T14:05:53.110442+00:00",
-   "looked_up": "2026-12-05T08:01:36+00:00",
+   "expires": "2027-03-06T20:41:27.126791+00:00",
+   "looked_up": "2026-12-05T11:01:27+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5762,8 +5762,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T13:46:11.267094+00:00",
-   "looked_up": "2026-12-05T10:01:15+00:00",
+   "expires": "2027-02-26T12:50:49.988000+00:00",
+   "looked_up": "2026-12-05T11:01:27+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -18900,11 +18900,6 @@
    "looked_up": "2026-11-19T06:01:17+00:00",
    "status": "not_found"
   },
-  "questhiring|frontend|l1": {
-   "expires": "2026-12-05T10:37:09.928504+00:00",
-   "looked_up": "2026-11-16T08:06:20+00:00",
-   "status": "not_found"
-  },
   "questhiring|mobile|l1": {
    "expires": "2026-12-06T17:05:01.578802+00:00",
    "looked_up": "2026-11-16T08:06:20+00:00",
@@ -22697,8 +22692,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T17:45:16.908545+00:00",
-   "looked_up": "2026-12-05T10:01:15+00:00",
+   "expires": "2027-03-03T18:51:32.757643+00:00",
+   "looked_up": "2026-12-05T11:01:27+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24628,8 +24623,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T14:39:16.752052+00:00",
-   "looked_up": "2026-12-05T10:01:15+00:00",
+   "expires": "2027-03-09T16:06:34.596176+00:00",
+   "looked_up": "2026-12-05T11:01:27+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
