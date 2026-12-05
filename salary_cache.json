@@ -5091,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T08:35:11.183003+00:00",
-   "looked_up": "2026-12-05T13:01:16+00:00",
+   "expires": "2027-03-08T09:24:29.924127+00:00",
+   "looked_up": "2026-12-05T14:01:21+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11228,8 +11228,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T10:16:12.529152+00:00",
-   "looked_up": "2026-12-05T13:01:16+00:00",
+   "expires": "2027-03-09T12:08:02.649572+00:00",
+   "looked_up": "2026-12-05T14:01:21+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -12260,11 +12260,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "inspire-automations-private-limited|swe|l1": {
-   "expires": "2026-12-05T13:30:43.421249+00:00",
-   "looked_up": "2026-11-19T18:01:19+00:00",
-   "status": "not_found"
   },
   "intel-corporation|swe|l1": {
    "basis": "ctc",
@@ -16191,11 +16186,6 @@
   "netwrix-corporation|devops|l1": {
    "expires": "2026-12-09T04:42:24.845389+00:00",
    "looked_up": "2026-11-18T13:01:19+00:00",
-   "status": "not_found"
-  },
-  "neurodrift|fullstack|l1": {
-   "expires": "2026-12-05T13:10:19.927674+00:00",
-   "looked_up": "2026-11-15T03:01:25+00:00",
    "status": "not_found"
   },
   "nexgen-techsolutions|swe|l1": {
@@ -20472,11 +20462,6 @@
    "looked_up": "2026-11-20T11:43:43+00:00",
    "status": "not_found"
   },
-  "servicenow|devops|l1": {
-   "expires": "2026-12-05T13:53:52.797254+00:00",
-   "looked_up": "2026-11-16T10:01:23+00:00",
-   "status": "not_found"
-  },
   "servicenow|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -22677,8 +22662,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T18:50:22.079627+00:00",
-   "looked_up": "2026-12-05T13:01:16+00:00",
+   "expires": "2027-02-27T01:16:25.560458+00:00",
+   "looked_up": "2026-12-05T14:01:21+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24608,8 +24593,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T21:53:56.064875+00:00",
-   "looked_up": "2026-12-05T13:01:16+00:00",
+   "expires": "2027-03-03T13:49:27.161168+00:00",
+   "looked_up": "2026-12-05T14:01:21+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
