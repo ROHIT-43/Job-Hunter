@@ -1215,11 +1215,6 @@
    "status": "found",
    "year": 2024
   },
-  "amazon-web-services|security|l1": {
-   "expires": "2026-12-05T03:04:27.303128+00:00",
-   "looked_up": "2026-11-19T21:01:22+00:00",
-   "status": "not_found"
-  },
   "amazon-web-services|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -5106,8 +5101,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T19:41:41.614343+00:00",
-   "looked_up": "2026-12-05T03:01:20+00:00",
+   "expires": "2027-03-03T02:17:08.309046+00:00",
+   "looked_up": "2026-12-05T04:01:25+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5767,8 +5762,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T03:30:34.933128+00:00",
-   "looked_up": "2026-12-05T03:01:20+00:00",
+   "expires": "2027-03-05T11:43:54.523652+00:00",
+   "looked_up": "2026-12-05T04:01:25+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10650,11 +10645,6 @@
    "status": "found",
    "year": 2025
   },
-  "herocycles|erp|l1": {
-   "expires": "2026-12-05T03:36:31.784988+00:00",
-   "looked_up": "2026-11-21T16:01:18+00:00",
-   "status": "not_found"
-  },
   "heuristics-informatics|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -10938,11 +10928,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "homekode|fullstack|l1": {
-   "expires": "2026-12-05T03:36:17.685462+00:00",
-   "looked_up": "2026-11-16T14:01:26+00:00",
-   "status": "not_found"
   },
   "honeywell-aerospace|swe|l1": {
    "basis": "ctc",
@@ -15086,11 +15071,6 @@
    "looked_up": "2026-11-20T14:01:25+00:00",
    "status": "not_found"
   },
-  "metasys-tech|fullstack|l1": {
-   "expires": "2026-12-05T03:31:45.352768+00:00",
-   "looked_up": "2026-11-23T07:01:23+00:00",
-   "status": "not_found"
-  },
   "metlife|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -16904,11 +16884,6 @@
   "olxindia|mobile|l1": {
    "expires": "2026-12-08T07:18:08.353097+00:00",
    "looked_up": "2026-11-18T07:01:34+00:00",
-   "status": "not_found"
-  },
-  "omegahires|data|l1": {
-   "expires": "2026-12-05T03:57:36.598028+00:00",
-   "looked_up": "2026-11-18T08:01:17+00:00",
    "status": "not_found"
   },
   "omnissa|security|l1": {
@@ -19908,8 +19883,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T11:02:06.088034+00:00",
-   "looked_up": "2026-12-05T03:01:20+00:00",
+   "expires": "2027-03-01T23:25:03.052589+00:00",
+   "looked_up": "2026-12-05T04:01:25+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20068,8 +20043,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T05:12:44.456134+00:00",
-   "looked_up": "2026-12-05T03:01:20+00:00",
+   "expires": "2027-03-10T14:18:05.397299+00:00",
+   "looked_up": "2026-12-05T04:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -21465,11 +21440,6 @@
    "status": "found",
    "year": 2026
   },
-  "sporensprouts|data|l1": {
-   "expires": "2026-12-05T03:21:22.368227+00:00",
-   "looked_up": "2026-11-15T22:01:18+00:00",
-   "status": "not_found"
-  },
   "ssm-infotech-solutions-pvt--ltd-|swe|l1": {
    "expires": "2026-12-06T20:20:01.315357+00:00",
    "looked_up": "2026-11-18T06:01:19+00:00",
@@ -22757,8 +22727,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T02:26:36.800304+00:00",
-   "looked_up": "2026-12-05T03:01:20+00:00",
+   "expires": "2027-03-10T22:21:41.669829+00:00",
+   "looked_up": "2026-12-05T04:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24693,8 +24663,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T17:00:03.881221+00:00",
-   "looked_up": "2026-12-05T03:01:20+00:00",
+   "expires": "2027-03-03T12:24:55.781077+00:00",
+   "looked_up": "2026-12-05T04:01:25+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
