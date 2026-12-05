@@ -5762,8 +5762,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T19:53:24.412942+00:00",
-   "looked_up": "2026-12-05T08:01:36+00:00",
+   "expires": "2027-02-28T08:47:31.989351+00:00",
+   "looked_up": "2026-12-05T09:01:30+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -6344,11 +6344,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "data-eminence|devops|l1": {
-   "expires": "2026-12-05T08:14:00.001852+00:00",
-   "looked_up": "2026-11-16T17:01:27+00:00",
-   "status": "not_found"
   },
   "datamatics|security|l1": {
    "expires": "2026-12-09T04:50:15.421097+00:00",
@@ -19858,8 +19853,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T19:52:00.169071+00:00",
-   "looked_up": "2026-12-05T08:01:36+00:00",
+   "expires": "2027-03-07T05:12:01.234296+00:00",
+   "looked_up": "2026-12-05T09:01:30+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20018,8 +20013,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T11:05:26.077360+00:00",
-   "looked_up": "2026-12-05T08:01:36+00:00",
+   "expires": "2027-03-11T23:50:25.959925+00:00",
+   "looked_up": "2026-12-05T09:01:30+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22702,8 +22697,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T05:04:33.155847+00:00",
-   "looked_up": "2026-12-05T08:01:36+00:00",
+   "expires": "2027-03-11T06:17:37.203248+00:00",
+   "looked_up": "2026-12-05T09:01:30+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24633,8 +24628,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-26T21:19:32.141622+00:00",
-   "looked_up": "2026-12-05T08:01:36+00:00",
+   "expires": "2027-03-03T19:28:52.990752+00:00",
+   "looked_up": "2026-12-05T09:01:30+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
