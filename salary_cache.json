@@ -5091,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T12:20:30.397250+00:00",
-   "looked_up": "2026-12-05T22:01:21+00:00",
+   "expires": "2027-03-05T18:31:42.969288+00:00",
+   "looked_up": "2026-12-05T23:01:24+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11208,8 +11208,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T04:18:00.030530+00:00",
-   "looked_up": "2026-12-05T22:01:21+00:00",
+   "expires": "2027-03-11T05:25:41.068103+00:00",
+   "looked_up": "2026-12-05T23:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13259,8 +13259,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T20:30:52.772461+00:00",
-   "looked_up": "2026-12-05T22:01:21+00:00",
+   "expires": "2027-03-05T19:52:02.522341+00:00",
+   "looked_up": "2026-12-05T23:01:24+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -19571,11 +19571,6 @@
    ],
    "status": "found"
   },
-  "rojrojgar|mobile|l1": {
-   "expires": "2026-12-05T22:17:35.114546+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
-  },
   "routemobile|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24547,8 +24542,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T05:53:05.025469+00:00",
-   "looked_up": "2026-12-05T22:01:21+00:00",
+   "expires": "2027-02-27T15:54:28.413109+00:00",
+   "looked_up": "2026-12-05T23:01:24+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
