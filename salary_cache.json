@@ -5091,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T13:21:46.525433+00:00",
-   "looked_up": "2026-12-05T21:01:18+00:00",
+   "expires": "2027-03-04T12:20:30.397250+00:00",
+   "looked_up": "2026-12-05T22:01:21+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11208,8 +11208,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T02:42:15.542799+00:00",
-   "looked_up": "2026-12-05T21:01:18+00:00",
+   "expires": "2027-03-09T04:18:00.030530+00:00",
+   "looked_up": "2026-12-05T22:01:21+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13259,8 +13259,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T10:08:02.187498+00:00",
-   "looked_up": "2026-12-05T21:01:18+00:00",
+   "expires": "2027-03-08T20:30:52.772461+00:00",
+   "looked_up": "2026-12-05T22:01:21+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -13793,11 +13793,6 @@
   "leadershipretros|frontend|l1": {
    "expires": "2026-12-07T00:45:59.869966+00:00",
    "looked_up": "2026-11-20T06:01:21+00:00",
-   "status": "not_found"
-  },
-  "leaser|devops|l1": {
-   "expires": "2026-12-05T21:33:06.967882+00:00",
-   "looked_up": "2026-11-20T08:01:18+00:00",
    "status": "not_found"
   },
   "legatioco|fullstack|l1": {
@@ -18522,11 +18517,6 @@
    "status": "found",
    "year": 2026
   },
-  "pythian|devops|l1": {
-   "expires": "2026-12-05T21:31:45.338603+00:00",
-   "looked_up": "2026-11-21T14:01:22+00:00",
-   "status": "not_found"
-  },
   "qad|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -19638,11 +19628,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "rv5-uksag|swe|l1": {
-   "expires": "2026-12-05T21:19:10.870299+00:00",
-   "looked_up": "2026-11-16T17:01:27+00:00",
-   "status": "not_found"
   },
   "rvsiglobal|swe|l1": {
    "basis": "base",
@@ -24562,8 +24547,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T04:28:52.393381+00:00",
-   "looked_up": "2026-12-05T21:01:18+00:00",
+   "expires": "2027-03-04T05:53:05.025469+00:00",
+   "looked_up": "2026-12-05T22:01:21+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
