@@ -5091,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T09:24:29.924127+00:00",
-   "looked_up": "2026-12-05T14:01:21+00:00",
+   "expires": "2027-03-06T09:09:28.771854+00:00",
+   "looked_up": "2026-12-05T15:01:35+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -10699,11 +10699,6 @@
    "status": "found",
    "year": 2025
   },
-  "hewlett-packard-enterprise|frontend|l1": {
-   "expires": "2026-12-05T14:34:40.707111+00:00",
-   "looked_up": "2026-11-16T15:01:28+00:00",
-   "status": "not_found"
-  },
   "hewlett-packard-enterprise|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -11228,8 +11223,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T12:08:02.649572+00:00",
-   "looked_up": "2026-12-05T14:01:21+00:00",
+   "expires": "2027-03-10T04:42:03.942034+00:00",
+   "looked_up": "2026-12-05T15:01:35+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -22662,8 +22657,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T01:16:25.560458+00:00",
-   "looked_up": "2026-12-05T14:01:21+00:00",
+   "expires": "2027-03-01T22:16:59.312874+00:00",
+   "looked_up": "2026-12-05T15:01:35+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24593,8 +24588,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T13:49:27.161168+00:00",
-   "looked_up": "2026-12-05T14:01:21+00:00",
+   "expires": "2027-03-04T15:28:07.015391+00:00",
+   "looked_up": "2026-12-05T15:01:35+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
