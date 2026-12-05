@@ -5091,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T11:52:34.308265+00:00",
-   "looked_up": "2026-12-05T19:01:25+00:00",
+   "expires": "2027-03-04T14:24:40.940447+00:00",
+   "looked_up": "2026-12-05T20:01:17+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -6026,11 +6026,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "cummins-india|data|l3": {
-   "expires": "2026-12-05T19:39:55.884380+00:00",
-   "looked_up": "2026-11-16T10:01:23+00:00",
-   "status": "not_found"
   },
   "cummins-india|swe|l1": {
    "basis": "ctc",
@@ -11218,8 +11213,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T01:12:11.762717+00:00",
-   "looked_up": "2026-12-05T19:01:25+00:00",
+   "expires": "2027-03-02T15:33:26.782746+00:00",
+   "looked_up": "2026-12-05T20:01:17+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13274,8 +13269,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T10:47:31.710974+00:00",
-   "looked_up": "2026-12-05T19:01:25+00:00",
+   "expires": "2027-02-27T17:36:00.556565+00:00",
+   "looked_up": "2026-12-05T20:01:17+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -13372,11 +13367,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "kiongroup|erp|l1": {
-   "expires": "2026-12-05T19:11:01.035001+00:00",
-   "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
   },
   "kizen-education|swe|l1": {
    "basis": "posted",
@@ -24582,8 +24572,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T21:25:24.828006+00:00",
-   "looked_up": "2026-12-05T19:01:25+00:00",
+   "expires": "2027-03-05T09:43:29.860213+00:00",
+   "looked_up": "2026-12-05T20:01:17+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
@@ -25710,11 +25700,6 @@
     }
    ],
    "status": "found"
-  },
-  "wsi-alm|fullstack|l1": {
-   "expires": "2026-12-05T19:03:08.475744+00:00",
-   "looked_up": "2026-11-15T01:01:32+00:00",
-   "status": "not_found"
   },
   "wsp-consultants-india-ltd|swe|l1": {
    "basis": "ctc",
