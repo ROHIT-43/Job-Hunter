@@ -5101,8 +5101,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T22:31:13.695243+00:00",
-   "looked_up": "2026-12-05T06:01:20+00:00",
+   "expires": "2027-03-05T02:41:06.560127+00:00",
+   "looked_up": "2026-12-05T07:01:19+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5762,8 +5762,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T17:54:24.547705+00:00",
-   "looked_up": "2026-12-05T06:01:20+00:00",
+   "expires": "2027-03-03T14:46:07.192246+00:00",
+   "looked_up": "2026-12-05T07:01:19+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -18608,11 +18608,6 @@
    "status": "found",
    "year": 2026
   },
-  "qcsstudio|security|l1": {
-   "expires": "2026-12-05T06:08:49.328567+00:00",
-   "looked_up": "2026-11-16T07:01:31+00:00",
-   "status": "not_found"
-  },
   "qloron|data|l1": {
    "expires": "2026-12-07T05:55:40.109593+00:00",
    "looked_up": "2026-11-21T13:01:20+00:00",
@@ -19873,8 +19868,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T14:49:12.707040+00:00",
-   "looked_up": "2026-12-05T06:01:20+00:00",
+   "expires": "2027-02-27T18:51:51.008659+00:00",
+   "looked_up": "2026-12-05T07:01:19+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20033,8 +20028,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T09:43:48.444501+00:00",
-   "looked_up": "2026-12-05T06:01:20+00:00",
+   "expires": "2027-03-11T10:36:36.619813+00:00",
+   "looked_up": "2026-12-05T07:01:19+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22717,8 +22712,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T17:17:53.893675+00:00",
-   "looked_up": "2026-12-05T06:01:20+00:00",
+   "expires": "2027-03-02T04:48:13.297304+00:00",
+   "looked_up": "2026-12-05T07:01:19+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24653,8 +24648,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T11:47:54.748282+00:00",
-   "looked_up": "2026-12-05T06:01:20+00:00",
+   "expires": "2027-03-01T23:10:28.002255+00:00",
+   "looked_up": "2026-12-05T07:01:19+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
