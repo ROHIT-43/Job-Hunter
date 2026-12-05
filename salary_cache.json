@@ -5116,8 +5116,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T19:31:18.047813+00:00",
-   "looked_up": "2026-12-04T23:01:28+00:00",
+   "expires": "2027-03-06T07:44:56.746470+00:00",
+   "looked_up": "2026-12-05T00:01:26+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5777,8 +5777,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T13:23:13.520997+00:00",
-   "looked_up": "2026-12-04T23:01:28+00:00",
+   "expires": "2027-03-02T13:23:42.337225+00:00",
+   "looked_up": "2026-12-05T00:01:26+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -15567,11 +15567,6 @@
    "looked_up": "2026-11-19T13:01:27+00:00",
    "status": "not_found"
   },
-  "mouser-electronics|frontend|l1": {
-   "expires": "2026-12-04T23:15:40.388214+00:00",
-   "looked_up": "2026-11-16T12:01:23+00:00",
-   "status": "not_found"
-  },
   "mouser-electronics|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -18117,11 +18112,6 @@
    "looked_up": "2026-11-23T06:01:23+00:00",
    "status": "not_found"
   },
-  "prem-software|fullstack|l1": {
-   "expires": "2026-12-04T23:08:10.842819+00:00",
-   "looked_up": "2026-11-14T13:01:16+00:00",
-   "status": "not_found"
-  },
   "premier-research|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -19938,8 +19928,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T01:07:56.699087+00:00",
-   "looked_up": "2026-12-04T23:01:28+00:00",
+   "expires": "2027-03-09T05:26:09.892011+00:00",
+   "looked_up": "2026-12-05T00:01:26+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20098,8 +20088,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T20:47:14.439765+00:00",
-   "looked_up": "2026-12-04T23:01:28+00:00",
+   "expires": "2027-03-08T04:55:40.946873+00:00",
+   "looked_up": "2026-12-05T00:01:26+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -21444,11 +21434,6 @@
    ],
    "status": "found"
   },
-  "spadtek-solutions|erp|l1": {
-   "expires": "2026-12-04T23:27:10.827524+00:00",
-   "looked_up": "2026-11-18T07:01:34+00:00",
-   "status": "not_found"
-  },
   "sparkseed-ventures|fullstack|l1": {
    "expires": "2026-12-06T02:46:56.239859+00:00",
    "looked_up": "2026-11-19T08:01:19+00:00",
@@ -22792,8 +22777,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T05:44:35.522668+00:00",
-   "looked_up": "2026-12-04T23:01:28+00:00",
+   "expires": "2027-02-27T16:45:06.569142+00:00",
+   "looked_up": "2026-12-05T00:01:26+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -26567,7 +26552,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
