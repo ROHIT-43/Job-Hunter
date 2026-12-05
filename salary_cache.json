@@ -656,11 +656,6 @@
    ],
    "status": "found"
   },
-  "afterquery-experts|swe|l1": {
-   "expires": "2026-12-05T12:05:55.072824+00:00",
-   "looked_up": "2026-11-23T03:01:21+00:00",
-   "status": "not_found"
-  },
   "agam-technologies|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -2737,11 +2732,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "babbage-beyond|devops|l1": {
-   "expires": "2026-12-05T12:28:10.997897+00:00",
-   "looked_up": "2026-11-18T06:01:19+00:00",
-   "status": "not_found"
   },
   "bain-and-company|data|l1": {
    "basis": "ctc",
@@ -5101,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T01:46:48.155814+00:00",
-   "looked_up": "2026-12-05T12:01:23+00:00",
+   "expires": "2027-03-02T08:35:11.183003+00:00",
+   "looked_up": "2026-12-05T13:01:16+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5762,8 +5752,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T08:02:54.595345+00:00",
-   "looked_up": "2026-12-05T12:01:23+00:00",
+   "expires": "2027-03-07T20:15:03.262379+00:00",
+   "looked_up": "2026-12-05T13:01:16+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -11238,8 +11228,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T21:25:42.801177+00:00",
-   "looked_up": "2026-12-01T05:01:22+00:00",
+   "expires": "2027-03-08T10:16:12.529152+00:00",
+   "looked_up": "2026-12-05T13:01:16+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -17121,11 +17111,6 @@
    ],
    "status": "found"
   },
-  "opviain|swe|l1": {
-   "expires": "2026-12-05T12:12:58.195147+00:00",
-   "looked_up": "2026-11-16T13:01:25+00:00",
-   "status": "not_found"
-  },
   "ora-apps|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -22692,8 +22677,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T17:41:18.834286+00:00",
-   "looked_up": "2026-12-05T12:01:23+00:00",
+   "expires": "2027-03-08T18:50:22.079627+00:00",
+   "looked_up": "2026-12-05T13:01:16+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24623,8 +24608,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T00:28:37.760655+00:00",
-   "looked_up": "2026-12-05T12:01:23+00:00",
+   "expires": "2027-02-27T21:53:56.064875+00:00",
+   "looked_up": "2026-12-05T13:01:16+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
@@ -26000,11 +25985,6 @@
   "zapare|swe|l2": {
    "expires": "2026-12-11T05:16:28.924435+00:00",
    "looked_up": "2026-11-20T07:01:20+00:00",
-   "status": "not_found"
-  },
-  "zarvonis|mobile|l1": {
-   "expires": "2026-12-05T12:22:51.617187+00:00",
-   "looked_up": "2026-11-18T07:01:34+00:00",
    "status": "not_found"
   },
   "zebra-technologies|devops|l2": {
