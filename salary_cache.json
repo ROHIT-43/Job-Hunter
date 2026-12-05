@@ -5091,8 +5091,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T03:22:41.965453+00:00",
-   "looked_up": "2026-12-05T16:01:19+00:00",
+   "expires": "2027-03-10T08:15:26.271618+00:00",
+   "looked_up": "2026-12-05T17:01:24+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11223,8 +11223,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T02:23:29.481818+00:00",
-   "looked_up": "2026-12-05T16:01:19+00:00",
+   "expires": "2027-03-06T13:48:01.456389+00:00",
+   "looked_up": "2026-12-05T17:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13269,6 +13269,20 @@
    "looked_up": "2026-10-14T17:01:27+00:00",
    "max_lpa": 9.0,
    "min_lpa": 7.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
+  "kasparro-ai|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-10T01:22:43.673965+00:00",
+   "looked_up": "2026-12-05T17:01:24+00:00",
+   "max_lpa": 10.0,
+   "min_lpa": 10.0,
    "sources": [
     {
      "title": "LinkedIn job posting"
@@ -24573,8 +24587,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T08:10:33.239372+00:00",
-   "looked_up": "2026-12-05T16:01:19+00:00",
+   "expires": "2027-03-03T18:52:13.031249+00:00",
+   "looked_up": "2026-12-05T17:01:24+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
