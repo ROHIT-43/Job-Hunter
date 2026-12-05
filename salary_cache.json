@@ -1016,11 +1016,6 @@
    "looked_up": "2026-11-23T12:01:35+00:00",
    "status": "not_found"
   },
-  "allicabank|security|l1": {
-   "expires": "2026-12-05T00:27:40.297078+00:00",
-   "looked_up": "2026-11-18T20:01:24+00:00",
-   "status": "not_found"
-  },
   "allstateindia|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5116,8 +5111,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T07:44:56.746470+00:00",
-   "looked_up": "2026-12-05T00:01:26+00:00",
+   "expires": "2027-03-04T18:48:07.573614+00:00",
+   "looked_up": "2026-12-05T00:57:38+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5777,8 +5772,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T13:23:42.337225+00:00",
-   "looked_up": "2026-12-05T00:01:26+00:00",
+   "expires": "2027-03-03T20:15:03.340800+00:00",
+   "looked_up": "2026-12-05T00:57:38+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -13623,11 +13618,6 @@
    "status": "found",
    "year": 2025
   },
-  "kriyal|security|l1": {
-   "expires": "2026-12-05T00:56:46.488699+00:00",
-   "looked_up": "2026-11-14T11:01:22+00:00",
-   "status": "not_found"
-  },
   "ktree-com|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -19928,8 +19918,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T05:26:09.892011+00:00",
-   "looked_up": "2026-12-05T00:01:26+00:00",
+   "expires": "2027-03-04T21:32:46.021278+00:00",
+   "looked_up": "2026-12-05T00:57:38+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20088,8 +20078,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T04:55:40.946873+00:00",
-   "looked_up": "2026-12-05T00:01:26+00:00",
+   "expires": "2027-02-28T04:13:59.883926+00:00",
+   "looked_up": "2026-12-05T00:57:38+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22777,8 +22767,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-27T16:45:06.569142+00:00",
-   "looked_up": "2026-12-05T00:01:26+00:00",
+   "expires": "2027-03-01T15:57:30.588170+00:00",
+   "looked_up": "2026-12-05T00:57:38+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24709,6 +24699,20 @@
    "expires": "2026-12-09T17:36:17.747136+00:00",
    "looked_up": "2026-11-18T21:56:30+00:00",
    "status": "not_found"
+  },
+  "vertex-inc.|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-02T16:06:36.887900+00:00",
+   "looked_up": "2026-12-05T00:57:38+00:00",
+   "max_lpa": 11.5,
+   "min_lpa": 8.8,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "vertex-suite|fullstack|l1": {
    "expires": "2026-12-05T02:45:37.545263+00:00",
