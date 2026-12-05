@@ -5101,8 +5101,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T02:17:08.309046+00:00",
-   "looked_up": "2026-12-05T04:01:25+00:00",
+   "expires": "2027-03-05T11:02:37.783218+00:00",
+   "looked_up": "2026-12-05T05:01:26+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5762,8 +5762,8 @@
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T11:43:54.523652+00:00",
-   "looked_up": "2026-12-05T04:01:25+00:00",
+   "expires": "2027-03-05T05:40:43.782792+00:00",
+   "looked_up": "2026-12-05T05:01:26+00:00",
    "max_lpa": 12.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10060,11 +10060,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "grid-health-ai|fullstack|l1": {
-   "expires": "2026-12-05T04:25:26.941096+00:00",
-   "looked_up": "2026-11-22T15:01:22+00:00",
-   "status": "not_found"
   },
   "gripinvest|swe|l1": {
    "basis": "ctc",
@@ -15897,11 +15892,6 @@
    "looked_up": "2026-11-23T13:01:22+00:00",
    "status": "not_found"
   },
-  "natwest-group|swe|l1": {
-   "expires": "2026-12-05T04:59:44.795903+00:00",
-   "looked_up": "2026-11-19T11:01:19+00:00",
-   "status": "not_found"
-  },
   "navindia|fullstack|l1": {
    "expires": "2026-12-06T12:30:43.454636+00:00",
    "looked_up": "2026-11-16T11:01:23+00:00",
@@ -19883,8 +19873,8 @@
   "safeaiglobal|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T23:25:03.052589+00:00",
-   "looked_up": "2026-12-05T04:01:25+00:00",
+   "expires": "2027-03-12T01:23:45.324297+00:00",
+   "looked_up": "2026-12-05T05:01:26+00:00",
    "max_lpa": 45.0,
    "min_lpa": 36.0,
    "sources": [
@@ -20043,8 +20033,8 @@
   "samartherp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T14:18:05.397299+00:00",
-   "looked_up": "2026-12-05T04:01:25+00:00",
+   "expires": "2027-03-03T15:56:27.753352+00:00",
+   "looked_up": "2026-12-05T05:01:26+00:00",
    "max_lpa": 20.0,
    "min_lpa": 6.0,
    "sources": [
@@ -22727,8 +22717,8 @@
   "tensorscore|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T22:21:41.669829+00:00",
-   "looked_up": "2026-12-05T04:01:25+00:00",
+   "expires": "2027-03-01T03:52:19.489106+00:00",
+   "looked_up": "2026-12-05T05:01:26+00:00",
    "max_lpa": 20.0,
    "min_lpa": 15.0,
    "sources": [
@@ -24663,8 +24653,8 @@
   "vertex-inc.|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T12:24:55.781077+00:00",
-   "looked_up": "2026-12-05T04:01:25+00:00",
+   "expires": "2027-03-02T20:33:49.273941+00:00",
+   "looked_up": "2026-12-05T05:01:26+00:00",
    "max_lpa": 11.5,
    "min_lpa": 8.8,
    "sources": [
