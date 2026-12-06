@@ -3689,11 +3689,6 @@
    ],
    "status": "found"
   },
-  "bravefederaltechnologies|devops|l1": {
-   "expires": "2026-12-06T08:17:58.153141+00:00",
-   "looked_up": "2026-11-19T21:01:22+00:00",
-   "status": "not_found"
-  },
   "break-free|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -5076,8 +5071,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T10:32:05.207273+00:00",
-   "looked_up": "2026-12-06T08:01:17+00:00",
+   "expires": "2027-03-07T20:46:19.697616+00:00",
+   "looked_up": "2026-12-06T09:01:19+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11173,8 +11168,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T03:04:07.652617+00:00",
-   "looked_up": "2026-12-06T08:01:17+00:00",
+   "expires": "2027-02-28T13:44:39.477937+00:00",
+   "looked_up": "2026-12-06T09:01:19+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13209,8 +13204,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T06:33:04.474427+00:00",
-   "looked_up": "2026-12-06T08:01:17+00:00",
+   "expires": "2027-03-10T01:45:54.162461+00:00",
+   "looked_up": "2026-12-06T09:01:19+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
