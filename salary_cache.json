@@ -955,11 +955,6 @@
    "status": "found",
    "year": 2024
   },
-  "albertsons-companies-india|swe|l1": {
-   "expires": "2026-12-06T12:08:21.981201+00:00",
-   "looked_up": "2026-11-16T18:01:20+00:00",
-   "status": "not_found"
-  },
   "algoleap|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13184,8 +13179,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T19:42:35.320392+00:00",
-   "looked_up": "2026-12-06T12:01:22+00:00",
+   "expires": "2027-03-05T15:20:56.045419+00:00",
+   "looked_up": "2026-12-06T13:01:22+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -15082,11 +15077,6 @@
    "status": "found",
    "year": 2026
   },
-  "mind-spark-technologies|erp|l1": {
-   "expires": "2026-12-06T12:26:12.711938+00:00",
-   "looked_up": "2026-11-19T10:01:15+00:00",
-   "status": "not_found"
-  },
   "mindsprint|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -15756,11 +15746,6 @@
    "looked_up": "2026-11-23T13:01:22+00:00",
    "status": "not_found"
   },
-  "navindia|fullstack|l1": {
-   "expires": "2026-12-06T12:30:43.454636+00:00",
-   "looked_up": "2026-11-16T11:01:23+00:00",
-   "status": "not_found"
-  },
   "ncratleos|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -16309,11 +16294,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "novigo-solutions-pvt-ltd-|data|l1": {
-   "expires": "2026-12-06T12:21:52.497991+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
   },
   "nowwin|frontend|l1": {
    "expires": "2026-12-11T12:11:10.099496+00:00",
@@ -20693,11 +20673,6 @@
   "siroclinpharm|swe|l1": {
    "expires": "2026-12-09T01:09:23.837416+00:00",
    "looked_up": "2026-11-19T15:01:18+00:00",
-   "status": "not_found"
-  },
-  "sitetracker|erp|l2": {
-   "expires": "2026-12-06T13:00:44.384783+00:00",
-   "looked_up": "2026-11-22T14:01:24+00:00",
    "status": "not_found"
   },
   "skillinabox|swe|l1": {
