@@ -5564,11 +5564,6 @@
    "status": "found",
    "year": 2026
   },
-  "comscore|frontend|l1": {
-   "expires": "2026-12-06T18:39:36.807445+00:00",
-   "looked_up": "2026-11-19T09:01:21+00:00",
-   "status": "not_found"
-  },
   "comscore|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -18092,11 +18087,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "ptosh-hotels-us|frontend|l1": {
-   "expires": "2026-12-06T18:38:54.616068+00:00",
-   "looked_up": "2026-11-16T17:01:27+00:00",
-   "status": "not_found"
   },
   "public-health-career|swe|l1": {
    "expires": "2026-12-08T07:50:32.077975+00:00",
