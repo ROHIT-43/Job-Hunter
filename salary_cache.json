@@ -509,11 +509,6 @@
    "status": "found",
    "year": 2025
   },
-  "adam-eveinc|swe|l1": {
-   "expires": "2026-12-06T05:00:53.224130+00:00",
-   "looked_up": "2026-11-17T06:01:18+00:00",
-   "status": "not_found"
-  },
   "adesso-india|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5086,8 +5081,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T12:05:32.274427+00:00",
-   "looked_up": "2026-12-06T04:01:21+00:00",
+   "expires": "2027-02-28T05:38:49.034869+00:00",
+   "looked_up": "2026-12-06T05:01:19+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -9658,11 +9653,6 @@
    "looked_up": "2026-11-23T07:01:23+00:00",
    "status": "not_found"
   },
-  "go-revx|swe|l1": {
-   "expires": "2026-12-06T04:37:12.705221+00:00",
-   "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
-  },
   "gogreyorange|swe|l3": {
    "basis": "ctc",
    "confidence": "low",
@@ -11188,8 +11178,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T22:08:04.888389+00:00",
-   "looked_up": "2026-12-06T04:01:21+00:00",
+   "expires": "2027-03-02T16:00:04.681802+00:00",
+   "looked_up": "2026-12-06T05:01:19+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13224,8 +13214,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T16:43:23.503529+00:00",
-   "looked_up": "2026-12-06T04:01:21+00:00",
+   "expires": "2027-03-11T10:50:29.561328+00:00",
+   "looked_up": "2026-12-06T05:01:19+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -16880,11 +16870,6 @@
    "status": "found",
    "year": null
   },
-  "onit-india|fullstack|l1": {
-   "expires": "2026-12-06T04:17:42.032347+00:00",
-   "looked_up": "2026-11-18T12:01:21+00:00",
-   "status": "not_found"
-  },
   "opengov-inc|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -18938,11 +18923,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "radiantbiz|swe|l1": {
-   "expires": "2026-12-06T04:12:50.597957+00:00",
-   "looked_up": "2026-11-23T13:01:22+00:00",
-   "status": "not_found"
   },
   "raerollc|swe|l1": {
    "expires": "2026-12-08T18:12:29.365442+00:00",
