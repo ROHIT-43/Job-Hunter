@@ -5086,8 +5086,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T04:54:03.517865+00:00",
-   "looked_up": "2026-12-06T01:01:23+00:00",
+   "expires": "2027-03-05T20:31:19.665863+00:00",
+   "looked_up": "2026-12-06T02:01:26+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -7140,11 +7140,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "drucks|swe|l1": {
-   "expires": "2026-12-06T01:39:15.829513+00:00",
-   "looked_up": "2026-11-22T21:01:34+00:00",
-   "status": "not_found"
   },
   "duck-creek-technologies|swe|l1": {
    "basis": "ctc",
@@ -11203,8 +11198,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T02:21:34.500451+00:00",
-   "looked_up": "2026-12-06T01:01:23+00:00",
+   "expires": "2027-03-10T23:43:36.730701+00:00",
+   "looked_up": "2026-12-06T02:01:26+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13239,8 +13234,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T21:50:53.709104+00:00",
-   "looked_up": "2026-12-06T01:01:23+00:00",
+   "expires": "2027-03-09T14:04:35.419156+00:00",
+   "looked_up": "2026-12-06T02:01:26+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -13351,11 +13346,6 @@
     }
    ],
    "status": "found"
-  },
-  "kkr|erp|l1": {
-   "expires": "2026-12-06T01:50:08.978859+00:00",
-   "looked_up": "2026-11-18T17:01:21+00:00",
-   "status": "not_found"
   },
   "klacorp|fullstack|l1": {
    "basis": "ctc",
