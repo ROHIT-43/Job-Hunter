@@ -5760,11 +5760,6 @@
    "status": "found",
    "year": 2024
   },
-  "cordanceco|frontend|l1": {
-   "expires": "2026-12-06T14:53:32.106274+00:00",
-   "looked_up": "2026-11-19T18:01:19+00:00",
-   "status": "not_found"
-  },
   "coreshield-technology|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -11494,11 +11489,6 @@
    "status": "found",
    "year": 2026
   },
-  "ideaforge|swe|l2": {
-   "expires": "2026-12-06T14:10:27.424025+00:00",
-   "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
-  },
   "idemiagroup|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13179,8 +13169,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T04:13:26.517980+00:00",
-   "looked_up": "2026-12-06T14:01:21+00:00",
+   "expires": "2027-03-11T15:18:47.438977+00:00",
+   "looked_up": "2026-12-06T15:01:22+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
