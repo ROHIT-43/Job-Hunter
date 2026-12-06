@@ -5086,8 +5086,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T20:31:19.665863+00:00",
-   "looked_up": "2026-12-06T02:01:26+00:00",
+   "expires": "2027-03-08T01:13:15.257907+00:00",
+   "looked_up": "2026-12-06T03:01:23+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5732,11 +5732,6 @@
   "consultixscorp|swe|l1": {
    "expires": "2026-12-12T12:49:33.903913+00:00",
    "looked_up": "2026-11-23T07:01:23+00:00",
-   "status": "not_found"
-  },
-  "continental-industry|devops|l1": {
-   "expires": "2026-12-06T02:09:14.384638+00:00",
-   "looked_up": "2026-11-23T05:01:20+00:00",
    "status": "not_found"
   },
   "continental-industry|swe|l1": {
@@ -11198,8 +11193,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T23:43:36.730701+00:00",
-   "looked_up": "2026-12-06T02:01:26+00:00",
+   "expires": "2027-03-11T19:26:10.265233+00:00",
+   "looked_up": "2026-12-06T03:01:23+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13234,8 +13229,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T14:04:35.419156+00:00",
-   "looked_up": "2026-12-06T02:01:26+00:00",
+   "expires": "2027-03-01T00:08:16.880118+00:00",
+   "looked_up": "2026-12-06T03:01:23+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -21237,11 +21232,6 @@
     }
    ],
    "status": "found"
-  },
-  "sparkseed-ventures|fullstack|l1": {
-   "expires": "2026-12-06T02:46:56.239859+00:00",
-   "looked_up": "2026-11-19T08:01:19+00:00",
-   "status": "not_found"
   },
   "spectruminfotech|security|l1": {
    "expires": "2026-12-09T07:08:05.442802+00:00",
