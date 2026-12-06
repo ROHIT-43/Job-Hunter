@@ -10756,11 +10756,6 @@
    "looked_up": "2026-11-23T12:01:35+00:00",
    "status": "not_found"
   },
-  "hirojet|swe|l1": {
-   "expires": "2026-12-06T11:35:36.938079+00:00",
-   "looked_up": "2026-11-22T18:01:23+00:00",
-   "status": "not_found"
-  },
   "hitachi-vantara|swe|l1": {
    "basis": "ctc",
    "confidence": "medium",
@@ -11153,8 +11148,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T15:00:28.643561+00:00",
-   "looked_up": "2026-12-06T11:01:37+00:00",
+   "expires": "2027-02-28T17:46:55.796569+00:00",
+   "looked_up": "2026-12-06T12:01:22+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13189,8 +13184,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T04:22:51.990309+00:00",
-   "looked_up": "2026-12-06T11:01:37+00:00",
+   "expires": "2027-03-05T19:42:35.320392+00:00",
+   "looked_up": "2026-12-06T12:01:22+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -21768,11 +21763,6 @@
   "tailormade-journeys-limited|swe|l1": {
    "expires": "2026-12-07T12:53:15.009874+00:00",
    "looked_up": "2026-11-21T20:01:20+00:00",
-   "status": "not_found"
-  },
-  "talent-glider|swe|l1": {
-   "expires": "2026-12-06T11:26:02.525659+00:00",
-   "looked_up": "2026-11-16T07:01:31+00:00",
    "status": "not_found"
   },
   "talentoj|mobile|l1": {
