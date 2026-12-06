@@ -3984,11 +3984,6 @@
    "status": "found",
    "year": 2024
   },
-  "caci-ltd|swe|l1": {
-   "expires": "2026-12-06T09:23:03.692808+00:00",
-   "looked_up": "2026-11-17T11:01:25+00:00",
-   "status": "not_found"
-  },
   "cadence|swe|l2": {
    "basis": "base",
    "confidence": "low",
@@ -5071,8 +5066,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T20:46:19.697616+00:00",
-   "looked_up": "2026-12-06T09:01:19+00:00",
+   "expires": "2027-03-02T07:47:52.943025+00:00",
+   "looked_up": "2026-12-06T10:01:21+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -7190,11 +7185,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "dvk-analytics|swe|l1": {
-   "expires": "2026-12-06T09:56:32.345907+00:00",
-   "looked_up": "2026-11-17T04:01:21+00:00",
-   "status": "not_found"
   },
   "e-soft-it-soluitons|fullstack|l1": {
    "expires": "2026-12-09T01:02:52.070879+00:00",
@@ -10771,11 +10761,6 @@
    "looked_up": "2026-11-22T18:01:23+00:00",
    "status": "not_found"
   },
-  "hitachi-digital-services|swe|l1": {
-   "expires": "2026-12-06T09:15:30.074945+00:00",
-   "looked_up": "2026-11-16T09:01:46+00:00",
-   "status": "not_found"
-  },
   "hitachi-vantara|swe|l1": {
    "basis": "ctc",
    "confidence": "medium",
@@ -11168,8 +11153,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T13:44:39.477937+00:00",
-   "looked_up": "2026-12-06T09:01:19+00:00",
+   "expires": "2027-02-27T14:24:01.884675+00:00",
+   "looked_up": "2026-12-06T10:01:21+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13204,8 +13189,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T01:45:54.162461+00:00",
-   "looked_up": "2026-12-06T09:01:19+00:00",
+   "expires": "2027-02-28T21:40:46.674790+00:00",
+   "looked_up": "2026-12-06T10:01:21+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -16247,11 +16232,6 @@
   "nine-hertz-india-pvt-ltd-|fullstack|l1": {
    "expires": "2026-12-06T15:07:14.925218+00:00",
    "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
-  },
-  "ninjastudio1|frontend|l1": {
-   "expires": "2026-12-06T09:28:35.191856+00:00",
-   "looked_up": "2026-11-23T10:01:22+00:00",
    "status": "not_found"
   },
   "nippon-data-systems|swe|l1": {
