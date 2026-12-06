@@ -5081,8 +5081,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-28T05:38:49.034869+00:00",
-   "looked_up": "2026-12-06T05:01:19+00:00",
+   "expires": "2027-03-01T23:11:02.177299+00:00",
+   "looked_up": "2026-12-06T06:01:29+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11178,8 +11178,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T16:00:04.681802+00:00",
-   "looked_up": "2026-12-06T05:01:19+00:00",
+   "expires": "2027-03-08T05:37:05.540136+00:00",
+   "looked_up": "2026-12-06T06:01:29+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13214,8 +13214,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T10:50:29.561328+00:00",
-   "looked_up": "2026-12-06T05:01:19+00:00",
+   "expires": "2027-03-06T04:45:29.718432+00:00",
+   "looked_up": "2026-12-06T06:01:29+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -16733,11 +16733,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "olakebydatazip|devops|l1": {
-   "expires": "2026-12-06T05:33:41.597181+00:00",
-   "looked_up": "2026-11-18T07:01:34+00:00",
-   "status": "not_found"
   },
   "olivecrypto|swe|l2": {
    "basis": "ctc",
