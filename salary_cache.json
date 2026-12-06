@@ -5086,8 +5086,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T17:02:05.136652+00:00",
-   "looked_up": "2026-12-06T00:04:11+00:00",
+   "expires": "2027-03-05T04:54:03.517865+00:00",
+   "looked_up": "2026-12-06T01:01:23+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11203,8 +11203,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T15:46:26.084915+00:00",
-   "looked_up": "2026-12-06T00:04:11+00:00",
+   "expires": "2027-03-11T02:21:34.500451+00:00",
+   "looked_up": "2026-12-06T01:01:23+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -12694,11 +12694,6 @@
    ],
    "status": "found"
   },
-  "jasapp-techserv-pvt-ltd-|swe|l1": {
-   "expires": "2026-12-06T00:42:27.738922+00:00",
-   "looked_up": "2026-11-16T05:01:39+00:00",
-   "status": "not_found"
-  },
   "jasviv-technologies|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -13244,8 +13239,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T16:08:20.665519+00:00",
-   "looked_up": "2026-12-06T00:04:11+00:00",
+   "expires": "2027-03-06T21:50:53.709104+00:00",
+   "looked_up": "2026-12-06T01:01:23+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -13923,11 +13918,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "linde-india-ltd|swe|l1": {
-   "expires": "2026-12-06T00:15:55.974880+00:00",
-   "looked_up": "2026-11-19T18:01:19+00:00",
-   "status": "not_found"
   },
   "linde|fullstack|l1": {
    "basis": "ctc",
