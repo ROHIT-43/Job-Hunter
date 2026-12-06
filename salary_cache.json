@@ -5081,8 +5081,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T23:11:02.177299+00:00",
-   "looked_up": "2026-12-06T06:01:29+00:00",
+   "expires": "2027-03-04T23:22:54.286627+00:00",
+   "looked_up": "2026-12-06T07:01:23+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -11178,8 +11178,8 @@
   "hyrezy-tech-solutions|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T05:37:05.540136+00:00",
-   "looked_up": "2026-12-06T06:01:29+00:00",
+   "expires": "2027-03-12T15:22:57.854324+00:00",
+   "looked_up": "2026-12-06T07:01:23+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -13214,8 +13214,8 @@
   "kasparro-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T04:45:29.718432+00:00",
-   "looked_up": "2026-12-06T06:01:29+00:00",
+   "expires": "2027-02-28T00:08:34.177664+00:00",
+   "looked_up": "2026-12-06T07:01:23+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -20310,11 +20310,6 @@
   "sehyogacad|fullstack|l1": {
    "expires": "2026-12-06T07:43:54.094358+00:00",
    "looked_up": "2026-11-21T23:01:25+00:00",
-   "status": "not_found"
-  },
-  "seismic|swe|l1": {
-   "expires": "2026-12-06T06:59:29.131246+00:00",
-   "looked_up": "2026-11-15T23:01:38+00:00",
    "status": "not_found"
   },
   "selectandswitch|frontend|l1": {
