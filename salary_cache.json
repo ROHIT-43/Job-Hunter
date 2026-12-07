@@ -6590,11 +6590,6 @@
    "looked_up": "2026-11-20T06:01:21+00:00",
    "status": "not_found"
   },
-  "design-pods|fullstack|l1": {
-   "expires": "2026-12-07T22:19:48.894392+00:00",
-   "looked_up": "2026-11-20T06:01:21+00:00",
-   "status": "not_found"
-  },
   "deutsche-bank|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24450,8 +24445,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T00:52:22.301016+00:00",
-   "looked_up": "2026-12-07T22:01:19+00:00",
+   "expires": "2027-03-11T23:22:10.290138+00:00",
+   "looked_up": "2026-12-07T23:01:28+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25089,8 +25084,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T03:34:13.582859+00:00",
-   "looked_up": "2026-12-07T22:01:19+00:00",
+   "expires": "2027-03-12T12:44:01.765723+00:00",
+   "looked_up": "2026-12-07T23:01:28+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
