@@ -9940,11 +9940,6 @@
    "status": "found",
    "year": 2022
   },
-  "gsk|devops|l1": {
-   "expires": "2026-12-07T08:21:39.431085+00:00",
-   "looked_up": "2026-11-19T14:01:19+00:00",
-   "status": "not_found"
-  },
   "guidehouse|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -10010,11 +10005,6 @@
   "gyansys|erp|l1": {
    "expires": "2026-12-09T05:37:15.629748+00:00",
    "looked_up": "2026-11-19T16:01:17+00:00",
-   "status": "not_found"
-  },
-  "h-p-inc|swe|l1": {
-   "expires": "2026-12-07T08:30:15.428683+00:00",
-   "looked_up": "2026-11-19T05:01:15+00:00",
    "status": "not_found"
   },
   "hackerkernel|frontend|l1": {
@@ -13678,11 +13668,6 @@
     }
    ],
    "status": "found"
-  },
-  "levi-strauss-&amp;-co-|swe|l1": {
-   "expires": "2026-12-07T08:09:29.547400+00:00",
-   "looked_up": "2026-11-17T09:01:19+00:00",
-   "status": "not_found"
   },
   "levi-strauss-&amp;-co-|swe|l3": {
    "basis": "ctc",
@@ -24570,8 +24555,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T06:53:11.555947+00:00",
-   "looked_up": "2026-12-07T08:01:24+00:00",
+   "expires": "2027-03-13T11:55:44.853010+00:00",
+   "looked_up": "2026-12-07T08:40:59+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
