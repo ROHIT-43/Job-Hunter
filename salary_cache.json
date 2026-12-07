@@ -3040,11 +3040,6 @@
    "status": "found",
    "year": 2025
   },
-  "better-future-solutions-inc|erp|l1": {
-   "expires": "2026-12-07T00:01:00.006706+00:00",
-   "looked_up": "2026-11-18T09:01:19+00:00",
-   "status": "not_found"
-  },
   "bexfordtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -16625,11 +16620,6 @@
    "looked_up": "2026-11-18T07:01:34+00:00",
    "status": "not_found"
   },
-  "omnissa|security|l1": {
-   "expires": "2026-12-06T23:22:31.479884+00:00",
-   "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
-  },
   "omnissa|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -26085,7 +26075,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
