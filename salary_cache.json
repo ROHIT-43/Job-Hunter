@@ -3938,11 +3938,6 @@
    "looked_up": "2026-11-19T21:01:22+00:00",
    "status": "not_found"
   },
-  "c3-ai-enterprise-ai|swe|l1": {
-   "expires": "2026-12-07T08:00:07.594435+00:00",
-   "looked_up": "2026-11-22T14:01:24+00:00",
-   "status": "not_found"
-  },
   "c3i-hub|security|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -15071,11 +15066,6 @@
    "status": "found",
    "year": 2025
   },
-  "modulr-finance|swe|l1": {
-   "expires": "2026-12-07T07:25:39.766550+00:00",
-   "looked_up": "2026-11-17T14:01:21+00:00",
-   "status": "not_found"
-  },
   "mogi-i-o|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -16163,11 +16153,6 @@
   "nowwin|frontend|l1": {
    "expires": "2026-12-11T12:11:10.099496+00:00",
    "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
-  },
-  "nrg-foods|swe|l1": {
-   "expires": "2026-12-07T08:00:50.964573+00:00",
-   "looked_up": "2026-11-17T12:01:31+00:00",
    "status": "not_found"
   },
   "ntt-data-americas|devops|l1": {
@@ -22762,11 +22747,6 @@
    "status": "found",
    "year": 2025
   },
-  "thinkwise-consulting-llp|security|l1": {
-   "expires": "2026-12-07T07:39:27.862695+00:00",
-   "looked_up": "2026-11-23T04:01:18+00:00",
-   "status": "not_found"
-  },
   "thomson-reuters|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24586,6 +24566,20 @@
    ],
    "status": "found",
    "year": null
+  },
+  "vyas-business-consulting-private-limited|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-03T06:53:11.555947+00:00",
+   "looked_up": "2026-12-07T08:01:24+00:00",
+   "max_lpa": 5.4,
+   "min_lpa": 5.4,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "vymotech|frontend|l1": {
    "basis": "ctc",
