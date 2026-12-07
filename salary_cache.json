@@ -3840,11 +3840,6 @@
    "status": "found",
    "year": 2026
   },
-  "broccoli-com|swe|l2": {
-   "expires": "2026-12-07T15:33:49.482838+00:00",
-   "looked_up": "2026-11-19T12:01:21+00:00",
-   "status": "not_found"
-  },
   "brtmultisoftware|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -24510,8 +24505,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T15:38:25.830714+00:00",
-   "looked_up": "2026-12-07T15:01:26+00:00",
+   "expires": "2027-03-01T22:08:17.992988+00:00",
+   "looked_up": "2026-12-07T16:01:28+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25144,6 +25139,20 @@
    "looked_up": "2026-10-27T13:01:29+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.6,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
+  "workhome|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-06T04:06:23.735772+00:00",
+   "looked_up": "2026-12-07T16:01:28+00:00",
+   "max_lpa": 6.6,
+   "min_lpa": 4.2,
    "sources": [
     {
      "title": "LinkedIn job posting"
