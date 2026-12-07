@@ -20061,11 +20061,6 @@
    ],
    "status": "found"
   },
-  "servcrust|swe|l1": {
-   "expires": "2026-12-07T10:40:49.970537+00:00",
-   "looked_up": "2026-11-20T11:43:43+00:00",
-   "status": "not_found"
-  },
   "servicenow|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24555,8 +24550,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T19:17:11.754302+00:00",
-   "looked_up": "2026-12-07T10:01:25+00:00",
+   "expires": "2027-03-10T09:38:49.243528+00:00",
+   "looked_up": "2026-12-07T11:01:28+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
