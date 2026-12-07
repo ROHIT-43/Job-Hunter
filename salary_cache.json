@@ -24044,11 +24044,6 @@
    "status": "found",
    "year": 2025
   },
-  "verisk-analytics|swe|l1": {
-   "expires": "2026-12-07T18:07:01.632422+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
-  },
   "verizon|devops|l1": {
    "expires": "2026-12-12T04:15:19.570835+00:00",
    "looked_up": "2026-11-21T13:01:20+00:00",
@@ -24470,8 +24465,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T00:17:21.504711+00:00",
-   "looked_up": "2026-12-07T18:01:26+00:00",
+   "expires": "2027-03-14T05:35:40.484520+00:00",
+   "looked_up": "2026-12-07T19:01:29+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25114,8 +25109,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T13:51:55.998791+00:00",
-   "looked_up": "2026-12-07T18:01:26+00:00",
+   "expires": "2027-03-06T18:51:47.252202+00:00",
+   "looked_up": "2026-12-07T19:01:29+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
@@ -25848,11 +25843,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "zimmerbiomet|swe|l1": {
-   "expires": "2026-12-07T18:24:29.286149+00:00",
-   "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
   },
   "zscaler|swe|l1": {
    "basis": "ctc",
