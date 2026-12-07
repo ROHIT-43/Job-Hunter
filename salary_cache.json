@@ -5654,11 +5654,6 @@
    "status": "found",
    "year": 2025
   },
-  "consultixscorp|devops|l1": {
-   "expires": "2026-12-07T13:17:09.684514+00:00",
-   "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
-  },
   "consultixscorp|swe|l1": {
    "expires": "2026-12-12T12:49:33.903913+00:00",
    "looked_up": "2026-11-23T07:01:23+00:00",
@@ -18499,11 +18494,6 @@
    "status": "found",
    "year": 2025
   },
-  "questhiring|data|l1": {
-   "expires": "2026-12-07T13:05:10.084587+00:00",
-   "looked_up": "2026-11-19T06:01:17+00:00",
-   "status": "not_found"
-  },
   "quick-code-pty-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -24535,8 +24525,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T02:52:57.917233+00:00",
-   "looked_up": "2026-12-07T13:01:44+00:00",
+   "expires": "2027-03-06T21:55:41.403657+00:00",
+   "looked_up": "2026-12-07T14:01:37+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
