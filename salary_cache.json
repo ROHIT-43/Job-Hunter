@@ -5644,11 +5644,6 @@
    "looked_up": "2026-11-23T07:01:23+00:00",
    "status": "not_found"
   },
-  "continental-industry|swe|l1": {
-   "expires": "2026-12-07T18:01:02.198623+00:00",
-   "looked_up": "2026-11-23T05:01:20+00:00",
-   "status": "not_found"
-  },
   "controlytics-ai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -6867,11 +6862,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "dimiverse-ai-empowered-marketing-platform|fullstack|l1": {
-   "expires": "2026-12-07T17:54:31.365660+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
   },
   "dish-network-technologies|devops|l1": {
    "basis": "ctc",
@@ -21293,11 +21283,6 @@
    ],
    "status": "found"
   },
-  "switsdigital|security|l1": {
-   "expires": "2026-12-07T17:51:52.097788+00:00",
-   "looked_up": "2026-11-23T10:01:22+00:00",
-   "status": "not_found"
-  },
   "synchrony-financial|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24485,8 +24470,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T16:44:14.530430+00:00",
-   "looked_up": "2026-12-07T17:01:31+00:00",
+   "expires": "2027-03-13T00:17:21.504711+00:00",
+   "looked_up": "2026-12-07T18:01:26+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25129,8 +25114,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T16:17:03.003453+00:00",
-   "looked_up": "2026-12-07T17:01:31+00:00",
+   "expires": "2027-03-10T13:51:55.998791+00:00",
+   "looked_up": "2026-12-07T18:01:26+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
