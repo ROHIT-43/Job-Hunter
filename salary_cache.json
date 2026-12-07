@@ -11659,11 +11659,6 @@
    "status": "found",
    "year": 2025
   },
-  "information-systems-associates-fze|devops|l1": {
-   "expires": "2026-12-07T16:05:20.254824+00:00",
-   "looked_up": "2026-11-17T18:01:39+00:00",
-   "status": "not_found"
-  },
   "infor|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -12097,11 +12092,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "inti-fashions|swe|l1": {
-   "expires": "2026-12-07T16:33:30.870653+00:00",
-   "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
   },
   "into-university-partnerships|swe|l1": {
    "basis": "ctc",
@@ -12679,11 +12669,6 @@
   "jobgether|swe|l1": {
    "expires": "2026-12-10T08:48:58.878773+00:00",
    "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
-  },
-  "joblet-ai|security|l1": {
-   "expires": "2026-12-07T16:47:42.309731+00:00",
-   "looked_up": "2026-11-20T17:01:23+00:00",
    "status": "not_found"
   },
   "johnson-controls|erp|l1": {
@@ -23301,11 +23286,6 @@
    "status": "found",
    "year": 2024
   },
-  "tyson-foods|swe|l1": {
-   "expires": "2026-12-07T16:42:55.342850+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
-  },
   "uber-com|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -24505,8 +24485,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T22:08:17.992988+00:00",
-   "looked_up": "2026-12-07T16:01:28+00:00",
+   "expires": "2027-03-08T16:44:14.530430+00:00",
+   "looked_up": "2026-12-07T17:01:31+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25149,8 +25129,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T04:06:23.735772+00:00",
-   "looked_up": "2026-12-07T16:01:28+00:00",
+   "expires": "2027-03-01T16:17:03.003453+00:00",
+   "looked_up": "2026-12-07T17:01:31+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
