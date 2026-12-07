@@ -227,11 +227,6 @@
    "looked_up": "2026-11-22T12:01:19+00:00",
    "status": "not_found"
   },
-  "accelleron-industries|swe|l1": {
-   "expires": "2026-12-07T14:14:03.630365+00:00",
-   "looked_up": "2026-11-22T17:01:31+00:00",
-   "status": "not_found"
-  },
   "accelya|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -1145,11 +1140,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "altraize|swe|l1": {
-   "expires": "2026-12-07T14:57:49.367683+00:00",
-   "looked_up": "2026-11-17T09:01:19+00:00",
-   "status": "not_found"
   },
   "amagicorporation|devops|l1": {
    "basis": "posted",
@@ -9280,11 +9270,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "georgia-it-inc-|swe|l1": {
-   "expires": "2026-12-07T14:33:39.319161+00:00",
-   "looked_up": "2026-11-17T18:01:39+00:00",
-   "status": "not_found"
   },
   "getvisitapp|fullstack|l1": {
    "basis": "base",
@@ -24525,8 +24510,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T21:55:41.403657+00:00",
-   "looked_up": "2026-12-07T14:01:37+00:00",
+   "expires": "2027-03-10T15:38:25.830714+00:00",
+   "looked_up": "2026-12-07T15:01:26+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
