@@ -23211,11 +23211,6 @@
    ],
    "status": "found"
   },
-  "turtil|fullstack|l1": {
-   "expires": "2026-12-08T01:41:54.509442+00:00",
-   "looked_up": "2026-11-23T11:01:24+00:00",
-   "status": "not_found"
-  },
   "tyson-foods|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24430,8 +24425,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T01:02:57.050131+00:00",
-   "looked_up": "2026-12-08T01:01:23+00:00",
+   "expires": "2027-03-04T07:02:27.333073+00:00",
+   "looked_up": "2026-12-08T02:01:20+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25069,8 +25064,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T15:23:28.042715+00:00",
-   "looked_up": "2026-12-08T01:01:23+00:00",
+   "expires": "2027-03-07T13:15:26.825683+00:00",
+   "looked_up": "2026-12-08T02:01:20+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
