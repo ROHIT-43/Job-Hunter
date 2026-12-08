@@ -2737,11 +2737,6 @@
    "status": "found",
    "year": 2026
   },
-  "bakerhughes|swe|l2": {
-   "expires": "2026-12-08T12:54:25.235815+00:00",
-   "looked_up": "2026-11-18T11:01:25+00:00",
-   "status": "not_found"
-  },
   "bank-of-america|swe|l3": {
    "basis": "ctc",
    "confidence": "low",
@@ -8402,8 +8397,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T13:39:04.336670+00:00",
-   "looked_up": "2026-12-08T12:01:26+00:00",
+   "expires": "2027-03-07T18:14:20.627978+00:00",
+   "looked_up": "2026-12-08T13:01:29+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -15114,11 +15109,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "mouser-electronics|data|l1": {
-   "expires": "2026-12-08T12:40:42.693566+00:00",
-   "looked_up": "2026-11-19T13:01:27+00:00",
-   "status": "not_found"
   },
   "mouser-electronics|swe|l2": {
    "basis": "ctc",
@@ -25003,8 +24993,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T09:28:15.889031+00:00",
-   "looked_up": "2026-12-08T12:01:26+00:00",
+   "expires": "2027-03-14T09:20:14.316222+00:00",
+   "looked_up": "2026-12-08T13:01:29+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
