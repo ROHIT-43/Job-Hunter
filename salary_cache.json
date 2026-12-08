@@ -8387,8 +8387,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T03:15:26.240566+00:00",
-   "looked_up": "2026-12-08T17:01:25+00:00",
+   "expires": "2027-03-01T18:18:04.660467+00:00",
+   "looked_up": "2026-12-08T18:01:21+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -11930,11 +11930,6 @@
     }
    ],
    "status": "found"
-  },
-  "insight-global|fullstack|l1": {
-   "expires": "2026-12-08T17:16:23.748194+00:00",
-   "looked_up": "2026-11-21T02:22:56+00:00",
-   "status": "not_found"
   },
   "insight|devops|l3": {
    "basis": "ctc",
