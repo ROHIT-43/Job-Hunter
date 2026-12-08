@@ -2994,11 +2994,6 @@
    ],
    "status": "found"
   },
-  "beroe-inc|swe|l1": {
-   "expires": "2026-12-08T09:34:13.082725+00:00",
-   "looked_up": "2026-11-18T16:01:21+00:00",
-   "status": "not_found"
-  },
   "betanxt|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8417,8 +8412,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T03:50:32.571105+00:00",
-   "looked_up": "2026-12-08T09:01:27+00:00",
+   "expires": "2027-03-10T02:08:01.772142+00:00",
+   "looked_up": "2026-12-08T10:01:27+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -17119,11 +17114,6 @@
    "status": "found",
    "year": 2026
   },
-  "pelfinfotech|swe|l1": {
-   "expires": "2026-12-08T09:59:22.466104+00:00",
-   "looked_up": "2026-11-23T05:01:20+00:00",
-   "status": "not_found"
-  },
   "penthara|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -17599,11 +17589,6 @@
     }
    ],
    "status": "found"
-  },
-  "primetrace|mobile|l2": {
-   "expires": "2026-12-08T09:30:26.861371+00:00",
-   "looked_up": "2026-11-19T11:01:19+00:00",
-   "status": "not_found"
   },
   "principalfinancialgroup|data|l1": {
    "basis": "ctc",
@@ -25028,8 +25013,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-01T13:19:38.435901+00:00",
-   "looked_up": "2026-12-08T09:01:27+00:00",
+   "expires": "2027-03-06T18:13:38.937609+00:00",
+   "looked_up": "2026-12-08T10:01:27+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
