@@ -8439,6 +8439,20 @@
    ],
    "status": "found"
   },
+  "findmeee|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-10T09:36:40.509664+00:00",
+   "looked_up": "2026-12-08T03:01:23+00:00",
+   "max_lpa": 12.0,
+   "min_lpa": 6.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "fioneer|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24425,8 +24439,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T07:02:27.333073+00:00",
-   "looked_up": "2026-12-08T02:01:20+00:00",
+   "expires": "2027-03-13T02:32:35.558695+00:00",
+   "looked_up": "2026-12-08T03:01:23+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25064,8 +25078,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T13:15:26.825683+00:00",
-   "looked_up": "2026-12-08T02:01:20+00:00",
+   "expires": "2027-03-08T17:04:05.008714+00:00",
+   "looked_up": "2026-12-08T03:01:23+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
