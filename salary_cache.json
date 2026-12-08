@@ -1967,11 +1967,6 @@
    "status": "found",
    "year": 2025
   },
-  "arglobalhub|frontend|l1": {
-   "expires": "2026-12-08T11:21:38.639267+00:00",
-   "looked_up": "2026-11-18T01:01:23+00:00",
-   "status": "not_found"
-  },
   "argyll-infotech-inc|devops|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -6595,11 +6590,6 @@
    ],
    "status": "found"
   },
-  "dexcom|swe|l1": {
-   "expires": "2026-12-08T11:43:06.077950+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
-  },
   "dhl|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8412,8 +8402,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T10:01:11.961009+00:00",
-   "looked_up": "2026-12-08T11:01:30+00:00",
+   "expires": "2027-03-11T13:39:04.336670+00:00",
+   "looked_up": "2026-12-08T12:01:26+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -25013,8 +25003,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T07:36:27.743445+00:00",
-   "looked_up": "2026-12-08T11:01:30+00:00",
+   "expires": "2027-03-08T09:28:15.889031+00:00",
+   "looked_up": "2026-12-08T12:01:26+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
