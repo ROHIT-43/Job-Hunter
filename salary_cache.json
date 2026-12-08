@@ -8397,8 +8397,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T18:14:20.627978+00:00",
-   "looked_up": "2026-12-08T13:01:29+00:00",
+   "expires": "2027-03-03T20:49:31.784666+00:00",
+   "looked_up": "2026-12-08T14:01:33+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -14431,11 +14431,6 @@
    "status": "found",
    "year": 2026
   },
-  "mattel|swe|l1": {
-   "expires": "2026-12-08T13:59:54.928435+00:00",
-   "looked_up": "2026-11-22T18:01:23+00:00",
-   "status": "not_found"
-  },
   "mavenir|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -16424,11 +16419,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "omygontechnology|devops|l1": {
-   "expires": "2026-12-08T13:08:19.350766+00:00",
-   "looked_up": "2026-11-18T02:01:20+00:00",
-   "status": "not_found"
   },
   "one-advanced|erp|l1": {
    "basis": "ctc",
@@ -23853,11 +23843,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "velocitytravel|mobile|l1": {
-   "expires": "2026-12-08T13:34:46.425160+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
   },
   "venture-intelligence|fullstack|l1": {
    "basis": "posted",
