@@ -2638,11 +2638,6 @@
    "status": "found",
    "year": 2026
   },
-  "axitech-india|swe|l1": {
-   "expires": "2026-12-08T14:06:08.901746+00:00",
-   "looked_up": "2026-11-21T08:01:18+00:00",
-   "status": "not_found"
-  },
   "azislyai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -8397,8 +8392,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T20:49:31.784666+00:00",
-   "looked_up": "2026-12-08T14:01:33+00:00",
+   "expires": "2027-03-05T12:02:18.225338+00:00",
+   "looked_up": "2026-12-08T15:01:23+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -15987,11 +15982,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "notionuetlahore|frontend|l1": {
-   "expires": "2026-12-08T14:32:03.344390+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
   },
   "novactech|swe|l1": {
    "basis": "base",
@@ -24381,11 +24371,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "vysystems|swe|l1": {
-   "expires": "2026-12-08T14:46:36.059122+00:00",
-   "looked_up": "2026-11-19T11:01:19+00:00",
-   "status": "not_found"
   },
   "walmartglobaltechindia|fullstack|l3": {
    "basis": "base",
