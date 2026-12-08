@@ -8422,8 +8422,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T00:24:57.270961+00:00",
-   "looked_up": "2026-12-08T07:41:56+00:00",
+   "expires": "2027-03-08T03:30:33.335588+00:00",
+   "looked_up": "2026-12-08T08:01:22+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -13446,11 +13446,6 @@
    "status": "found",
    "year": 2025
   },
-  "lanxess|erp|l1": {
-   "expires": "2026-12-08T08:00:23.854462+00:00",
-   "looked_up": "2026-11-18T13:01:19+00:00",
-   "status": "not_found"
-  },
   "lapakapp|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -17846,11 +17841,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "public-health-career|swe|l1": {
-   "expires": "2026-12-08T07:50:32.077975+00:00",
-   "looked_up": "2026-11-18T12:01:21+00:00",
-   "status": "not_found"
   },
   "publicissapient|swe|l1": {
    "basis": "ctc",
@@ -25043,8 +25033,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T15:35:48.847765+00:00",
-   "looked_up": "2026-12-08T07:41:56+00:00",
+   "expires": "2027-03-15T02:49:48.602119+00:00",
+   "looked_up": "2026-12-08T08:01:22+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
