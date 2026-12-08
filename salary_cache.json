@@ -1593,11 +1593,6 @@
    ],
    "status": "found"
   },
-  "anovia-inc|swe|l1": {
-   "expires": "2026-12-08T03:14:04.937754+00:00",
-   "looked_up": "2026-11-17T08:01:21+00:00",
-   "status": "not_found"
-  },
   "ansira|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -2560,11 +2555,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "avathonai|mobile|l1": {
-   "expires": "2026-12-08T03:54:22.954224+00:00",
-   "looked_up": "2026-11-17T14:01:21+00:00",
-   "status": "not_found"
   },
   "aventiq-ai|data|l1": {
    "expires": "2026-12-14T01:41:55.512418+00:00",
@@ -8442,8 +8432,8 @@
   "findmeee|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T09:36:40.509664+00:00",
-   "looked_up": "2026-12-08T03:01:23+00:00",
+   "expires": "2027-03-05T22:27:46.996489+00:00",
+   "looked_up": "2026-12-08T04:01:18+00:00",
    "max_lpa": 12.0,
    "min_lpa": 6.0,
    "sources": [
@@ -8871,11 +8861,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "flow-material-grid-llp|frontend|l1": {
-   "expires": "2026-12-08T03:20:42.861516+00:00",
-   "looked_up": "2026-11-18T12:01:21+00:00",
-   "status": "not_found"
   },
   "flowserve|swe|l1": {
    "basis": "ctc",
@@ -24439,8 +24424,8 @@
   "vyas-business-consulting-private-limited|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T02:32:35.558695+00:00",
-   "looked_up": "2026-12-08T03:01:23+00:00",
+   "expires": "2027-03-08T08:09:45.161559+00:00",
+   "looked_up": "2026-12-08T04:01:18+00:00",
    "max_lpa": 5.4,
    "min_lpa": 5.4,
    "sources": [
@@ -25078,8 +25063,8 @@
   "workhome|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T17:04:05.008714+00:00",
-   "looked_up": "2026-12-08T03:01:23+00:00",
+   "expires": "2027-03-04T11:55:25.789931+00:00",
+   "looked_up": "2026-12-08T04:01:18+00:00",
    "max_lpa": 6.6,
    "min_lpa": 4.2,
    "sources": [
