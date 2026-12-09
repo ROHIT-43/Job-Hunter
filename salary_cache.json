@@ -12576,9 +12576,18 @@
    "year": 2026
   },
   "jobgether|swe|l1": {
-   "expires": "2026-12-10T08:48:58.878773+00:00",
-   "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-09T16:27:58.849960+00:00",
+   "looked_up": "2026-12-09T01:01:26+00:00",
+   "max_lpa": 15.0,
+   "min_lpa": 7.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "johnson-controls|erp|l1": {
    "basis": "base",
@@ -22877,8 +22886,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T00:15:47.006405+00:00",
-   "looked_up": "2026-12-09T00:01:24+00:00",
+   "expires": "2027-03-07T12:54:00.177938+00:00",
+   "looked_up": "2026-12-09T01:01:26+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
