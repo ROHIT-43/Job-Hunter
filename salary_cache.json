@@ -464,11 +464,6 @@
    ],
    "status": "found"
   },
-  "actuate-controls|swe|l2": {
-   "expires": "2026-12-09T17:04:36.015438+00:00",
-   "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
-  },
   "acura-solutions-ltd|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -2142,8 +2137,8 @@
   "artisanal-byte|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T08:40:57.051279+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-15T03:06:19.087311+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 2.8,
    "min_lpa": 2.2,
    "sources": [
@@ -2461,8 +2456,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T10:25:06.980119+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-10T15:16:03.764743+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -7175,8 +7170,8 @@
   "eldridge-morgan|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T16:50:35.089660+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-04T16:35:52.365271+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 7.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12550,8 +12545,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T11:16:55.409547+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-04T12:33:48.722573+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -12588,8 +12583,8 @@
   "joinhilo|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T08:02:49.226472+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-04T16:11:20.165217+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 5.0,
    "min_lpa": 3.0,
    "sources": [
@@ -13730,8 +13725,8 @@
   "loophy-games|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T21:24:56.970887+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-05T02:21:22.993918+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22826,8 +22821,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T13:24:57.054362+00:00",
-   "looked_up": "2026-12-09T17:01:33+00:00",
+   "expires": "2027-03-11T19:26:54.336031+00:00",
+   "looked_up": "2026-12-09T18:01:36+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
@@ -23809,11 +23804,6 @@
   "verizon|devops|l1": {
    "expires": "2026-12-12T04:15:19.570835+00:00",
    "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
-  },
-  "versigent|swe|l1": {
-   "expires": "2026-12-09T17:36:17.747136+00:00",
-   "looked_up": "2026-11-18T21:56:30+00:00",
    "status": "not_found"
   },
   "vertex-inc.|swe|l1": {
