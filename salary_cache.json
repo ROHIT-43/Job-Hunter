@@ -7793,11 +7793,6 @@
    "looked_up": "2026-11-21T07:01:20+00:00",
    "status": "not_found"
   },
-  "eunoia-designtech|swe|l1": {
-   "expires": "2026-12-09T03:14:17.580917+00:00",
-   "looked_up": "2026-11-23T09:01:38+00:00",
-   "status": "not_found"
-  },
   "eurofins|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -12568,8 +12563,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T02:20:36.274905+00:00",
-   "looked_up": "2026-12-09T03:01:21+00:00",
+   "expires": "2027-03-15T18:33:31.859445+00:00",
+   "looked_up": "2026-12-09T04:01:22+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -22861,8 +22856,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T01:45:38.388399+00:00",
-   "looked_up": "2026-12-09T03:01:21+00:00",
+   "expires": "2027-03-15T10:47:03.928686+00:00",
+   "looked_up": "2026-12-09T04:01:22+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
