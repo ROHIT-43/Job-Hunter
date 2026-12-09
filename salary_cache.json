@@ -2142,8 +2142,8 @@
   "artisanal-byte|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T12:25:16.301351+00:00",
-   "looked_up": "2026-12-09T09:01:26+00:00",
+   "expires": "2027-03-03T02:42:31.309273+00:00",
+   "looked_up": "2026-12-09T10:01:25+00:00",
    "max_lpa": 2.8,
    "min_lpa": 2.2,
    "sources": [
@@ -2461,8 +2461,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T03:03:32.082948+00:00",
-   "looked_up": "2026-12-09T09:01:26+00:00",
+   "expires": "2027-03-16T05:52:44.569554+00:00",
+   "looked_up": "2026-12-09T10:01:25+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -8702,11 +8702,6 @@
    "status": "found",
    "year": 2024
   },
-  "flexipletech|mobile|l1": {
-   "expires": "2026-12-09T09:24:38.050006+00:00",
-   "looked_up": "2026-11-18T19:01:17+00:00",
-   "status": "not_found"
-  },
   "flexipletech|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -12556,8 +12551,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T21:45:39.922924+00:00",
-   "looked_up": "2026-12-09T09:01:26+00:00",
+   "expires": "2027-03-08T18:21:27.130326+00:00",
+   "looked_up": "2026-12-09T10:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -13727,8 +13722,8 @@
   "loophy-games|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T11:57:06.364005+00:00",
-   "looked_up": "2026-12-09T09:01:26+00:00",
+   "expires": "2027-03-02T11:43:12.296741+00:00",
+   "looked_up": "2026-12-09T10:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22838,8 +22833,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T13:20:07.288669+00:00",
-   "looked_up": "2026-12-09T09:01:26+00:00",
+   "expires": "2027-03-09T13:52:53.005374+00:00",
+   "looked_up": "2026-12-09T10:01:25+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
