@@ -2142,8 +2142,8 @@
   "artisanal-byte|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T12:27:09.163250+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-02T23:04:06.984547+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 2.8,
    "min_lpa": 2.2,
    "sources": [
@@ -2461,8 +2461,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T04:07:08.984605+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-10T15:57:10.154041+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -5828,11 +5828,6 @@
    ],
    "status": "found"
   },
-  "crossinghurdles|mobile|l1": {
-   "expires": "2026-12-09T13:52:56.341539+00:00",
-   "looked_up": "2026-11-19T11:01:19+00:00",
-   "status": "not_found"
-  },
   "crossinghurdles|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -7180,8 +7175,8 @@
   "eldridge-morgan|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T23:26:56.954735+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-12T10:06:36.636863+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 7.0,
    "min_lpa": 6.0,
    "sources": [
@@ -8855,11 +8850,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "forbes-advisor|data|l1": {
-   "expires": "2026-12-09T14:01:32.691512+00:00",
-   "looked_up": "2026-11-22T17:01:31+00:00",
-   "status": "not_found"
   },
   "ford-motor-company|data|l1": {
    "basis": "ctc",
@@ -12560,8 +12550,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T16:08:48.210210+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-14T07:36:03.056266+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -12598,8 +12588,8 @@
   "joinhilo|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T19:43:13.445227+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-05T02:20:14.734214+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 5.0,
    "min_lpa": 3.0,
    "sources": [
@@ -13740,8 +13730,8 @@
   "loophy-games|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T15:47:39.568921+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-14T14:38:49.288305+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -15243,11 +15233,6 @@
     }
    ],
    "status": "found"
-  },
-  "msi-services-pvt-ltd|swe|l1": {
-   "expires": "2026-12-09T13:15:54.696821+00:00",
-   "looked_up": "2026-11-19T14:01:19+00:00",
-   "status": "not_found"
   },
   "msx-international|swe|l1": {
    "expires": "2026-12-12T09:57:16.477737+00:00",
@@ -22841,8 +22826,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T00:04:19.877656+00:00",
-   "looked_up": "2026-12-09T13:01:24+00:00",
+   "expires": "2027-03-05T08:12:13.177339+00:00",
+   "looked_up": "2026-12-09T14:01:43+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
