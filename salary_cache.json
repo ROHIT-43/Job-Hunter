@@ -2139,6 +2139,20 @@
    ],
    "status": "found"
   },
+  "artisanal-byte|frontend|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-15T10:59:56.541615+00:00",
+   "looked_up": "2026-12-09T07:01:24+00:00",
+   "max_lpa": 2.8,
+   "min_lpa": 2.2,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "aruba-a-hewlett-packard-enterprise-company|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -2447,8 +2461,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T20:50:57.560025+00:00",
-   "looked_up": "2026-12-09T06:01:26+00:00",
+   "expires": "2027-03-03T19:04:25.828565+00:00",
+   "looked_up": "2026-12-09T07:01:24+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -12562,8 +12576,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T06:42:06.084963+00:00",
-   "looked_up": "2026-12-09T06:01:26+00:00",
+   "expires": "2027-03-09T04:30:08.762896+00:00",
+   "looked_up": "2026-12-09T07:01:24+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -13734,6 +13748,20 @@
    ],
    "status": "found",
    "year": 2024
+  },
+  "loophy-games|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-09T08:17:07.904236+00:00",
+   "looked_up": "2026-12-09T07:01:24+00:00",
+   "max_lpa": 6.0,
+   "min_lpa": 3.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "lorventech|swe|l1": {
    "basis": "base",
@@ -22845,8 +22873,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T09:17:04.067388+00:00",
-   "looked_up": "2026-12-09T06:01:26+00:00",
+   "expires": "2027-03-11T12:31:23.522314+00:00",
+   "looked_up": "2026-12-09T07:01:24+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
@@ -23739,11 +23767,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "vasool-ai|swe|l1": {
-   "expires": "2026-12-09T06:49:01.221592+00:00",
-   "looked_up": "2026-11-20T12:01:22+00:00",
-   "status": "not_found"
   },
   "vayuz-technologies|swe|l1": {
    "basis": "ctc",
