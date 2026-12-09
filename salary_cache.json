@@ -2447,8 +2447,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T15:02:40.835585+00:00",
-   "looked_up": "2026-12-09T05:01:26+00:00",
+   "expires": "2027-03-15T02:05:38.297759+00:00",
+   "looked_up": "2026-12-09T05:44:15+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -9890,11 +9890,6 @@
    ],
    "status": "found"
   },
-  "gyansys|erp|l1": {
-   "expires": "2026-12-09T05:37:15.629748+00:00",
-   "looked_up": "2026-11-19T16:01:17+00:00",
-   "status": "not_found"
-  },
   "hackerkernel|frontend|l1": {
    "basis": "base",
    "confidence": "low",
@@ -12567,8 +12562,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T00:46:00.644965+00:00",
-   "looked_up": "2026-12-09T05:01:26+00:00",
+   "expires": "2027-03-16T01:46:20.985880+00:00",
+   "looked_up": "2026-12-09T05:44:15+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -15703,11 +15698,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "netgear|swe|l3": {
-   "expires": "2026-12-09T05:06:57.094259+00:00",
-   "looked_up": "2026-11-18T18:01:27+00:00",
-   "status": "not_found"
   },
   "network-marvels-india-private-limited|swe|l1": {
    "basis": "ctc",
@@ -22855,8 +22845,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T02:43:23.161238+00:00",
-   "looked_up": "2026-12-09T05:01:26+00:00",
+   "expires": "2027-03-12T01:12:52.002436+00:00",
+   "looked_up": "2026-12-09T05:44:15+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
