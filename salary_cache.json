@@ -2142,8 +2142,8 @@
   "artisanal-byte|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T02:42:31.309273+00:00",
-   "looked_up": "2026-12-09T10:01:25+00:00",
+   "expires": "2027-03-05T00:35:27.357394+00:00",
+   "looked_up": "2026-12-09T11:01:30+00:00",
    "max_lpa": 2.8,
    "min_lpa": 2.2,
    "sources": [
@@ -2461,8 +2461,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T05:52:44.569554+00:00",
-   "looked_up": "2026-12-09T10:01:25+00:00",
+   "expires": "2027-03-02T18:21:40.607867+00:00",
+   "looked_up": "2026-12-09T11:01:30+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -12551,8 +12551,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T18:21:27.130326+00:00",
-   "looked_up": "2026-12-09T10:01:25+00:00",
+   "expires": "2027-03-04T03:02:14.599237+00:00",
+   "looked_up": "2026-12-09T11:01:30+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -13678,11 +13678,6 @@
    "status": "found",
    "year": 2026
   },
-  "london-stock-exchange-group|security|l1": {
-   "expires": "2026-12-09T10:54:49.075036+00:00",
-   "looked_up": "2026-11-19T06:01:17+00:00",
-   "status": "not_found"
-  },
   "london-stock-exchange-group|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13722,8 +13717,8 @@
   "loophy-games|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-02T11:43:12.296741+00:00",
-   "looked_up": "2026-12-09T10:01:25+00:00",
+   "expires": "2027-03-10T20:48:15.745534+00:00",
+   "looked_up": "2026-12-09T11:01:30+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -22833,8 +22828,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T13:52:53.005374+00:00",
-   "looked_up": "2026-12-09T10:01:25+00:00",
+   "expires": "2027-03-09T10:21:15.288093+00:00",
+   "looked_up": "2026-12-09T11:01:30+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
