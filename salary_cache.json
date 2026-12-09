@@ -6478,11 +6478,6 @@
    "status": "found",
    "year": 2026
   },
-  "delta-ssi|swe|l1": {
-   "expires": "2026-12-09T02:30:18.776020+00:00",
-   "looked_up": "2026-11-20T10:01:15+00:00",
-   "status": "not_found"
-  },
   "deltek|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -12573,8 +12568,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T05:41:19.242463+00:00",
-   "looked_up": "2026-12-09T02:01:30+00:00",
+   "expires": "2027-03-14T02:20:36.274905+00:00",
+   "looked_up": "2026-12-09T03:01:21+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -22866,8 +22861,8 @@
   "transworldsystems|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T06:53:22.269051+00:00",
-   "looked_up": "2026-12-09T02:01:30+00:00",
+   "expires": "2027-03-06T01:45:38.388399+00:00",
+   "looked_up": "2026-12-09T03:01:21+00:00",
    "max_lpa": 10.0,
    "min_lpa": 7.0,
    "sources": [
