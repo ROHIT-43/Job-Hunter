@@ -2137,8 +2137,8 @@
   "artisanal-byte|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T20:49:11.390764+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-12T22:28:35.099723+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 2.8,
    "min_lpa": 2.2,
    "sources": [
@@ -2456,8 +2456,8 @@
   "australian-premium-solar-india-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T04:02:28.932921+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-12T01:01:57.019960+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -7170,8 +7170,8 @@
   "eldridge-morgan|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T14:12:15.206119+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-03T05:29:54.604298+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 7.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12525,8 +12525,8 @@
   "jobgether|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T11:14:38.397152+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-10T13:49:58.895613+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 7.0,
    "sources": [
@@ -12563,8 +12563,8 @@
   "joinhilo|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T13:03:51.751383+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-09T17:29:33.075289+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 5.0,
    "min_lpa": 3.0,
    "sources": [
@@ -13705,8 +13705,8 @@
   "loophy-games|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T23:51:20.264350+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-12T21:00:01.376560+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -14710,8 +14710,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-03T04:08:59.001023+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-14T05:52:59.813505+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -18405,11 +18405,6 @@
    ],
    "status": "found"
   },
-  "rathhmobility|fullstack|l1": {
-   "expires": "2026-12-09T23:06:24.998057+00:00",
-   "looked_up": "2026-11-20T05:01:23+00:00",
-   "status": "not_found"
-  },
   "razorpay|frontend|l1": {
    "basis": "base",
    "confidence": "low",
@@ -20604,8 +20599,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T03:39:50.841547+00:00",
-   "looked_up": "2026-12-09T23:01:39+00:00",
+   "expires": "2027-03-07T22:26:36.787841+00:00",
+   "looked_up": "2026-12-10T00:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
@@ -25599,7 +25594,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
