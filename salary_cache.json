@@ -11929,6 +11929,20 @@
    "status": "found",
    "year": 2024
   },
+  "interviewcall|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-10T12:28:27.355870+00:00",
+   "looked_up": "2026-12-10T12:01:41+00:00",
+   "max_lpa": 20.0,
+   "min_lpa": 20.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "into-university-partnerships|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -12879,6 +12893,20 @@
    ],
    "status": "found",
    "year": 2025
+  },
+  "keenable|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-11T13:56:47.179931+00:00",
+   "looked_up": "2026-12-10T12:01:41+00:00",
+   "max_lpa": 4.0,
+   "min_lpa": 2.4,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "keylogic-infotech|swe|l1": {
    "basis": "ctc",
@@ -14675,8 +14703,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T19:35:16.174686+00:00",
-   "looked_up": "2026-12-10T11:01:24+00:00",
+   "expires": "2027-03-17T04:17:53.400116+00:00",
+   "looked_up": "2026-12-10T12:01:41+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20559,8 +20587,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T03:47:59.358841+00:00",
-   "looked_up": "2026-12-10T11:01:24+00:00",
+   "expires": "2027-03-10T08:34:50.880736+00:00",
+   "looked_up": "2026-12-10T12:01:41+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
