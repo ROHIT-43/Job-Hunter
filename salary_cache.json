@@ -7150,8 +7150,8 @@
   "eldridge-morgan|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T11:07:01.406269+00:00",
-   "looked_up": "2026-12-10T08:01:28+00:00",
+   "expires": "2027-03-13T11:00:17.898732+00:00",
+   "looked_up": "2026-12-10T09:01:23+00:00",
    "max_lpa": 7.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12538,8 +12538,8 @@
   "joinhilo|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T11:06:27.981893+00:00",
-   "looked_up": "2026-12-10T08:01:28+00:00",
+   "expires": "2027-03-04T09:10:23.535395+00:00",
+   "looked_up": "2026-12-10T09:01:23+00:00",
    "max_lpa": 5.0,
    "min_lpa": 3.0,
    "sources": [
@@ -14680,8 +14680,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T12:55:54.960418+00:00",
-   "looked_up": "2026-12-10T08:01:28+00:00",
+   "expires": "2027-03-15T16:26:15.678419+00:00",
+   "looked_up": "2026-12-10T09:01:23+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20564,8 +20564,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T09:31:42.544480+00:00",
-   "looked_up": "2026-12-10T08:01:28+00:00",
+   "expires": "2027-03-06T01:30:05.603091+00:00",
+   "looked_up": "2026-12-10T09:01:23+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
@@ -22891,11 +22891,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "trustedtrucks|frontend|l1": {
-   "expires": "2026-12-10T08:03:10.365450+00:00",
-   "looked_up": "2026-11-19T16:01:17+00:00",
-   "status": "not_found"
   },
   "turbohire|swe|l1": {
    "basis": "ctc",
