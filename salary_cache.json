@@ -2137,8 +2137,8 @@
   "artisanal-byte|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T12:18:39.084168+00:00",
-   "looked_up": "2026-12-10T04:01:21+00:00",
+   "expires": "2027-03-03T05:25:51.908722+00:00",
+   "looked_up": "2026-12-10T05:01:27+00:00",
    "max_lpa": 2.8,
    "min_lpa": 2.2,
    "sources": [
@@ -4190,11 +4190,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "careerblocc|frontend|l1": {
-   "expires": "2026-12-10T04:27:13.710649+00:00",
-   "looked_up": "2026-11-21T21:01:20+00:00",
-   "status": "not_found"
   },
   "carelon-global-solutions-in|data|l2": {
    "basis": "ctc",
@@ -7160,8 +7155,8 @@
   "eldridge-morgan|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T21:43:18.464202+00:00",
-   "looked_up": "2026-12-10T04:01:21+00:00",
+   "expires": "2027-03-08T05:18:36.044087+00:00",
+   "looked_up": "2026-12-10T05:01:27+00:00",
    "max_lpa": 7.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12548,8 +12543,8 @@
   "joinhilo|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T16:27:35.696473+00:00",
-   "looked_up": "2026-12-10T04:01:21+00:00",
+   "expires": "2027-03-13T00:16:42.714022+00:00",
+   "looked_up": "2026-12-10T05:01:27+00:00",
    "max_lpa": 5.0,
    "min_lpa": 3.0,
    "sources": [
@@ -13690,8 +13685,8 @@
   "loophy-games|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T21:34:51.450943+00:00",
-   "looked_up": "2026-12-10T04:01:21+00:00",
+   "expires": "2027-03-05T20:35:43.430827+00:00",
+   "looked_up": "2026-12-10T05:01:27+00:00",
    "max_lpa": 6.0,
    "min_lpa": 3.0,
    "sources": [
@@ -14690,8 +14685,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T22:48:07.967236+00:00",
-   "looked_up": "2026-12-10T04:01:21+00:00",
+   "expires": "2027-03-14T14:03:01.920171+00:00",
+   "looked_up": "2026-12-10T05:01:27+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20579,8 +20574,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T16:26:29.988912+00:00",
-   "looked_up": "2026-12-10T04:01:21+00:00",
+   "expires": "2027-03-07T18:56:15.236482+00:00",
+   "looked_up": "2026-12-10T05:01:27+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
@@ -20839,11 +20834,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "sulzer|swe|l1": {
-   "expires": "2026-12-10T04:41:08.239386+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
   },
   "sumo-logic|swe|l2": {
    "basis": "base",
