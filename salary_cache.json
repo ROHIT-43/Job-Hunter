@@ -5444,8 +5444,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T04:45:53.049794+00:00",
-   "looked_up": "2026-12-10T21:01:22+00:00",
+   "expires": "2027-03-08T16:31:35.376115+00:00",
+   "looked_up": "2026-12-10T22:01:27+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -6850,11 +6850,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "dozeehealth|frontend|l2": {
-   "expires": "2026-12-10T21:57:27.114119+00:00",
-   "looked_up": "2026-11-23T13:01:22+00:00",
-   "status": "not_found"
   },
   "dozeehealth|swe|l2": {
    "basis": "ctc",
@@ -11941,8 +11936,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T08:20:47.000323+00:00",
-   "looked_up": "2026-12-10T21:01:22+00:00",
+   "expires": "2027-03-05T13:34:23.449532+00:00",
+   "looked_up": "2026-12-10T22:01:27+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -12906,8 +12901,8 @@
   "keenable|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T09:55:45.930026+00:00",
-   "looked_up": "2026-12-10T21:01:22+00:00",
+   "expires": "2027-03-13T21:50:56.056765+00:00",
+   "looked_up": "2026-12-10T22:01:27+00:00",
    "max_lpa": 4.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14712,10 +14707,10 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T01:14:56.160433+00:00",
-   "looked_up": "2026-12-10T21:01:22+00:00",
-   "max_lpa": 6.0,
-   "min_lpa": 4.0,
+   "expires": "2027-03-07T19:53:03.009451+00:00",
+   "looked_up": "2026-12-10T22:01:27+00:00",
+   "max_lpa": 1.4,
+   "min_lpa": 1.3,
    "sources": [
     {
      "title": "LinkedIn job posting"
@@ -20596,8 +20591,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T10:36:23.806589+00:00",
-   "looked_up": "2026-12-10T21:01:22+00:00",
+   "expires": "2027-03-16T20:40:51.930675+00:00",
+   "looked_up": "2026-12-10T22:01:27+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
