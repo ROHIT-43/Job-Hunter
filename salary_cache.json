@@ -429,11 +429,6 @@
    "status": "found",
    "year": 2024
   },
-  "acl-digital|data|l1": {
-   "expires": "2026-12-10T10:40:17.541577+00:00",
-   "looked_up": "2026-11-20T10:01:15+00:00",
-   "status": "not_found"
-  },
   "acl-digital|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -14680,8 +14675,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T12:16:53.057076+00:00",
-   "looked_up": "2026-12-10T10:01:23+00:00",
+   "expires": "2027-03-11T19:35:16.174686+00:00",
+   "looked_up": "2026-12-10T11:01:24+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20564,8 +20559,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T04:52:02.908884+00:00",
-   "looked_up": "2026-12-10T10:01:23+00:00",
+   "expires": "2027-03-14T03:47:59.358841+00:00",
+   "looked_up": "2026-12-10T11:01:24+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
