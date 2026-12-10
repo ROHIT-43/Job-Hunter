@@ -7150,8 +7150,8 @@
   "eldridge-morgan|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T01:22:25.893758+00:00",
-   "looked_up": "2026-12-10T07:01:28+00:00",
+   "expires": "2027-03-09T11:07:01.406269+00:00",
+   "looked_up": "2026-12-10T08:01:28+00:00",
    "max_lpa": 7.0,
    "min_lpa": 6.0,
    "sources": [
@@ -12538,8 +12538,8 @@
   "joinhilo|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T18:41:24.162709+00:00",
-   "looked_up": "2026-12-10T07:01:28+00:00",
+   "expires": "2027-03-16T11:06:27.981893+00:00",
+   "looked_up": "2026-12-10T08:01:28+00:00",
    "max_lpa": 5.0,
    "min_lpa": 3.0,
    "sources": [
@@ -14680,8 +14680,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T22:07:15.719756+00:00",
-   "looked_up": "2026-12-10T07:01:28+00:00",
+   "expires": "2027-03-07T12:55:54.960418+00:00",
+   "looked_up": "2026-12-10T08:01:28+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -19609,11 +19609,6 @@
    "status": "found",
    "year": 2026
   },
-  "scopely|swe|l1": {
-   "expires": "2026-12-10T07:02:49.340818+00:00",
-   "looked_up": "2026-11-20T14:01:25+00:00",
-   "status": "not_found"
-  },
   "scoutit-in|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20569,8 +20564,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T03:51:31.876251+00:00",
-   "looked_up": "2026-12-10T07:01:28+00:00",
+   "expires": "2027-03-16T09:31:42.544480+00:00",
+   "looked_up": "2026-12-10T08:01:28+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
@@ -21531,11 +21526,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "tech-force-systems|devops|l1": {
-   "expires": "2026-12-10T08:00:24.812170+00:00",
-   "looked_up": "2026-11-20T02:01:20+00:00",
-   "status": "not_found"
   },
   "tech-mahindra|devops|l1": {
    "basis": "base",
@@ -24641,11 +24631,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "winstonindia-official|frontend|l1": {
-   "expires": "2026-12-10T07:58:26.364835+00:00",
-   "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
   },
   "wipro|devops|l1": {
    "basis": "ctc",
