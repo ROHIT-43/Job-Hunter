@@ -4176,6 +4176,20 @@
    "status": "found",
    "year": 2026
   },
+  "careerbloc|erp|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-06T20:48:58.546184+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
+   "max_lpa": 9.0,
+   "min_lpa": 9.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "carelon-global-solutions-in|data|l2": {
    "basis": "ctc",
    "confidence": "low",
@@ -4982,8 +4996,8 @@
   "coderoundai|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T09:42:12.067107+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-15T12:14:24.468012+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 25.0,
    "min_lpa": 25.0,
    "sources": [
@@ -5010,8 +5024,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T19:39:31.997073+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-09T01:42:18.774347+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 70.0,
    "min_lpa": 70.0,
    "sources": [
@@ -5444,8 +5458,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T06:58:50.135075+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-17T21:32:15.555602+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -9378,6 +9392,20 @@
    "status": "found",
    "year": 2025
   },
+  "globelance|erp|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-12T16:25:33.639895+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
+   "max_lpa": 9.0,
+   "min_lpa": 9.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "gogreyorange|swe|l3": {
    "basis": "ctc",
    "confidence": "low",
@@ -11870,8 +11898,8 @@
   "intelacia|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T05:29:20.271767+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-10T16:02:42.002302+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 24.0,
    "min_lpa": 10.0,
    "sources": [
@@ -11944,8 +11972,8 @@
   "inticede|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T06:37:36.939389+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-11T17:57:40.086122+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 4.5,
    "min_lpa": 1.8,
    "sources": [
@@ -13551,8 +13579,8 @@
   "lights-out-global-ventures|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T05:09:02.338597+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-11T09:51:45.300854+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -14743,8 +14771,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T09:20:26.625048+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-16T02:56:58.524896+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
@@ -16414,11 +16442,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "onemagnify|swe|l1": {
-   "expires": "2026-12-11T15:13:37.377485+00:00",
-   "looked_up": "2026-11-23T06:01:23+00:00",
-   "status": "not_found"
   },
   "onesaz|mobile|l1": {
    "basis": "posted",
@@ -20662,8 +20685,8 @@
   "srg-holidays-pvt-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T20:59:29.685516+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-10T01:15:26.694739+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 1.8,
    "min_lpa": 1.2,
    "sources": [
@@ -24916,8 +24939,8 @@
   "xpertdox|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T06:06:53.975513+00:00",
-   "looked_up": "2026-12-11T15:01:36+00:00",
+   "expires": "2027-03-09T04:12:35.999899+00:00",
+   "looked_up": "2026-12-11T16:01:20+00:00",
    "max_lpa": 25.0,
    "min_lpa": 15.0,
    "sources": [
