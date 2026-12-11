@@ -4179,8 +4179,8 @@
   "careerbloc|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T05:25:26.103383+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-11T00:38:05.418762+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -4996,8 +4996,8 @@
   "coderoundai|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T04:29:24.601450+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-16T18:41:08.030950+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 25.0,
    "min_lpa": 25.0,
    "sources": [
@@ -5024,8 +5024,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T20:09:09.846198+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-16T05:43:40.830552+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 70.0,
    "min_lpa": 70.0,
    "sources": [
@@ -5458,8 +5458,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-18T04:46:01.601597+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-07T10:00:29.785966+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -9395,8 +9395,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T07:36:48.761973+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-09T05:48:14.136159+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -11898,8 +11898,8 @@
   "intelacia|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T07:11:54.224263+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-12T04:28:17.421584+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 24.0,
    "min_lpa": 10.0,
    "sources": [
@@ -11972,8 +11972,8 @@
   "inticede|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T20:01:38.070591+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-08T11:06:00.153251+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 4.5,
    "min_lpa": 1.8,
    "sources": [
@@ -12230,11 +12230,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "itesterinc|swe|l1": {
-   "expires": "2026-12-11T17:19:46.696171+00:00",
-   "looked_up": "2026-11-23T06:01:23+00:00",
-   "status": "not_found"
   },
   "itg-telematics-pvt-ltd---india|frontend|l1": {
    "basis": "ctc",
@@ -13579,8 +13574,8 @@
   "lights-out-global-ventures|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T12:49:44.273744+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-05T02:58:34.697189+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -14771,8 +14766,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T01:18:24.021881+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-08T14:58:28.715529+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20680,8 +20675,8 @@
   "srg-holidays-pvt-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T07:41:20.039374+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-07T05:42:44.758691+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 1.8,
    "min_lpa": 1.2,
    "sources": [
@@ -24934,8 +24929,8 @@
   "xpertdox|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T15:46:19.331142+00:00",
-   "looked_up": "2026-12-11T17:01:23+00:00",
+   "expires": "2027-03-07T03:31:48.509283+00:00",
+   "looked_up": "2026-12-11T18:01:20+00:00",
    "max_lpa": 25.0,
    "min_lpa": 15.0,
    "sources": [
