@@ -5444,8 +5444,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T13:45:54.894223+00:00",
-   "looked_up": "2026-12-10T23:01:34+00:00",
+   "expires": "2027-03-05T21:26:06.282296+00:00",
+   "looked_up": "2026-12-11T00:01:24+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -11936,8 +11936,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T23:35:56.903900+00:00",
-   "looked_up": "2026-12-10T23:01:34+00:00",
+   "expires": "2027-03-14T20:34:52.696097+00:00",
+   "looked_up": "2026-12-11T00:01:24+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -12901,8 +12901,8 @@
   "keenable|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T18:29:43.175093+00:00",
-   "looked_up": "2026-12-10T23:01:34+00:00",
+   "expires": "2027-03-11T06:53:06.770118+00:00",
+   "looked_up": "2026-12-11T00:01:24+00:00",
    "max_lpa": 4.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14721,8 +14721,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T06:51:22.952227+00:00",
-   "looked_up": "2026-12-10T23:01:34+00:00",
+   "expires": "2027-03-10T05:34:38.072639+00:00",
+   "looked_up": "2026-12-11T00:01:24+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
@@ -18627,11 +18627,6 @@
    ],
    "status": "found",
    "year": null
-  },
-  "referral-by-nk|swe|l1": {
-   "expires": "2026-12-10T23:58:55.950972+00:00",
-   "looked_up": "2026-11-21T13:01:20+00:00",
-   "status": "not_found"
   },
   "refyne-india|swe|l2": {
    "basis": "ctc",
@@ -25555,7 +25550,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
