@@ -5444,8 +5444,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T10:34:37.806365+00:00",
-   "looked_up": "2026-12-11T01:01:28+00:00",
+   "expires": "2027-03-12T10:41:27.960833+00:00",
+   "looked_up": "2026-12-11T02:01:27+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -9378,11 +9378,6 @@
    "status": "found",
    "year": 2025
   },
-  "go-comet|security|l2": {
-   "expires": "2026-12-11T01:27:17.190978+00:00",
-   "looked_up": "2026-11-23T07:01:23+00:00",
-   "status": "not_found"
-  },
   "gogreyorange|swe|l3": {
    "basis": "ctc",
    "confidence": "low",
@@ -11931,8 +11926,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T19:28:01.262118+00:00",
-   "looked_up": "2026-12-11T01:01:28+00:00",
+   "expires": "2027-03-08T21:57:13.954694+00:00",
+   "looked_up": "2026-12-11T02:01:27+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -12896,8 +12891,8 @@
   "keenable|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T17:45:25.490422+00:00",
-   "looked_up": "2026-12-11T01:01:28+00:00",
+   "expires": "2027-03-05T15:12:14.209674+00:00",
+   "looked_up": "2026-12-11T02:01:27+00:00",
    "max_lpa": 4.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14716,8 +14711,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T18:06:54.024142+00:00",
-   "looked_up": "2026-12-11T01:01:28+00:00",
+   "expires": "2027-03-05T14:29:09.176197+00:00",
+   "looked_up": "2026-12-11T02:01:27+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
@@ -18111,11 +18106,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "quantumcommit|data|l1": {
-   "expires": "2026-12-11T01:28:55.402512+00:00",
-   "looked_up": "2026-11-22T09:01:18+00:00",
-   "status": "not_found"
   },
   "quantumcommit|swe|l1": {
    "basis": "posted",
