@@ -5444,8 +5444,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-04T13:42:10.858278+00:00",
-   "looked_up": "2026-12-11T03:01:22+00:00",
+   "expires": "2027-03-09T13:12:44.068178+00:00",
+   "looked_up": "2026-12-11T03:28:43+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -11926,8 +11926,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T17:33:32.152488+00:00",
-   "looked_up": "2026-12-11T03:01:22+00:00",
+   "expires": "2027-03-17T15:55:31.634485+00:00",
+   "looked_up": "2026-12-11T03:28:43+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -11940,8 +11940,8 @@
   "inticede|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T18:36:34.318296+00:00",
-   "looked_up": "2026-12-11T03:01:22+00:00",
+   "expires": "2027-03-16T09:43:22.735277+00:00",
+   "looked_up": "2026-12-11T03:28:43+00:00",
    "max_lpa": 4.5,
    "min_lpa": 1.8,
    "sources": [
@@ -12905,8 +12905,8 @@
   "keenable|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T18:35:08.267943+00:00",
-   "looked_up": "2026-12-11T03:01:22+00:00",
+   "expires": "2027-03-09T08:05:34.024876+00:00",
+   "looked_up": "2026-12-11T03:28:43+00:00",
    "max_lpa": 4.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14725,8 +14725,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T08:14:29.994926+00:00",
-   "looked_up": "2026-12-11T03:01:22+00:00",
+   "expires": "2027-03-16T02:10:16.918812+00:00",
+   "looked_up": "2026-12-11T03:28:43+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20645,6 +20645,20 @@
    ],
    "status": "found",
    "year": 2026
+  },
+  "srg-holidays-pvt-ltd|frontend|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-11T03:36:33.097276+00:00",
+   "looked_up": "2026-12-11T03:28:43+00:00",
+   "max_lpa": 1.8,
+   "min_lpa": 1.2,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "stageworks-in|swe|l1": {
    "basis": "posted",
