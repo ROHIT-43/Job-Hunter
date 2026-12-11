@@ -4982,8 +4982,8 @@
   "coderoundai|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T08:32:44.682047+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-14T06:59:05.109977+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 25.0,
    "min_lpa": 25.0,
    "sources": [
@@ -5010,8 +5010,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T11:49:19.688032+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-10T14:10:05.326626+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 70.0,
    "min_lpa": 70.0,
    "sources": [
@@ -5444,8 +5444,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T00:17:53.125521+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-15T17:50:08.527823+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -11872,6 +11872,20 @@
    "status": "found",
    "year": 2023
   },
+  "intelacia|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-08T18:36:44.421274+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
+   "max_lpa": 24.0,
+   "min_lpa": 10.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "intelegencianalytics|swe|l1": {
    "basis": "ctc",
    "confidence": "medium",
@@ -11921,8 +11935,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-06T11:03:47.862377+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-09T12:04:22.055064+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -11935,8 +11949,8 @@
   "inticede|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T05:25:30.636008+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-18T02:48:03.396525+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 4.5,
    "min_lpa": 1.8,
    "sources": [
@@ -12900,8 +12914,8 @@
   "keenable|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T08:18:25.844975+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-05T21:26:22.258838+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 4.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14720,8 +14734,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-18T01:09:47.287278+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-11T18:56:11.195413+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
@@ -20644,8 +20658,8 @@
   "srg-holidays-pvt-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T11:59:57.272843+00:00",
-   "looked_up": "2026-12-11T09:01:29+00:00",
+   "expires": "2027-03-05T09:17:15.305551+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 1.8,
    "min_lpa": 1.2,
    "sources": [
@@ -24898,8 +24912,8 @@
   "xpertdox|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-02-20T21:10:27.899227+00:00",
-   "looked_up": "2026-11-20T08:01:18+00:00",
+   "expires": "2027-03-12T19:30:29.876190+00:00",
+   "looked_up": "2026-12-11T10:01:25+00:00",
    "max_lpa": 25.0,
    "min_lpa": 15.0,
    "sources": [
