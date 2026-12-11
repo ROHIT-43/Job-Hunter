@@ -5444,8 +5444,8 @@
   "complydp|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-05T21:26:06.282296+00:00",
-   "looked_up": "2026-12-11T00:01:24+00:00",
+   "expires": "2027-03-17T10:34:37.806365+00:00",
+   "looked_up": "2026-12-11T01:01:28+00:00",
    "max_lpa": 10.0,
    "min_lpa": 6.0,
    "sources": [
@@ -7299,11 +7299,6 @@
     }
    ],
    "status": "found"
-  },
-  "enoviq|devops|l1": {
-   "expires": "2026-12-11T00:51:59.751442+00:00",
-   "looked_up": "2026-11-23T07:01:23+00:00",
-   "status": "not_found"
   },
   "entain-india|erp|l1": {
    "basis": "ctc",
@@ -11936,8 +11931,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T20:34:52.696097+00:00",
-   "looked_up": "2026-12-11T00:01:24+00:00",
+   "expires": "2027-03-16T19:28:01.262118+00:00",
+   "looked_up": "2026-12-11T01:01:28+00:00",
    "max_lpa": 20.0,
    "min_lpa": 20.0,
    "sources": [
@@ -12901,8 +12896,8 @@
   "keenable|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T06:53:06.770118+00:00",
-   "looked_up": "2026-12-11T00:01:24+00:00",
+   "expires": "2027-03-07T17:45:25.490422+00:00",
+   "looked_up": "2026-12-11T01:01:28+00:00",
    "max_lpa": 4.0,
    "min_lpa": 2.4,
    "sources": [
@@ -14721,8 +14716,8 @@
   "milegijob-com|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T05:34:38.072639+00:00",
-   "looked_up": "2026-12-11T00:01:24+00:00",
+   "expires": "2027-03-04T18:06:54.024142+00:00",
+   "looked_up": "2026-12-11T01:01:28+00:00",
    "max_lpa": 10.0,
    "min_lpa": 4.0,
    "sources": [
