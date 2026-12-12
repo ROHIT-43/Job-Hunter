@@ -4179,8 +4179,8 @@
   "careerbloc|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T07:40:59.537928+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-09T03:04:02.874567+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -4996,8 +4996,8 @@
   "coderoundai|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T08:01:32.064454+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-07T07:02:22.661386+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 25.0,
    "min_lpa": 25.0,
    "sources": [
@@ -5024,8 +5024,8 @@
   "coderoundai|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T15:44:30.509229+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-10T15:26:58.063628+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 70.0,
    "min_lpa": 70.0,
    "sources": [
@@ -9395,8 +9395,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T21:44:01.104252+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-14T03:06:58.034262+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -11883,8 +11883,8 @@
   "intelacia|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T00:19:40.916780+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-07T15:44:10.869408+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 24.0,
    "min_lpa": 10.0,
    "sources": [
@@ -13096,6 +13096,20 @@
    "status": "found",
    "year": 2026
   },
+  "kowselyaa-textile-mills|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-06T16:01:53.541462+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
+   "max_lpa": 7.2,
+   "min_lpa": 4.2,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "kpi-partners|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -13559,8 +13573,8 @@
   "lights-out-global-ventures|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T04:28:15.776025+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-19T00:23:28.207353+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -14737,8 +14751,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T17:32:16.023228+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-10T01:16:57.075725+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -24914,8 +24928,8 @@
   "xpertdox|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T05:13:42.771517+00:00",
-   "looked_up": "2026-12-12T03:01:20+00:00",
+   "expires": "2027-03-11T15:55:06.528208+00:00",
+   "looked_up": "2026-12-12T04:01:14+00:00",
    "max_lpa": 25.0,
    "min_lpa": 15.0,
    "sources": [
