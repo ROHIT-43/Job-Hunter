@@ -4174,8 +4174,8 @@
   "careerbloc|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T00:15:38.314763+00:00",
-   "looked_up": "2026-12-12T09:01:19+00:00",
+   "expires": "2027-03-08T21:16:12.223699+00:00",
+   "looked_up": "2026-12-12T10:01:19+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -9390,8 +9390,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T07:59:27.355946+00:00",
-   "looked_up": "2026-12-12T09:01:19+00:00",
+   "expires": "2027-03-16T17:05:46.989669+00:00",
+   "looked_up": "2026-12-12T10:01:19+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -10468,11 +10468,6 @@
     }
    ],
    "status": "found"
-  },
-  "hireflexperts|frontend|l1": {
-   "expires": "2026-12-12T10:00:50.792596+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
   },
   "hitachi-vantara|swe|l1": {
    "basis": "ctc",
@@ -11938,8 +11933,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T23:20:45.866462+00:00",
-   "looked_up": "2026-12-12T09:01:19+00:00",
+   "expires": "2027-03-16T17:54:23.246400+00:00",
+   "looked_up": "2026-12-12T10:01:19+00:00",
    "max_lpa": 23.0,
    "min_lpa": 23.0,
    "sources": [
@@ -13094,8 +13089,8 @@
   "kowselyaa-textile-mills|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-18T17:58:09.611865+00:00",
-   "looked_up": "2026-12-12T09:01:19+00:00",
+   "expires": "2027-03-06T17:59:43.425933+00:00",
+   "looked_up": "2026-12-12T10:01:19+00:00",
    "max_lpa": 7.2,
    "min_lpa": 4.2,
    "sources": [
@@ -13568,8 +13563,8 @@
   "lights-out-global-ventures|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T21:51:48.116741+00:00",
-   "looked_up": "2026-12-12T09:01:19+00:00",
+   "expires": "2027-03-07T16:13:06.018156+00:00",
+   "looked_up": "2026-12-12T10:01:19+00:00",
    "max_lpa": 4.8,
    "min_lpa": 4.8,
    "sources": [
@@ -14746,8 +14741,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-18T08:32:46.496268+00:00",
-   "looked_up": "2026-12-12T09:01:19+00:00",
+   "expires": "2027-03-19T06:53:06.616356+00:00",
+   "looked_up": "2026-12-12T10:01:19+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -15272,11 +15267,6 @@
     }
    ],
    "status": "found"
-  },
-  "msx-international|swe|l1": {
-   "expires": "2026-12-12T09:57:16.477737+00:00",
-   "looked_up": "2026-11-22T15:01:22+00:00",
-   "status": "not_found"
   },
   "multiversitygroup|swe|l1": {
    "basis": "ctc",
