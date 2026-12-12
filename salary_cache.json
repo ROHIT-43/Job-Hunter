@@ -3514,11 +3514,6 @@
    "status": "found",
    "year": 2026
   },
-  "bookmytournow|mobile|l1": {
-   "expires": "2026-12-12T17:28:42.628908+00:00",
-   "looked_up": "2026-11-23T10:01:22+00:00",
-   "status": "not_found"
-  },
   "boston-consulting-group|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8180,11 +8175,6 @@
    ],
    "status": "found"
   },
-  "farfetchedmedia|swe|l1": {
-   "expires": "2026-12-12T17:44:02.195418+00:00",
-   "looked_up": "2026-11-22T12:01:19+00:00",
-   "status": "not_found"
-  },
   "fathershops|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -11923,8 +11913,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T22:54:47.904852+00:00",
-   "looked_up": "2026-12-12T17:01:27+00:00",
+   "expires": "2027-03-06T08:26:46.819665+00:00",
+   "looked_up": "2026-12-12T18:01:14+00:00",
    "max_lpa": 23.0,
    "min_lpa": 23.0,
    "sources": [
@@ -13079,8 +13069,8 @@
   "kowselyaa-textile-mills|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T06:53:56.211947+00:00",
-   "looked_up": "2026-12-12T17:01:27+00:00",
+   "expires": "2027-03-11T16:04:37.275303+00:00",
+   "looked_up": "2026-12-12T18:01:14+00:00",
    "max_lpa": 7.2,
    "min_lpa": 4.2,
    "sources": [
@@ -14731,8 +14721,8 @@
   "milegijob-com|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T08:30:22.212252+00:00",
-   "looked_up": "2026-12-12T17:01:27+00:00",
+   "expires": "2027-03-06T00:21:05.150854+00:00",
+   "looked_up": "2026-12-12T18:01:14+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -20599,8 +20589,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T16:57:52.977246+00:00",
-   "looked_up": "2026-12-12T17:01:27+00:00",
+   "expires": "2027-03-08T13:18:33.625036+00:00",
+   "looked_up": "2026-12-12T18:01:14+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
