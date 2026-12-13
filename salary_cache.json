@@ -4293,11 +4293,6 @@
    "status": "found",
    "year": 2021
   },
-  "caterpillar-inc|security|l1": {
-   "expires": "2026-12-13T09:39:31.373307+00:00",
-   "looked_up": "2026-11-22T17:01:31+00:00",
-   "status": "not_found"
-  },
   "caterpillar-inc|swe|l1": {
    "basis": "base",
    "confidence": "medium",
@@ -8553,8 +8548,8 @@
   "fizi-fitness-gym-workouts|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T14:10:01.098224+00:00",
-   "looked_up": "2026-12-13T09:01:32+00:00",
+   "expires": "2027-03-09T19:10:56.511375+00:00",
+   "looked_up": "2026-12-13T10:01:23+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -20588,8 +20583,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T11:50:40.212129+00:00",
-   "looked_up": "2026-12-13T09:01:32+00:00",
+   "expires": "2027-03-12T01:35:31.143184+00:00",
+   "looked_up": "2026-12-13T10:01:23+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
