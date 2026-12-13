@@ -2414,11 +2414,6 @@
    ],
    "status": "found"
   },
-  "atsmantra|swe|l1": {
-   "expires": "2026-12-12T23:30:17.937613+00:00",
-   "looked_up": "2026-11-23T06:01:23+00:00",
-   "status": "not_found"
-  },
   "aura-industries-group|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -11908,8 +11903,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T13:08:35.261635+00:00",
-   "looked_up": "2026-12-12T23:01:41+00:00",
+   "expires": "2027-03-11T14:30:51.419361+00:00",
+   "looked_up": "2026-12-13T00:01:36+00:00",
    "max_lpa": 23.0,
    "min_lpa": 23.0,
    "sources": [
@@ -13064,8 +13059,8 @@
   "kowselyaa-textile-mills|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T22:41:52.726912+00:00",
-   "looked_up": "2026-12-12T23:01:41+00:00",
+   "expires": "2027-03-16T18:45:42.842359+00:00",
+   "looked_up": "2026-12-13T00:01:36+00:00",
    "max_lpa": 7.2,
    "min_lpa": 4.2,
    "sources": [
@@ -20584,8 +20579,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T09:04:27.706538+00:00",
-   "looked_up": "2026-12-12T23:01:41+00:00",
+   "expires": "2027-03-08T14:25:36.331146+00:00",
+   "looked_up": "2026-12-13T00:01:36+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
@@ -25518,7 +25513,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
