@@ -6738,11 +6738,6 @@
    "status": "found",
    "year": 2026
   },
-  "digitize-it-services|swe|l1": {
-   "expires": "2026-12-13T07:31:45.336433+00:00",
-   "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
-  },
   "dikshatechnologies|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8558,8 +8553,8 @@
   "fizi-fitness-gym-workouts|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-09T05:51:54.434390+00:00",
-   "looked_up": "2026-12-13T07:01:22+00:00",
+   "expires": "2027-03-08T18:44:27.614662+00:00",
+   "looked_up": "2026-12-13T08:01:22+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -20593,8 +20588,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-11T01:14:03.906899+00:00",
-   "looked_up": "2026-12-13T07:01:22+00:00",
+   "expires": "2027-03-15T15:10:19.298422+00:00",
+   "looked_up": "2026-12-13T08:01:22+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
