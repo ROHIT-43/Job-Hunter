@@ -662,11 +662,6 @@
    "status": "found",
    "year": 2024
   },
-  "ai-vidya|swe|l1": {
-   "expires": "2026-12-13T21:40:24.017091+00:00",
-   "looked_up": "2026-11-23T06:01:23+00:00",
-   "status": "not_found"
-  },
   "ailogic-neural-network-pvt-ltd|fullstack|l1": {
    "basis": "base",
    "confidence": "low",
@@ -8548,8 +8543,8 @@
   "fizi-fitness-gym-workouts|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-18T10:00:40.532762+00:00",
-   "looked_up": "2026-12-13T21:01:23+00:00",
+   "expires": "2027-03-20T08:11:37.455498+00:00",
+   "looked_up": "2026-12-13T22:01:20+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -9364,8 +9359,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T16:32:38.765997+00:00",
-   "looked_up": "2026-12-13T21:01:23+00:00",
+   "expires": "2027-03-17T16:12:07.437242+00:00",
+   "looked_up": "2026-12-13T22:01:20+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -22418,8 +22413,8 @@
   "threadai1|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T00:16:07.629095+00:00",
-   "looked_up": "2026-12-13T21:01:23+00:00",
+   "expires": "2027-03-13T05:17:08.693331+00:00",
+   "looked_up": "2026-12-13T22:01:20+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
