@@ -8555,6 +8555,20 @@
    "status": "found",
    "year": 2025
   },
+  "fizi-fitness-gym-workouts|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-17T12:13:58.040469+00:00",
+   "looked_up": "2026-12-13T05:01:25+00:00",
+   "max_lpa": 10.0,
+   "min_lpa": 10.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "fizix-innovation-labs|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -11903,8 +11917,8 @@
   "interviewcall|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T23:09:14.944068+00:00",
-   "looked_up": "2026-12-13T04:01:29+00:00",
+   "expires": "2027-03-18T03:31:18.342357+00:00",
+   "looked_up": "2026-12-13T05:01:25+00:00",
    "max_lpa": 23.0,
    "min_lpa": 23.0,
    "sources": [
@@ -20579,8 +20593,8 @@
   "sourcingxpress|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T22:52:38.634649+00:00",
-   "looked_up": "2026-12-13T04:01:29+00:00",
+   "expires": "2027-03-15T06:06:58.603652+00:00",
+   "looked_up": "2026-12-13T05:01:25+00:00",
    "max_lpa": 15.0,
    "min_lpa": 5.0,
    "sources": [
