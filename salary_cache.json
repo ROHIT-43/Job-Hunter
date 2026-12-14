@@ -956,11 +956,6 @@
    "status": "found",
    "year": 2026
   },
-  "alightsolutions|data|l1": {
-   "expires": "2026-12-14T01:42:50.698951+00:00",
-   "looked_up": "2026-11-23T12:01:35+00:00",
-   "status": "not_found"
-  },
   "allstateindia|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -2538,11 +2533,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "aventiq-ai|data|l1": {
-   "expires": "2026-12-14T01:41:55.512418+00:00",
-   "looked_up": "2026-11-23T08:01:24+00:00",
-   "status": "not_found"
   },
   "aveva|erp|l1": {
    "basis": "base",
@@ -8543,8 +8533,8 @@
   "fizi-fitness-gym-workouts|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T00:20:29.993607+00:00",
-   "looked_up": "2026-12-14T01:01:21+00:00",
+   "expires": "2027-03-13T08:27:43.938292+00:00",
+   "looked_up": "2026-12-14T02:01:31+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -9359,8 +9349,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-20T19:16:00.441858+00:00",
-   "looked_up": "2026-12-14T01:01:21+00:00",
+   "expires": "2027-03-14T07:13:47.628683+00:00",
+   "looked_up": "2026-12-14T02:01:31+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -22413,8 +22403,8 @@
   "threadai1|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T09:07:41.815559+00:00",
-   "looked_up": "2026-12-14T01:01:21+00:00",
+   "expires": "2027-03-15T00:43:07.239313+00:00",
+   "looked_up": "2026-12-14T02:01:31+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
