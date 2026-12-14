@@ -9349,8 +9349,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-21T14:53:17.658547+00:00",
-   "looked_up": "2026-12-14T20:01:26+00:00",
+   "expires": "2027-03-12T03:52:57.469228+00:00",
+   "looked_up": "2026-12-14T21:01:23+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -13319,8 +13319,8 @@
   "lallu-vemula-technologies|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-20T15:59:35.377745+00:00",
-   "looked_up": "2026-12-14T20:01:26+00:00",
+   "expires": "2027-03-14T15:44:22.448848+00:00",
+   "looked_up": "2026-12-14T21:01:23+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20624,6 +20624,20 @@
    "status": "found",
    "year": 2026
   },
+  "spinxhire|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-10T16:43:15.436108+00:00",
+   "looked_up": "2026-12-14T21:01:23+00:00",
+   "max_lpa": 5.5,
+   "min_lpa": 5.5,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "srg-holidays-pvt-ltd|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -23455,6 +23469,20 @@
    ],
    "status": "found",
    "year": 2026
+  },
+  "v1private|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-13T12:56:49.641629+00:00",
+   "looked_up": "2026-12-14T21:01:23+00:00",
+   "max_lpa": 3.3,
+   "min_lpa": 2.6,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "v2-retail-ltd|swe|l1": {
    "basis": "ctc",
