@@ -8543,8 +8543,8 @@
   "fizi-fitness-gym-workouts|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T01:23:55.060257+00:00",
-   "looked_up": "2026-12-13T23:01:21+00:00",
+   "expires": "2027-03-13T13:36:40.691778+00:00",
+   "looked_up": "2026-12-14T00:01:17+00:00",
    "max_lpa": 10.0,
    "min_lpa": 10.0,
    "sources": [
@@ -9359,8 +9359,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-07T08:49:42.467912+00:00",
-   "looked_up": "2026-12-13T23:01:21+00:00",
+   "expires": "2027-03-18T07:40:47.282098+00:00",
+   "looked_up": "2026-12-14T00:01:17+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -22413,8 +22413,8 @@
   "threadai1|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T19:00:20.218221+00:00",
-   "looked_up": "2026-12-13T23:01:21+00:00",
+   "expires": "2027-03-20T03:50:42.680952+00:00",
+   "looked_up": "2026-12-14T00:01:17+00:00",
    "max_lpa": 4.8,
    "min_lpa": 3.6,
    "sources": [
@@ -25526,7 +25526,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
