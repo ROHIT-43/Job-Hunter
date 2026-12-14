@@ -9349,8 +9349,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T16:35:45.894703+00:00",
-   "looked_up": "2026-12-14T18:01:29+00:00",
+   "expires": "2027-03-08T13:43:27.373298+00:00",
+   "looked_up": "2026-12-14T19:01:38+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -13315,6 +13315,20 @@
    ],
    "status": "found",
    "year": 2025
+  },
+  "lallu-vemula-technologies|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-19T15:28:36.625265+00:00",
+   "looked_up": "2026-12-14T19:01:38+00:00",
+   "max_lpa": 6.0,
+   "min_lpa": 6.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "lantiqx|swe|l1": {
    "basis": "ctc",
