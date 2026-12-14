@@ -9349,8 +9349,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-12T03:52:57.469228+00:00",
-   "looked_up": "2026-12-14T21:01:23+00:00",
+   "expires": "2027-03-15T22:01:09.862576+00:00",
+   "looked_up": "2026-12-14T22:01:32+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -13319,8 +13319,8 @@
   "lallu-vemula-technologies|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T15:44:22.448848+00:00",
-   "looked_up": "2026-12-14T21:01:23+00:00",
+   "expires": "2027-03-19T01:49:33.185867+00:00",
+   "looked_up": "2026-12-14T22:01:32+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20627,8 +20627,8 @@
   "spinxhire|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T16:43:15.436108+00:00",
-   "looked_up": "2026-12-14T21:01:23+00:00",
+   "expires": "2027-03-14T13:46:40.589262+00:00",
+   "looked_up": "2026-12-14T22:01:32+00:00",
    "max_lpa": 5.5,
    "min_lpa": 5.5,
    "sources": [
@@ -23024,6 +23024,20 @@
    ],
    "status": "found"
   },
+  "ueducation|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-13T12:42:23.315242+00:00",
+   "looked_up": "2026-12-14T22:01:32+00:00",
+   "max_lpa": 26.0,
+   "min_lpa": 10.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "uipath|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -23473,8 +23487,8 @@
   "v1private|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T12:56:49.641629+00:00",
-   "looked_up": "2026-12-14T21:01:23+00:00",
+   "expires": "2027-03-16T09:54:21.391334+00:00",
+   "looked_up": "2026-12-14T22:01:32+00:00",
    "max_lpa": 3.3,
    "min_lpa": 2.6,
    "sources": [
