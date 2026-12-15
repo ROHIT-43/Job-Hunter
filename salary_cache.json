@@ -9349,8 +9349,8 @@
   "globelance|erp|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T04:36:53.331468+00:00",
-   "looked_up": "2026-12-14T23:01:25+00:00",
+   "expires": "2027-03-20T23:55:15.489162+00:00",
+   "looked_up": "2026-12-15T00:01:24+00:00",
    "max_lpa": 9.0,
    "min_lpa": 9.0,
    "sources": [
@@ -13319,8 +13319,8 @@
   "lallu-vemula-technologies|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T11:06:17.823854+00:00",
-   "looked_up": "2026-12-14T23:01:25+00:00",
+   "expires": "2027-03-19T10:12:46.382816+00:00",
+   "looked_up": "2026-12-15T00:01:24+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20627,8 +20627,8 @@
   "spinxhire|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T12:36:23.262677+00:00",
-   "looked_up": "2026-12-14T23:01:25+00:00",
+   "expires": "2027-03-18T08:23:56.498340+00:00",
+   "looked_up": "2026-12-15T00:01:24+00:00",
    "max_lpa": 5.5,
    "min_lpa": 5.5,
    "sources": [
@@ -23027,8 +23027,8 @@
   "ueducation|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-10T10:00:24.865853+00:00",
-   "looked_up": "2026-12-14T23:01:25+00:00",
+   "expires": "2027-03-12T10:38:16.475675+00:00",
+   "looked_up": "2026-12-15T00:01:24+00:00",
    "max_lpa": 26.0,
    "min_lpa": 10.0,
    "sources": [
@@ -23487,8 +23487,8 @@
   "v1private|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T12:31:50.658308+00:00",
-   "looked_up": "2026-12-14T23:01:25+00:00",
+   "expires": "2027-03-14T01:19:59.403007+00:00",
+   "looked_up": "2026-12-15T00:01:24+00:00",
    "max_lpa": 3.3,
    "min_lpa": 2.6,
    "sources": [
@@ -25562,7 +25562,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
