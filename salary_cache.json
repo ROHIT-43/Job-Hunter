@@ -7080,6 +7080,20 @@
    ],
    "status": "found"
   },
+  "eduvoxpro|frontend|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-17T11:01:31.131343+00:00",
+   "looked_up": "2026-12-15T14:01:22+00:00",
+   "max_lpa": 9.0,
+   "min_lpa": 6.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "eglogics-softech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -13319,8 +13333,8 @@
   "lallu-vemula-technologies|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-08T23:00:44.970779+00:00",
-   "looked_up": "2026-12-15T13:01:19+00:00",
+   "expires": "2027-03-20T21:49:26.813167+00:00",
+   "looked_up": "2026-12-15T14:01:22+00:00",
    "max_lpa": 6.0,
    "min_lpa": 6.0,
    "sources": [
@@ -20627,8 +20641,8 @@
   "spinxhire|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T14:36:10.781863+00:00",
-   "looked_up": "2026-12-15T13:01:19+00:00",
+   "expires": "2027-03-13T22:06:15.994367+00:00",
+   "looked_up": "2026-12-15T14:01:22+00:00",
    "max_lpa": 5.5,
    "min_lpa": 5.5,
    "sources": [
@@ -23027,8 +23041,8 @@
   "ueducation|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T06:12:49.748423+00:00",
-   "looked_up": "2026-12-15T13:01:19+00:00",
+   "expires": "2027-03-22T08:22:35.916787+00:00",
+   "looked_up": "2026-12-15T14:01:22+00:00",
    "max_lpa": 26.0,
    "min_lpa": 10.0,
    "sources": [
@@ -23487,8 +23501,8 @@
   "v1private|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T06:40:24.449300+00:00",
-   "looked_up": "2026-12-15T13:01:19+00:00",
+   "expires": "2027-03-18T20:01:23.784536+00:00",
+   "looked_up": "2026-12-15T14:01:22+00:00",
    "max_lpa": 3.3,
    "min_lpa": 2.6,
    "sources": [
