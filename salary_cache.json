@@ -22268,6 +22268,20 @@
    ],
    "status": "found"
   },
+  "thebrandchimp|mobile|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-23T14:24:44.058411+00:00",
+   "looked_up": "2026-12-18T10:01:27+00:00",
+   "max_lpa": 1.2,
+   "min_lpa": 1.2,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "thedoctorscloud|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24865,8 +24879,8 @@
   "worknique-technologies|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T19:14:59.646488+00:00",
-   "looked_up": "2026-12-18T09:01:24+00:00",
+   "expires": "2027-03-12T20:18:18.567553+00:00",
+   "looked_up": "2026-12-18T10:01:27+00:00",
    "max_lpa": 6.6,
    "min_lpa": 3.6,
    "sources": [
