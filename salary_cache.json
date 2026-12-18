@@ -6222,6 +6222,20 @@
    "status": "found",
    "year": 2026
   },
+  "dcm-shriram-defence|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-16T23:44:52.711871+00:00",
+   "looked_up": "2026-12-18T16:01:27+00:00",
+   "max_lpa": 6.0,
+   "min_lpa": 4.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "decodebyentropik|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -15447,8 +15461,8 @@
   "navabharat|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T23:32:25.568843+00:00",
-   "looked_up": "2026-12-18T15:01:31+00:00",
+   "expires": "2027-03-23T17:06:05.208191+00:00",
+   "looked_up": "2026-12-18T16:01:27+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -22285,8 +22299,8 @@
   "thebrandchimp|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-18T19:47:19.126231+00:00",
-   "looked_up": "2026-12-18T15:01:31+00:00",
+   "expires": "2027-03-13T15:18:39.182965+00:00",
+   "looked_up": "2026-12-18T16:01:27+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -24893,8 +24907,8 @@
   "worknique-technologies|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T07:00:43.784484+00:00",
-   "looked_up": "2026-12-18T15:01:31+00:00",
+   "expires": "2027-03-13T03:56:27.890641+00:00",
+   "looked_up": "2026-12-18T16:01:27+00:00",
    "max_lpa": 6.6,
    "min_lpa": 3.6,
    "sources": [
