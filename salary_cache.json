@@ -6225,8 +6225,8 @@
   "dcm-shriram-defence|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T03:34:44.188034+00:00",
-   "looked_up": "2026-12-18T17:01:27+00:00",
+   "expires": "2027-03-16T20:25:25.205813+00:00",
+   "looked_up": "2026-12-18T18:01:26+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -6509,6 +6509,20 @@
    ],
    "status": "found",
    "year": 2026
+  },
+  "design-tokri|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-24T23:05:09.091380+00:00",
+   "looked_up": "2026-12-18T18:01:26+00:00",
+   "max_lpa": 19.0,
+   "min_lpa": 19.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "deutsche-bank|swe|l1": {
    "basis": "ctc",
@@ -15461,8 +15475,8 @@
   "navabharat|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T20:46:35.372842+00:00",
-   "looked_up": "2026-12-18T17:01:27+00:00",
+   "expires": "2027-03-23T20:37:16.929287+00:00",
+   "looked_up": "2026-12-18T18:01:26+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -22299,8 +22313,8 @@
   "thebrandchimp|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-17T23:15:43.764689+00:00",
-   "looked_up": "2026-12-18T17:01:27+00:00",
+   "expires": "2027-03-21T12:29:41.584055+00:00",
+   "looked_up": "2026-12-18T18:01:26+00:00",
    "max_lpa": 1.2,
    "min_lpa": 1.2,
    "sources": [
@@ -24907,8 +24921,8 @@
   "worknique-technologies|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T23:23:18.237410+00:00",
-   "looked_up": "2026-12-18T17:01:27+00:00",
+   "expires": "2027-03-22T18:30:12.260610+00:00",
+   "looked_up": "2026-12-18T18:01:26+00:00",
    "max_lpa": 6.6,
    "min_lpa": 3.6,
    "sources": [
