@@ -21233,8 +21233,8 @@
   "talentxo|data|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-19T22:51:15.736881+00:00",
-   "looked_up": "2026-12-17T23:01:25+00:00",
+   "expires": "2027-03-19T22:02:28.106181+00:00",
+   "looked_up": "2026-12-18T00:01:25+00:00",
    "max_lpa": 9.0,
    "min_lpa": 6.0,
    "sources": [
@@ -24862,6 +24862,20 @@
    "status": "found",
    "year": 2024
   },
+  "worknique-technologies|mobile|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-17T05:28:58.163961+00:00",
+   "looked_up": "2026-12-18T00:01:25+00:00",
+   "max_lpa": 6.6,
+   "min_lpa": 3.6,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "worldlineglobal|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -25604,7 +25618,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
