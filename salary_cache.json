@@ -4933,8 +4933,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T12:06:52.603386+00:00",
-   "looked_up": "2026-12-19T08:01:48+00:00",
+   "expires": "2027-03-20T19:25:54.380618+00:00",
+   "looked_up": "2026-12-19T09:01:25+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -6225,8 +6225,8 @@
   "dcm-shriram-defence|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-16T13:10:54.256336+00:00",
-   "looked_up": "2026-12-19T08:01:48+00:00",
+   "expires": "2027-03-26T02:02:25.793686+00:00",
+   "looked_up": "2026-12-19T09:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -6513,8 +6513,8 @@
   "design-tokri|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-19T04:59:06.908468+00:00",
-   "looked_up": "2026-12-19T08:01:48+00:00",
+   "expires": "2027-03-14T07:19:04.943114+00:00",
+   "looked_up": "2026-12-19T09:01:25+00:00",
    "max_lpa": 19.0,
    "min_lpa": 19.0,
    "sources": [
@@ -15475,8 +15475,8 @@
   "navabharat|mobile|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-13T15:10:36.958166+00:00",
-   "looked_up": "2026-12-19T08:01:48+00:00",
+   "expires": "2027-03-20T11:35:04.718888+00:00",
+   "looked_up": "2026-12-19T09:01:25+00:00",
    "max_lpa": 6.0,
    "min_lpa": 4.0,
    "sources": [
@@ -16743,6 +16743,20 @@
    ],
    "status": "found",
    "year": 2025
+  },
+  "orchidtechnossoft|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-17T09:29:48.930568+00:00",
+   "looked_up": "2026-12-19T09:01:25+00:00",
+   "max_lpa": 3.6,
+   "min_lpa": 3.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "orennow|swe|l1": {
    "basis": "posted",
