@@ -4652,6 +4652,20 @@
    ],
    "status": "found"
   },
+  "cinemafactoryacademy|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-26T18:50:39.868199+00:00",
+   "looked_up": "2026-12-20T21:01:26+00:00",
+   "max_lpa": 3.4,
+   "min_lpa": 2.8,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "circles1|data|l1": {
    "basis": "ctc",
    "confidence": "low",
