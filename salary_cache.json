@@ -4655,8 +4655,8 @@
   "cinemafactoryacademy|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-14T20:07:57.159167+00:00",
-   "looked_up": "2026-12-21T14:01:34+00:00",
+   "expires": "2027-03-27T09:06:06.768058+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
    "max_lpa": 3.4,
    "min_lpa": 2.8,
    "sources": [
@@ -4961,10 +4961,10 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-20T23:00:31.127196+00:00",
-   "looked_up": "2026-12-20T07:02:17+00:00",
-   "max_lpa": 60.0,
-   "min_lpa": 60.0,
+   "expires": "2027-03-15T04:51:13.800701+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
+   "max_lpa": 25.0,
+   "min_lpa": 25.0,
    "sources": [
     {
      "title": "LinkedIn job posting"
@@ -6167,8 +6167,8 @@
   "datafueltech|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-20T23:47:40.930809+00:00",
-   "looked_up": "2026-12-21T14:01:34+00:00",
+   "expires": "2027-03-21T02:51:59.361572+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
    "max_lpa": 10.0,
    "min_lpa": 8.0,
    "sources": [
@@ -6555,8 +6555,8 @@
   "design-tokri|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-15T12:17:06.204030+00:00",
-   "looked_up": "2026-12-21T14:01:34+00:00",
+   "expires": "2027-03-15T04:53:37.959321+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
    "max_lpa": 19.0,
    "min_lpa": 19.0,
    "sources": [
@@ -13045,8 +13045,8 @@
   "kisan4u|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-27T03:23:45.218711+00:00",
-   "looked_up": "2026-12-21T14:01:34+00:00",
+   "expires": "2027-03-28T07:53:15.898911+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
    "max_lpa": 3.6,
    "min_lpa": 3.6,
    "sources": [
@@ -16577,6 +16577,20 @@
    ],
    "status": "found",
    "year": 2026
+  },
+  "openlogic-systems-inc|frontend|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-17T20:15:24.034388+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
+   "max_lpa": 4.2,
+   "min_lpa": 2.4,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "opentext|erp|l1": {
    "basis": "ctc",
@@ -21049,8 +21063,8 @@
   "super-trading-app|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T04:25:13.680651+00:00",
-   "looked_up": "2026-12-21T14:01:34+00:00",
+   "expires": "2027-03-28T01:57:29.281291+00:00",
+   "looked_up": "2026-12-21T15:01:52+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
