@@ -2271,8 +2271,8 @@
   "aspirantspro-it-solutions|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T02:51:15.812744+00:00",
-   "looked_up": "2026-12-24T19:01:32+00:00",
+   "expires": "2027-03-28T11:03:02.506891+00:00",
+   "looked_up": "2026-12-24T20:01:28+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -14323,8 +14323,8 @@
   "martvalleyservices|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T10:05:02.005102+00:00",
-   "looked_up": "2026-12-24T19:01:32+00:00",
+   "expires": "2027-03-25T23:12:38.727292+00:00",
+   "looked_up": "2026-12-24T20:01:28+00:00",
    "max_lpa": 3.6,
    "min_lpa": 3.6,
    "sources": [
@@ -16575,8 +16575,8 @@
   "onerizo|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-29T21:47:21.498417+00:00",
-   "looked_up": "2026-12-24T19:01:32+00:00",
+   "expires": "2027-03-20T06:54:30.859065+00:00",
+   "looked_up": "2026-12-24T20:01:28+00:00",
    "max_lpa": 5.4,
    "min_lpa": 3.6,
    "sources": [
@@ -19465,6 +19465,20 @@
    ],
    "status": "found",
    "year": 2024
+  },
+  "sagenex-pvt-ltd|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-25T17:35:20.115619+00:00",
+   "looked_up": "2026-12-24T20:01:28+00:00",
+   "max_lpa": 36.0,
+   "min_lpa": 36.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "sahajanandinfotech|mobile|l1": {
    "basis": "ctc",
@@ -24889,8 +24903,8 @@
   "wepixdigitalmedia|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T15:07:13.444741+00:00",
-   "looked_up": "2026-12-24T19:01:32+00:00",
+   "expires": "2027-03-18T23:40:00.941602+00:00",
+   "looked_up": "2026-12-24T20:01:28+00:00",
    "max_lpa": 4.2,
    "min_lpa": 2.4,
    "sources": [
