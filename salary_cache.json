@@ -2271,8 +2271,8 @@
   "aspirantspro-it-solutions|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T09:21:38.692107+00:00",
-   "looked_up": "2026-12-24T11:01:42+00:00",
+   "expires": "2027-03-24T05:11:15.092623+00:00",
+   "looked_up": "2026-12-24T12:01:31+00:00",
    "max_lpa": 12.0,
    "min_lpa": 12.0,
    "sources": [
@@ -14323,8 +14323,8 @@
   "martvalleyservices|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T13:21:05.551210+00:00",
-   "looked_up": "2026-12-24T11:01:42+00:00",
+   "expires": "2027-03-23T19:17:05.375537+00:00",
+   "looked_up": "2026-12-24T12:01:31+00:00",
    "max_lpa": 3.6,
    "min_lpa": 3.6,
    "sources": [
@@ -16571,6 +16571,20 @@
    ],
    "status": "found",
    "year": 2025
+  },
+  "onerizo|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-24T23:10:49.534692+00:00",
+   "looked_up": "2026-12-24T12:01:31+00:00",
+   "max_lpa": 5.4,
+   "min_lpa": 3.6,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "onesaz|mobile|l1": {
    "basis": "posted",
