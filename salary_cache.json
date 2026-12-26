@@ -5749,8 +5749,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T08:55:10.986023+00:00",
-   "looked_up": "2026-12-25T23:01:32+00:00",
+   "expires": "2027-03-20T02:21:55.326894+00:00",
+   "looked_up": "2026-12-26T00:01:35+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -21175,8 +21175,8 @@
   "super-trading-app|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T13:22:59.943028+00:00",
-   "looked_up": "2026-12-25T23:01:32+00:00",
+   "expires": "2027-03-23T13:43:04.838655+00:00",
+   "looked_up": "2026-12-26T00:01:35+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
@@ -25912,7 +25912,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
