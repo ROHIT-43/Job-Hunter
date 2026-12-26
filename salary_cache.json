@@ -2940,6 +2940,20 @@
    "status": "found",
    "year": 2026
   },
+  "bb-infotech-solutions-pvt-ltd|erp|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-24T04:34:56.152676+00:00",
+   "looked_up": "2026-12-26T11:01:32+00:00",
+   "max_lpa": 15.0,
+   "min_lpa": 15.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "bcits-private-limited|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -4989,8 +5003,8 @@
   "coderoundai|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-19T14:52:03.373089+00:00",
-   "looked_up": "2026-12-26T10:08:19+00:00",
+   "expires": "2027-03-21T21:49:37.777662+00:00",
+   "looked_up": "2026-12-26T11:01:32+00:00",
    "max_lpa": 60.0,
    "min_lpa": 60.0,
    "sources": [
@@ -5749,8 +5763,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T03:36:51.692097+00:00",
-   "looked_up": "2026-12-26T10:08:19+00:00",
+   "expires": "2027-03-26T21:11:09.594948+00:00",
+   "looked_up": "2026-12-26T11:01:32+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -21175,8 +21189,8 @@
   "super-trading-app|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T22:41:33.510270+00:00",
-   "looked_up": "2026-12-26T10:08:19+00:00",
+   "expires": "2027-03-26T01:36:20.517670+00:00",
+   "looked_up": "2026-12-26T11:01:32+00:00",
    "max_lpa": 20.0,
    "min_lpa": 12.0,
    "sources": [
