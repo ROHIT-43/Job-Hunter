@@ -615,8 +615,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T08:47:00.455471+00:00",
-   "looked_up": "2026-12-28T13:01:38+00:00",
+   "expires": "2027-03-25T02:47:01.471768+00:00",
+   "looked_up": "2026-12-28T14:01:33+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -15673,22 +15673,6 @@
     {
      "title": "ambitionbox.com",
      "uri": "https://ambitionbox.com/reviews/ncr-atleos-reviews/hyderabad-location"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
-  "ncrvoyix|devops|l2": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-28T13:26:48.430959+00:00",
-   "looked_up": "2026-10-06T12:01:46+00:00",
-   "max_lpa": 10.0,
-   "min_lpa": 4.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/NCR-Voyix-Salaries-E10016304.htm"
     }
    ],
    "status": "found",
