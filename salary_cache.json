@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T17:47:13.557819+00:00",
-   "looked_up": "2026-12-28T22:01:41+00:00",
+   "expires": "2027-04-03T22:16:58.994493+00:00",
+   "looked_up": "2026-12-28T23:02:08+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -629,8 +629,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T16:58:22.364961+00:00",
-   "looked_up": "2026-12-28T22:01:41+00:00",
+   "expires": "2027-04-02T03:18:20.648340+00:00",
+   "looked_up": "2026-12-28T23:02:08+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -5775,8 +5775,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T11:13:37.826085+00:00",
-   "looked_up": "2026-12-28T22:01:41+00:00",
+   "expires": "2027-03-30T06:40:20.854239+00:00",
+   "looked_up": "2026-12-28T23:02:08+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6919,8 +6919,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T23:13:26.891493+00:00",
-   "looked_up": "2026-12-28T22:01:41+00:00",
+   "expires": "2027-03-24T22:05:03.364264+00:00",
+   "looked_up": "2026-12-28T23:02:08+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -11923,6 +11923,20 @@
    ],
    "status": "found",
    "year": 2026
+  },
+  "insight-global|devops|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-27T21:01:50.729251+00:00",
+   "looked_up": "2026-12-28T23:02:08+00:00",
+   "max_lpa": 30.0,
+   "min_lpa": 30.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "insight-global|erp|l1": {
    "basis": "posted",
@@ -21446,22 +21460,6 @@
    "status": "found",
    "year": 2026
   },
-  "systemsofttech|frontend|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-28T22:31:50.543221+00:00",
-   "looked_up": "2026-10-06T16:01:43+00:00",
-   "max_lpa": 5.0,
-   "min_lpa": 3.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/System-Soft-Technologies-Salaries-E260662.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "t-systems-ict-india-pvt.-ltd.|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -23514,26 +23512,6 @@
    "status": "found",
    "year": 2026
   },
-  "ups|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-28T22:13:27.792555+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 15.0,
-   "min_lpa": 8.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/UPS-Software-Engineer-Salaries-E3012_D_KO4,21.htm"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/ups/salaries/software-engineer/locations/chennai-metropolitan-area"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "urban-parents-club|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -23605,8 +23583,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T21:38:32.445104+00:00",
-   "looked_up": "2026-12-28T22:01:41+00:00",
+   "expires": "2027-03-25T04:45:48.502864+00:00",
+   "looked_up": "2026-12-28T23:02:08+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
