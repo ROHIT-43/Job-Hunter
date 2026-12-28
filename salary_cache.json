@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-27T22:38:28.957155+00:00",
-   "looked_up": "2026-12-28T21:01:33+00:00",
+   "expires": "2027-03-28T17:47:13.557819+00:00",
+   "looked_up": "2026-12-28T22:01:41+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -629,8 +629,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T14:18:30.927759+00:00",
-   "looked_up": "2026-12-28T21:01:33+00:00",
+   "expires": "2027-04-03T16:58:22.364961+00:00",
+   "looked_up": "2026-12-28T22:01:41+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -5775,8 +5775,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T16:08:35.693142+00:00",
-   "looked_up": "2026-12-28T21:01:33+00:00",
+   "expires": "2027-03-24T11:13:37.826085+00:00",
+   "looked_up": "2026-12-28T22:01:41+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6919,8 +6919,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T19:03:09.005624+00:00",
-   "looked_up": "2026-12-28T21:01:33+00:00",
+   "expires": "2027-03-30T23:13:26.891493+00:00",
+   "looked_up": "2026-12-28T22:01:41+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -8931,26 +8931,6 @@
     {
      "title": "levels.fyi",
      "uri": "https://www.levels.fyi/en-gb/companies/flowserve/salaries/software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
-  "fnz|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-28T21:39:16.779318+00:00",
-   "looked_up": "2026-10-06T18:01:44+00:00",
-   "max_lpa": 27.0,
-   "min_lpa": 23.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/FNZ-Gurgaon-Salaries-EI_IE458401.0,3_IL.4,11_IC2921225.htm"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/fnz/salaries/software-engineer/locations/india"
     }
    ],
    "status": "found",
@@ -23625,8 +23605,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T19:18:27.613477+00:00",
-   "looked_up": "2026-12-28T21:01:33+00:00",
+   "expires": "2027-03-22T21:38:32.445104+00:00",
+   "looked_up": "2026-12-28T22:01:41+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
