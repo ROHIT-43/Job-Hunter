@@ -615,8 +615,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T18:41:09.860421+00:00",
-   "looked_up": "2026-12-28T09:01:37+00:00",
+   "expires": "2027-03-25T21:49:07.634372+00:00",
+   "looked_up": "2026-12-28T10:01:46+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -2221,22 +2221,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "ascendion|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-28T09:01:48.347583+00:00",
-   "looked_up": "2026-10-06T08:01:40+00:00",
-   "max_lpa": 15.0,
-   "min_lpa": 7.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Ascendion-Bengaluru-Salaries-EI_IE7774544.0,9_IL.10,19_IC2940587.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "ask-your-whyy|frontend|l1": {
    "basis": "posted",
@@ -6625,8 +6609,8 @@
   "design-tokri|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-04T06:48:31.332662+00:00",
-   "looked_up": "2026-12-28T09:01:37+00:00",
+   "expires": "2027-03-21T13:07:20.184476+00:00",
+   "looked_up": "2026-12-28T10:01:46+00:00",
    "max_lpa": 19.0,
    "min_lpa": 19.0,
    "sources": [
