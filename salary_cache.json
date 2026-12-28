@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T17:18:43.475874+00:00",
-   "looked_up": "2026-12-28T16:01:36+00:00",
+   "expires": "2027-04-03T07:31:12.890486+00:00",
+   "looked_up": "2026-12-28T17:01:37+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -629,8 +629,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T12:44:21.021507+00:00",
-   "looked_up": "2026-12-28T16:01:36+00:00",
+   "expires": "2027-03-31T23:34:14.720033+00:00",
+   "looked_up": "2026-12-28T17:01:37+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -19146,22 +19146,6 @@
    "status": "found",
    "year": 2026
   },
-  "roche|data|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-28T16:46:19.600659+00:00",
-   "looked_up": "2026-10-06T16:01:43+00:00",
-   "max_lpa": 9.8,
-   "min_lpa": 9.8,
-   "sources": [
-    {
-     "title": "weekday.works",
-     "uri": "https://www.weekday.works/salary/what-salary-does-roche-pay"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "rocket-india|swe|l2": {
    "basis": "base",
    "confidence": "low",
@@ -23633,8 +23617,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T09:13:46.267614+00:00",
-   "looked_up": "2026-12-28T16:01:36+00:00",
+   "expires": "2027-03-24T03:03:41.553572+00:00",
+   "looked_up": "2026-12-28T17:01:37+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
