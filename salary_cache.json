@@ -615,8 +615,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T02:47:01.471768+00:00",
-   "looked_up": "2026-12-28T14:01:33+00:00",
+   "expires": "2027-03-23T09:37:55.294930+00:00",
+   "looked_up": "2026-12-28T15:01:51+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -23609,6 +23609,20 @@
    "looked_up": "2026-10-12T06:09:26+00:00",
    "max_lpa": 18.0,
    "min_lpa": 12.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
+  "userflow|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-24T23:49:59.246957+00:00",
+   "looked_up": "2026-12-28T15:01:51+00:00",
+   "max_lpa": 7.8,
+   "min_lpa": 4.2,
    "sources": [
     {
      "title": "LinkedIn job posting"
