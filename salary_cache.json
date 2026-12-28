@@ -612,6 +612,20 @@
    ],
    "status": "found"
   },
+  "aeroaegis|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-23T03:29:02.100833+00:00",
+   "looked_up": "2026-12-28T06:01:41+00:00",
+   "max_lpa": 2.0,
+   "min_lpa": 2.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "aervon|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -6611,8 +6625,8 @@
   "design-tokri|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T16:16:19.037003+00:00",
-   "looked_up": "2026-12-28T05:01:35+00:00",
+   "expires": "2027-04-02T16:25:49.656832+00:00",
+   "looked_up": "2026-12-28T06:01:41+00:00",
    "max_lpa": 19.0,
    "min_lpa": 19.0,
    "sources": [
