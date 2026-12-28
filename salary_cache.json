@@ -178,6 +178,20 @@
    ],
    "status": "found"
   },
+  "abc-fitness|swe|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-31T17:18:43.475874+00:00",
+   "looked_up": "2026-12-28T16:01:36+00:00",
+   "max_lpa": 5.0,
+   "min_lpa": 5.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "abc-fitness|swe|l2": {
    "basis": "posted",
    "confidence": "high",
@@ -615,8 +629,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T09:37:55.294930+00:00",
-   "looked_up": "2026-12-28T15:01:51+00:00",
+   "expires": "2027-03-25T12:44:21.021507+00:00",
+   "looked_up": "2026-12-28T16:01:36+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -23619,8 +23633,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T23:49:59.246957+00:00",
-   "looked_up": "2026-12-28T15:01:51+00:00",
+   "expires": "2027-04-02T09:13:46.267614+00:00",
+   "looked_up": "2026-12-28T16:01:36+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
@@ -24697,22 +24711,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "weareeccentric|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-28T15:08:41.528196+00:00",
-   "looked_up": "2026-10-06T07:02:30+00:00",
-   "max_lpa": 11.0,
-   "min_lpa": 4.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Eccentric-Salaries-E1337265.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "weareuplers|devops|l1": {
    "basis": "posted",
