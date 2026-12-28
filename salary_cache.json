@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T12:20:08.799667+00:00",
-   "looked_up": "2026-12-28T19:01:35+00:00",
+   "expires": "2027-03-26T06:50:41.264601+00:00",
+   "looked_up": "2026-12-28T20:01:40+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -629,8 +629,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T06:57:09.775177+00:00",
-   "looked_up": "2026-12-28T19:01:35+00:00",
+   "expires": "2027-04-03T07:37:10.020211+00:00",
+   "looked_up": "2026-12-28T20:01:40+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -5772,6 +5772,20 @@
    "status": "found",
    "year": 2025
   },
+  "crawldigitally|frontend|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-25T20:25:56.824600+00:00",
+   "looked_up": "2026-12-28T20:01:40+00:00",
+   "max_lpa": 3.0,
+   "min_lpa": 2.4,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -6905,8 +6919,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T23:40:11.393833+00:00",
-   "looked_up": "2026-12-28T19:01:35+00:00",
+   "expires": "2027-03-31T15:07:04.803725+00:00",
+   "looked_up": "2026-12-28T20:01:40+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -11751,26 +11765,6 @@
     {
      "title": "ambitionbox.com",
      "uri": "https://www.ambitionbox.com/salaries/infosys-salaries/ui-developer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
-  "infosys|fullstack|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-28T19:26:40.922683+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 6.1,
-   "min_lpa": 3.6,
-   "sources": [
-    {
-     "title": "6figr.com",
-     "uri": "https://6figr.com/in/salary/infosys--full-stack-developer"
-    },
-    {
-     "title": "payscale.com",
-     "uri": "https://www.payscale.com/research/IN/Job=Full_Stack_Software_Developer/Salary/2152153a/InfoSys-Limited-Bangalore"
     }
    ],
    "status": "found",
@@ -23631,8 +23625,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T00:45:55.055012+00:00",
-   "looked_up": "2026-12-28T19:01:35+00:00",
+   "expires": "2027-03-30T06:00:07.867452+00:00",
+   "looked_up": "2026-12-28T20:01:40+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
