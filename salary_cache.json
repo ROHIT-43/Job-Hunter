@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T08:16:02.483234+00:00",
-   "looked_up": "2026-12-29T20:01:32+00:00",
+   "expires": "2027-03-24T15:44:05.028606+00:00",
+   "looked_up": "2026-12-29T21:01:36+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5617,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T23:34:26.043051+00:00",
-   "looked_up": "2026-12-29T20:01:32+00:00",
+   "expires": "2027-03-24T00:17:07.708117+00:00",
+   "looked_up": "2026-12-29T21:01:36+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5801,8 +5801,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T20:53:54.383375+00:00",
-   "looked_up": "2026-12-26T17:01:25+00:00",
+   "expires": "2027-03-23T19:37:36.610409+00:00",
+   "looked_up": "2026-12-29T21:01:36+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -10845,8 +10845,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-01T06:04:46.070222+00:00",
-   "looked_up": "2026-12-29T20:01:32+00:00",
+   "expires": "2027-03-27T11:51:51.292680+00:00",
+   "looked_up": "2026-12-29T21:01:36+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11845,8 +11845,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T13:55:53.520066+00:00",
-   "looked_up": "2026-12-29T20:01:32+00:00",
+   "expires": "2027-03-23T09:19:55.552923+00:00",
+   "looked_up": "2026-12-29T21:01:36+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -12971,22 +12971,6 @@
     }
    ],
    "status": "found"
-  },
-  "keylogic-infotech|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-29T20:03:47.699113+00:00",
-   "looked_up": "2026-10-06T05:35:27+00:00",
-   "max_lpa": 4.8,
-   "min_lpa": 1.8,
-   "sources": [
-    {
-     "title": "internshala.com",
-     "uri": "https://internshala.com/company/keylogic-infotech-private-limited-1672906254/salaries-perks/"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "keysight-technologies|swe|l1": {
    "basis": "ctc",
@@ -22648,26 +22632,6 @@
    "status": "found",
    "year": 2026
   },
-  "tns|swe|l3": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-29T21:00:56.964337+00:00",
-   "looked_up": "2026-10-06T17:02:30+00:00",
-   "max_lpa": 36.0,
-   "min_lpa": 22.0,
-   "sources": [
-    {
-     "title": "glassdoor.com",
-     "uri": "https://www.glassdoor.com/Salaries/bangalore-india-software-engineer-iii-salary-SRCH_IL.0,15_IM1091_KO16,37.htm"
-    },
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Transaction-Network-Services-Software-Engineer-Salaries-E313838_D_KO29,46.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "tntra|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -23917,8 +23881,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T01:54:09.049587+00:00",
-   "looked_up": "2026-12-29T20:01:32+00:00",
+   "expires": "2027-04-01T14:34:08.536425+00:00",
+   "looked_up": "2026-12-29T21:01:36+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
