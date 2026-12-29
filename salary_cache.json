@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T16:23:26.152529+00:00",
-   "looked_up": "2026-12-29T04:01:29+00:00",
+   "expires": "2027-03-23T17:36:20.299017+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -629,8 +629,8 @@
   "aeroaegis|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T23:46:55.879455+00:00",
-   "looked_up": "2026-12-29T04:01:29+00:00",
+   "expires": "2027-03-23T13:17:38.159366+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
    "max_lpa": 2.0,
    "min_lpa": 2.0,
    "sources": [
@@ -5775,8 +5775,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T16:23:10.617247+00:00",
-   "looked_up": "2026-12-29T04:01:29+00:00",
+   "expires": "2027-03-26T17:06:07.553645+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6919,8 +6919,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T12:31:57.365151+00:00",
-   "looked_up": "2026-12-29T04:01:29+00:00",
+   "expires": "2027-04-01T20:11:34.043437+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10922,6 +10922,20 @@
    "status": "found",
    "year": 2026
   },
+  "humanmanaged|devops|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-31T07:03:34.973678+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
+   "max_lpa": 16.0,
+   "min_lpa": 8.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "huronconsulting|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -11911,8 +11925,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T10:27:09.614175+00:00",
-   "looked_up": "2026-12-29T04:01:29+00:00",
+   "expires": "2027-03-28T20:42:45.306417+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -23567,8 +23581,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-27T22:58:10.482265+00:00",
-   "looked_up": "2026-12-29T04:01:29+00:00",
+   "expires": "2027-04-05T01:51:37.058442+00:00",
+   "looked_up": "2026-12-29T05:01:31+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
