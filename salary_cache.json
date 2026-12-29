@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-04T07:22:55.738458+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-03-27T15:07:24.962413+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T04:34:57.433196+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-04-01T08:46:43.863161+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5617,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T22:00:31.342948+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-04-01T23:51:05.379790+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5787,8 +5787,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T14:10:15.928455+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-03-27T12:28:24.144118+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6911,8 +6911,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-04T14:52:44.095332+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-04-03T08:10:41.949157+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -9334,22 +9334,6 @@
    "status": "found",
    "year": 2025
   },
-  "gistimpact|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-29T14:42:05.112919+00:00",
-   "looked_up": "2026-10-06T10:01:43+00:00",
-   "max_lpa": 10.0,
-   "min_lpa": 4.2,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Gist-Impact-Analysts-Salaries-E7188745_D_KO12,20.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "gitlab-com|swe|l1": {
    "basis": "base",
    "confidence": "low",
@@ -10897,8 +10881,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T19:24:40.380466+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-03-26T08:40:35.895660+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11897,8 +11881,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T12:33:03.961689+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-04-02T06:54:12.463922+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -23370,22 +23354,6 @@
    ],
    "status": "found"
   },
-  "ups|erp|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-29T14:47:36.277830+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 9.1,
-   "min_lpa": 7.1,
-   "sources": [
-    {
-     "title": "glassdoor.com",
-     "uri": "https://www.glassdoor.com/Job/servicenow-developer-hrsd-jobs-SRCH_IC2833209_KO0,25.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "ups|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -23985,8 +23953,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T09:05:26.391163+00:00",
-   "looked_up": "2026-12-29T14:01:30+00:00",
+   "expires": "2027-04-04T03:24:51.579590+00:00",
+   "looked_up": "2026-12-29T15:01:53+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
