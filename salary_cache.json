@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T21:19:13.587631+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-30T14:30:23.183978+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5617,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T22:15:58.699969+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-31T12:05:49.260708+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5787,8 +5787,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T22:29:04.673112+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-29T10:24:42.622556+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6842,26 +6842,6 @@
    "status": "found",
    "year": 2026
   },
-  "digitalocean|swe|l2": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2026-12-29T16:04:16.738839+00:00",
-   "looked_up": "2026-10-06T18:01:44+00:00",
-   "max_lpa": 25.0,
-   "min_lpa": 23.0,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/digitalocean/salaries/software-engineer/locations/india"
-    },
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/DigitalOcean-Salaries-E823482.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "dikshatechnologies|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -6911,8 +6891,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T04:33:06.615872+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-29T04:32:35.998706+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10865,8 +10845,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T12:54:00.644986+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-24T21:03:11.452273+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11865,8 +11845,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-04T21:03:39.371382+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-23T04:47:55.207998+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -23937,8 +23917,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T12:11:14.475220+00:00",
-   "looked_up": "2026-12-29T16:01:42+00:00",
+   "expires": "2027-03-30T06:06:51.023002+00:00",
+   "looked_up": "2026-12-29T17:01:38+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
