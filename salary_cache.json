@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T06:00:50.205418+00:00",
-   "looked_up": "2026-12-29T23:01:36+00:00",
+   "expires": "2027-04-04T21:03:36.696899+00:00",
+   "looked_up": "2026-12-29T23:37:30+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5617,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T05:50:33.581386+00:00",
-   "looked_up": "2026-12-29T23:01:36+00:00",
+   "expires": "2027-03-27T15:06:03.880100+00:00",
+   "looked_up": "2026-12-29T23:37:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5801,8 +5801,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-04T01:01:42.411884+00:00",
-   "looked_up": "2026-12-29T23:01:36+00:00",
+   "expires": "2027-03-31T10:21:59.912083+00:00",
+   "looked_up": "2026-12-29T23:37:30+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -10845,8 +10845,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T21:38:15.810431+00:00",
-   "looked_up": "2026-12-29T23:01:36+00:00",
+   "expires": "2027-04-04T00:32:12.318477+00:00",
+   "looked_up": "2026-12-29T23:37:30+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11615,22 +11615,6 @@
     {
      "title": "in.indeed.com",
      "uri": "https://in.indeed.com/cmp/Infosys/salaries/Data-Engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
-  "infosys|devops|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-29T23:10:55.293003+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 6.7,
-   "min_lpa": 3.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Infosys-Devops-Engineer-Hyderabad-Salaries-EJI_IE7927.0,7_KO8,23_IL.24,33_IM1076.htm"
     }
    ],
    "status": "found",
@@ -23861,8 +23845,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T13:11:17.662044+00:00",
-   "looked_up": "2026-12-29T23:01:36+00:00",
+   "expires": "2027-03-27T17:42:28.553713+00:00",
+   "looked_up": "2026-12-29T23:37:30+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
