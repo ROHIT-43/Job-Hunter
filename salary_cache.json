@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T20:44:20.277584+00:00",
-   "looked_up": "2026-12-29T06:01:39+00:00",
+   "expires": "2027-03-29T14:29:53.084595+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5616,6 +5616,20 @@
    "status": "found",
    "year": 2025
   },
+  "connect-career-in|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-27T04:33:52.061338+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
+   "max_lpa": 5.0,
+   "min_lpa": 5.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "connect-career-in|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -5775,8 +5789,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T23:37:41.753610+00:00",
-   "looked_up": "2026-12-29T06:01:39+00:00",
+   "expires": "2027-03-25T14:17:47.725179+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6289,26 +6303,6 @@
     }
    ],
    "status": "found"
-  },
-  "dazn-india|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-29T06:52:37.304095+00:00",
-   "looked_up": "2026-10-06T08:01:40+00:00",
-   "max_lpa": 14.0,
-   "min_lpa": 9.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/DAZN-Software-Engineer-Salaries-E2242625_D_KO5,22.htm"
-    },
-    {
-     "title": "in.indeed.com",
-     "uri": "https://in.indeed.com/cmp/Dazn/salaries?location=IN%2FTS%2FHyderabad"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "dazn|swe|l1": {
    "basis": "ctc",
@@ -6919,8 +6913,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T04:52:36.155827+00:00",
-   "looked_up": "2026-12-29T06:01:39+00:00",
+   "expires": "2027-04-02T21:38:01.045852+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10905,8 +10899,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T11:18:10.343450+00:00",
-   "looked_up": "2026-12-29T06:01:39+00:00",
+   "expires": "2027-03-29T09:42:40.304390+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11905,8 +11899,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T01:28:02.645330+00:00",
-   "looked_up": "2026-12-29T06:01:39+00:00",
+   "expires": "2027-03-23T05:45:13.172985+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -23561,8 +23555,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T17:47:43.644422+00:00",
-   "looked_up": "2026-12-29T06:01:39+00:00",
+   "expires": "2027-03-26T10:06:52.791313+00:00",
+   "looked_up": "2026-12-29T07:01:46+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
