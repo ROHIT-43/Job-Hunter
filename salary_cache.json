@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T13:11:58.876210+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-04-04T07:22:55.738458+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -2920,6 +2920,20 @@
    "status": "found",
    "year": 2024
   },
+  "bayerntech-private-limited|erp|l2": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-25T04:34:57.433196+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
+   "max_lpa": 11.0,
+   "min_lpa": 11.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
+  },
   "bayone-solutions|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5603,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-04T00:24:07.726732+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-03-31T22:00:31.342948+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5773,8 +5787,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T18:09:14.745582+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-03-28T14:10:15.928455+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6897,8 +6911,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T19:59:46.611293+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-04-04T14:52:44.095332+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10883,8 +10897,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T23:53:14.925506+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-03-25T19:24:40.380466+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11883,8 +11897,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T15:36:07.719253+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-03-24T12:33:03.961689+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -23459,8 +23473,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T17:16:42.985440+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-03-30T07:39:41.312915+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
@@ -23971,8 +23985,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T19:13:37.617937+00:00",
-   "looked_up": "2026-12-29T13:01:46+00:00",
+   "expires": "2027-03-31T09:05:26.391163+00:00",
+   "looked_up": "2026-12-29T14:01:30+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
@@ -25153,22 +25167,6 @@
     }
    ],
    "status": "found"
-  },
-  "yash-technologies-middle-east-region|data|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-29T13:25:06.141205+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 9.0,
-   "min_lpa": 4.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/YASH-Technologies-Data-Engineer-Salaries-E14704_D_KO18,31.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "yash-technologies-middle-east-region|erp|l1": {
    "basis": "base",
