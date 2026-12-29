@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-01T14:29:20.452397+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-04-04T01:29:27.777619+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -1289,22 +1289,6 @@
    ],
    "status": "found",
    "year": 2022
-  },
-  "amazon|swe|l1": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2026-12-29T12:00:15.173400+00:00",
-   "looked_up": "2026-10-06T12:01:46+00:00",
-   "max_lpa": 21.4,
-   "min_lpa": 21.4,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-i/locations/greater-bengaluru"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "amazon|swe|l2": {
    "basis": "base",
@@ -5619,8 +5603,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T11:25:48.713918+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-04-02T02:16:15.424326+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5789,8 +5773,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T15:21:52.406077+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-03-29T18:55:09.468360+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6913,8 +6897,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T14:00:04.826366+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-03-28T02:32:10.549545+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10899,8 +10883,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-27T04:27:56.437330+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-03-25T05:30:09.968871+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11899,8 +11883,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T18:47:16.134849+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-03-26T07:51:35.259283+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -23475,8 +23459,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T13:58:47.801874+00:00",
-   "looked_up": "2026-12-29T11:01:51+00:00",
+   "expires": "2027-04-01T22:13:51.913195+00:00",
+   "looked_up": "2026-12-29T12:01:30+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
