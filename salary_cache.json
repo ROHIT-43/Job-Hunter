@@ -181,8 +181,8 @@
   "abc-fitness|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T07:54:13.965317+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-04-01T14:29:20.452397+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5619,8 +5619,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-22T22:28:13.035197+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-03-26T11:25:48.713918+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5789,8 +5789,8 @@
   "crawldigitally|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-23T23:23:46.211550+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-03-30T15:21:52.406077+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -6913,8 +6913,8 @@
   "dittos-software|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T05:18:55.143113+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-03-23T14:00:04.826366+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 7.0,
    "min_lpa": 5.0,
    "sources": [
@@ -10899,8 +10899,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T21:00:21.455574+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-03-27T04:27:56.437330+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -11899,8 +11899,8 @@
   "insight-global|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-01T22:50:41.242045+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-03-24T18:47:16.134849+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 30.0,
    "min_lpa": 30.0,
    "sources": [
@@ -22534,30 +22534,6 @@
    "status": "found",
    "year": 2026
   },
-  "thermo-fisher-scientific|swe|l2": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2026-12-29T11:00:42.487388+00:00",
-   "looked_up": "2026-10-06T05:35:27+00:00",
-   "max_lpa": 13.5,
-   "min_lpa": 11.7,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/thermo-fisher-scientific/salaries/software-engineer/levels/software-engineer-ii/locations/greater-bengaluru"
-    },
-    {
-     "title": "glassdoor.com",
-     "uri": "https://www.glassdoor.com/Salary/Thermo-Fisher-Scientific-Software-Engineer-II-Salaries-E658_D_KO25,45.htm"
-    },
-    {
-     "title": "6figr.com",
-     "uri": "https://6figr.com/in/salary/thermo-fisher-scientific--software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "theroboticsledger|swe|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -22585,22 +22561,6 @@
     }
    ],
    "status": "found"
-  },
-  "thgingenuity|fullstack|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-29T10:57:53.408406+00:00",
-   "looked_up": "2026-10-06T16:01:43+00:00",
-   "max_lpa": 23.0,
-   "min_lpa": 15.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/THG-Ingenuity-Salaries-E4841500.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "thinkbiz-technology-private-limited|devops|l1": {
    "basis": "ctc",
@@ -23515,8 +23475,8 @@
   "userflow|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-27T16:15:03.109018+00:00",
-   "looked_up": "2026-12-29T10:01:50+00:00",
+   "expires": "2027-03-23T13:58:47.801874+00:00",
+   "looked_up": "2026-12-29T11:01:51+00:00",
    "max_lpa": 7.8,
    "min_lpa": 4.2,
    "sources": [
