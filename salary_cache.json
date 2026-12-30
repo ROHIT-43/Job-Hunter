@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T11:00:26.681838+00:00",
-   "looked_up": "2026-12-30T09:01:41+00:00",
+   "expires": "2027-04-01T16:38:26.881533+00:00",
+   "looked_up": "2026-12-30T10:01:34+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -4854,22 +4854,6 @@
    "status": "found",
    "year": 2024
   },
-  "cloudflare|swe|l1": {
-   "basis": "ctc",
-   "confidence": "medium",
-   "expires": "2026-12-30T09:03:14.431155+00:00",
-   "looked_up": "2026-10-06T20:01:46+00:00",
-   "max_lpa": 61.6,
-   "min_lpa": 61.6,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/cloudflare/salaries/software-engineer/locations/india"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "cloudhire1|swe|l2": {
    "basis": "posted",
    "confidence": "high",
@@ -5801,8 +5785,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-24T05:28:19.873164+00:00",
-   "looked_up": "2026-12-30T09:01:41+00:00",
+   "expires": "2027-04-03T05:01:52.118904+00:00",
+   "looked_up": "2026-12-30T10:01:34+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -8911,8 +8895,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-01T23:12:29.275763+00:00",
-   "looked_up": "2026-12-30T09:01:41+00:00",
+   "expires": "2027-04-01T06:57:41.800576+00:00",
+   "looked_up": "2026-12-30T10:01:34+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -23775,8 +23759,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T20:07:26.266254+00:00",
-   "looked_up": "2026-12-30T09:01:41+00:00",
+   "expires": "2027-04-03T14:34:50.730689+00:00",
+   "looked_up": "2026-12-30T10:01:34+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
