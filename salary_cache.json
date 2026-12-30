@@ -5785,8 +5785,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T06:13:30.956495+00:00",
-   "looked_up": "2026-12-30T14:01:35+00:00",
+   "expires": "2027-03-24T17:11:25.547270+00:00",
+   "looked_up": "2026-12-30T15:01:37+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -8895,8 +8895,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T20:24:11.923553+00:00",
-   "looked_up": "2026-12-30T14:01:35+00:00",
+   "expires": "2027-03-29T12:27:11.739667+00:00",
+   "looked_up": "2026-12-30T15:01:37+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -24135,22 +24135,6 @@
     }
    ],
    "status": "found"
-  },
-  "vymotech|frontend|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-30T14:45:54.882928+00:00",
-   "looked_up": "2026-10-06T11:01:39+00:00",
-   "max_lpa": 11.2,
-   "min_lpa": 11.2,
-   "sources": [
-    {
-     "title": "weekday.works",
-     "uri": "https://www.weekday.works/salary/what-salary-does-vymo-pay"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "vysystems|data|l1": {
    "basis": "ctc",
