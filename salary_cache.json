@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-29T03:52:49.638294+00:00",
-   "looked_up": "2026-12-30T02:01:33+00:00",
+   "expires": "2027-03-25T05:13:24.917986+00:00",
+   "looked_up": "2026-12-30T03:01:52+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5617,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-03T03:45:17.929855+00:00",
-   "looked_up": "2026-12-30T02:01:33+00:00",
+   "expires": "2027-04-01T08:00:39.185461+00:00",
+   "looked_up": "2026-12-30T03:01:52+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5801,8 +5801,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T02:33:56.144071+00:00",
-   "looked_up": "2026-12-30T02:01:33+00:00",
+   "expires": "2027-04-05T17:57:01.531582+00:00",
+   "looked_up": "2026-12-30T03:01:52+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -9708,26 +9708,6 @@
    "status": "found",
    "year": 2024
   },
-  "google|swe|l3": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-30T02:11:44.871786+00:00",
-   "looked_up": "2026-10-06T17:02:30+00:00",
-   "max_lpa": 41.7,
-   "min_lpa": 41.7,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/google/salaries/software-engineer/locations/greater-bengaluru"
-    },
-    {
-     "title": "6figr.com",
-     "uri": "https://6figr.com/in/salary/google--software-engineer-iii"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "grab-space|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -10845,8 +10825,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T13:03:12.518239+00:00",
-   "looked_up": "2026-12-30T02:01:33+00:00",
+   "expires": "2027-03-29T21:32:59.507341+00:00",
+   "looked_up": "2026-12-30T03:01:52+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -12533,30 +12513,6 @@
     }
    ],
    "status": "found"
-  },
-  "johnson-controls|erp|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-30T02:32:58.697283+00:00",
-   "looked_up": "2026-10-06T05:53:41+00:00",
-   "max_lpa": 10.0,
-   "min_lpa": 5.0,
-   "sources": [
-    {
-     "title": "job4software.com",
-     "uri": "https://job4software.com/johnson-controls-software-developer-data-solutions-pune-india-0-1-year-experience/"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/johnson-controls/salaries/software-engineer/locations/pune-metropolitan-region"
-    },
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Johnson-Controls-Software-Engineer-Salaries-E365_D_KO17,34.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "joinhilo|mobile|l1": {
    "basis": "posted",
@@ -23825,8 +23781,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T13:11:01.016868+00:00",
-   "looked_up": "2026-12-30T02:01:33+00:00",
+   "expires": "2027-03-24T10:04:45.225436+00:00",
+   "looked_up": "2026-12-30T03:01:52+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
