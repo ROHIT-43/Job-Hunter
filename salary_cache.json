@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T20:24:06.832355+00:00",
-   "looked_up": "2026-12-30T07:01:45+00:00",
+   "expires": "2027-04-04T10:06:42.008792+00:00",
+   "looked_up": "2026-12-30T08:01:41+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5801,8 +5801,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-29T12:40:30.409763+00:00",
-   "looked_up": "2026-12-30T07:01:45+00:00",
+   "expires": "2027-03-30T15:34:59.681995+00:00",
+   "looked_up": "2026-12-30T08:01:41+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -8907,6 +8907,20 @@
    ],
    "status": "found",
    "year": 2026
+  },
+  "flygoldfinch|fullstack|l1": {
+   "basis": "posted",
+   "confidence": "high",
+   "expires": "2027-03-31T15:39:31.008749+00:00",
+   "looked_up": "2026-12-30T08:01:41+00:00",
+   "max_lpa": 15.0,
+   "min_lpa": 10.0,
+   "sources": [
+    {
+     "title": "LinkedIn job posting"
+    }
+   ],
+   "status": "found"
   },
   "foodhubuk|swe|l1": {
    "basis": "ctc",
@@ -23781,8 +23795,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-25T23:32:54.337446+00:00",
-   "looked_up": "2026-12-30T07:01:45+00:00",
+   "expires": "2027-04-03T21:09:14.526478+00:00",
+   "looked_up": "2026-12-30T08:01:41+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
@@ -24113,22 +24127,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "vois|swe|l1": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2026-12-30T07:11:19.091133+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 6.0,
-   "min_lpa": 5.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Vois-India-Pune-Salaries-EI_IE1913055.0,10_IL.11,15_IM1072.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "volody|swe|l1": {
    "basis": "base",
