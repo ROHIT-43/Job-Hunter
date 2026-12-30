@@ -2923,8 +2923,8 @@
   "bayerntech-private-limited|erp|l2": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T13:12:46.868890+00:00",
-   "looked_up": "2026-12-30T01:01:33+00:00",
+   "expires": "2027-03-29T03:52:49.638294+00:00",
+   "looked_up": "2026-12-30T02:01:33+00:00",
    "max_lpa": 11.0,
    "min_lpa": 11.0,
    "sources": [
@@ -5617,8 +5617,8 @@
   "connect-career-in|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T22:53:05.923374+00:00",
-   "looked_up": "2026-12-30T01:01:33+00:00",
+   "expires": "2027-04-03T03:45:17.929855+00:00",
+   "looked_up": "2026-12-30T02:01:33+00:00",
    "max_lpa": 5.0,
    "min_lpa": 5.0,
    "sources": [
@@ -5801,8 +5801,8 @@
   "crawldigitally|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-26T02:48:38.892100+00:00",
-   "looked_up": "2026-12-30T01:01:33+00:00",
+   "expires": "2027-04-05T02:33:56.144071+00:00",
+   "looked_up": "2026-12-30T02:01:33+00:00",
    "max_lpa": 3.0,
    "min_lpa": 2.4,
    "sources": [
@@ -10845,8 +10845,8 @@
   "humanmanaged|devops|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-28T08:33:40.330858+00:00",
-   "looked_up": "2026-12-30T01:01:33+00:00",
+   "expires": "2027-03-25T13:03:12.518239+00:00",
+   "looked_up": "2026-12-30T02:01:33+00:00",
    "max_lpa": 16.0,
    "min_lpa": 8.0,
    "sources": [
@@ -12079,26 +12079,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "iqvia|devops|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-30T02:00:44.387756+00:00",
-   "looked_up": "2026-10-06T17:02:30+00:00",
-   "max_lpa": 14.0,
-   "min_lpa": 7.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/IQVIA-Devops-Engineer-Salaries-E8347_D_KO6,21.htm"
-    },
-    {
-     "title": "weekday.works",
-     "uri": "https://www.weekday.works/salary/what-salary-does-iqvia-pay"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "iqvia|frontend|l1": {
    "basis": "ctc",
@@ -23845,8 +23825,8 @@
   "vertical3dtech|swe|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-01T09:53:27.473181+00:00",
-   "looked_up": "2026-12-30T01:01:33+00:00",
+   "expires": "2027-03-26T13:11:01.016868+00:00",
+   "looked_up": "2026-12-30T02:01:33+00:00",
    "max_lpa": 5.4,
    "min_lpa": 4.8,
    "sources": [
