@@ -8204,26 +8204,6 @@
    "status": "found",
    "year": 2021
   },
-  "factset|frontend|l2": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-30T19:16:09.556703+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 21.0,
-   "min_lpa": 14.0,
-   "sources": [
-    {
-     "title": "nodeflair.com",
-     "uri": "https://nodeflair.com/companies/factset/salaries/software_engineer-mid/India"
-    },
-    {
-     "title": "in.indeed.com",
-     "uri": "https://in.indeed.com/cmp/Factset/salaries/Software-Engineer"
-    }
-   ],
-   "status": "found",
-   "year": null
-  },
   "factset|swe|l2": {
    "basis": "base",
    "confidence": "low",
@@ -8879,8 +8859,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T05:21:27.677132+00:00",
-   "looked_up": "2026-12-30T19:01:32+00:00",
+   "expires": "2027-03-30T11:12:43.696947+00:00",
+   "looked_up": "2026-12-30T20:01:34+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
