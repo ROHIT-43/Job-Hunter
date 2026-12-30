@@ -8859,8 +8859,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T16:53:08.299360+00:00",
-   "looked_up": "2026-12-30T22:01:38+00:00",
+   "expires": "2027-04-02T18:05:01.960531+00:00",
+   "looked_up": "2026-12-30T23:01:37+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -22823,22 +22823,6 @@
     }
    ],
    "status": "found"
-  },
-  "trigent-professional-services|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-30T22:42:35.271447+00:00",
-   "looked_up": "2026-10-06T13:01:46+00:00",
-   "max_lpa": 11.0,
-   "min_lpa": 5.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Trigent-Software-Bangalore-Salaries-EI_IE32091.0,16_IL.17,26_IM1091.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "trinity-mobile-app-lab-pvt-ltd|mobile|l1": {
    "basis": "ctc",
