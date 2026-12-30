@@ -8050,22 +8050,6 @@
    "status": "found",
    "year": null
   },
-  "expediagroup|fullstack|l2": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2026-12-30T18:49:52.884022+00:00",
-   "looked_up": "2026-10-06T18:01:44+00:00",
-   "max_lpa": 27.0,
-   "min_lpa": 20.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Expedia-Group-Software-Development-Engineer-II-Gurgaon-Salaries-EJI_IE9876.0,13_KO14,46_IL.47,54_IC2921225.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "expediagroup|security|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8895,8 +8879,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-30T23:35:06.240242+00:00",
-   "looked_up": "2026-12-30T18:01:40+00:00",
+   "expires": "2027-04-05T05:21:27.677132+00:00",
+   "looked_up": "2026-12-30T19:01:32+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
