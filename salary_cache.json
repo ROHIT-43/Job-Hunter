@@ -4056,22 +4056,6 @@
    "status": "found",
    "year": 2025
   },
-  "capgemini-engineering|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-30T23:04:34.979277+00:00",
-   "looked_up": "2026-10-06T09:01:44+00:00",
-   "max_lpa": 5.2,
-   "min_lpa": 3.8,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Capgemini-Software-Engineer-Bangalore-Salaries-EJI_IE3803.0,9_KO10,27_IL.28,37_IM1091.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "capgemini|data|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -8859,8 +8843,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-02T18:05:01.960531+00:00",
-   "looked_up": "2026-12-30T23:01:37+00:00",
+   "expires": "2027-03-31T15:34:33.778893+00:00",
+   "looked_up": "2026-12-31T00:01:55+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -25460,7 +25444,7 @@
   }
  },
  "meta": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2026-12"
