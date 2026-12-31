@@ -236,22 +236,6 @@
    ],
    "status": "found"
   },
-  "accelya|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T10:25:50.259823+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 5.0,
-   "min_lpa": 3.0,
-   "sources": [
-    {
-     "title": "foundthejob.com",
-     "uri": "https://foundthejob.com/jobs-at-accleya-group-in-mumbai-location/"
-    }
-   ],
-   "status": "found",
-   "year": null
-  },
   "accentureindia|data|l1": {
    "basis": "ctc",
    "confidence": "low",
