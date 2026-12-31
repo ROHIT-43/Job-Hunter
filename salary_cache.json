@@ -2300,22 +2300,6 @@
    "status": "found",
    "year": 2026
   },
-  "athenahealth|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T13:54:13.006992+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 5.0,
-   "min_lpa": 3.0,
-   "sources": [
-    {
-     "title": "foundthejob.com",
-     "uri": "https://foundthejob.com/athenahealth-recruitment-2024/"
-    }
-   ],
-   "status": "found",
-   "year": 2024
-  },
   "atkinsrealis|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
