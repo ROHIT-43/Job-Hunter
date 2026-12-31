@@ -8843,8 +8843,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-04-05T12:42:50.939174+00:00",
-   "looked_up": "2026-12-31T03:01:33+00:00",
+   "expires": "2027-04-01T10:27:04.392218+00:00",
+   "looked_up": "2026-12-31T04:01:59+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -17031,22 +17031,6 @@
     }
    ],
    "status": "found"
-  },
-  "peopleprimeww|frontend|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T03:56:42.478803+00:00",
-   "looked_up": "2026-10-06T11:01:39+00:00",
-   "max_lpa": 11.0,
-   "min_lpa": 6.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/People-Prime-Worldwide-Hyderabad-Salaries-EI_IE1529446.0,22_IL.23,32_IM1076.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "per4mance-guru-performance-marketing-agency|frontend|l1": {
    "basis": "posted",
