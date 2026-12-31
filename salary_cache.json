@@ -8843,8 +8843,8 @@
   "flygoldfinch|fullstack|l1": {
    "basis": "posted",
    "confidence": "high",
-   "expires": "2027-03-31T15:34:33.778893+00:00",
-   "looked_up": "2026-12-31T00:01:55+00:00",
+   "expires": "2027-03-27T03:53:42.968673+00:00",
+   "looked_up": "2026-12-31T01:01:37+00:00",
    "max_lpa": 15.0,
    "min_lpa": 10.0,
    "sources": [
@@ -13985,22 +13985,6 @@
     {
      "title": "levels.fyi",
      "uri": "https://www.levels.fyi/en-gb/companies/maersk/salaries/software-engineer/title/full-stack-software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
-  "maersk-group|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T00:26:58.447700+00:00",
-   "looked_up": "2026-10-06T11:01:39+00:00",
-   "max_lpa": 15.4,
-   "min_lpa": 11.6,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/maersk/salaries/software-engineer/locations/pune-metropolitan-region"
     }
    ],
    "status": "found",
