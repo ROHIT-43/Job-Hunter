@@ -4104,22 +4104,6 @@
    "status": "found",
    "year": 2026
   },
-  "capgemini|frontend|l2": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T09:05:38.941866+00:00",
-   "looked_up": "2026-10-08T23:01:19+00:00",
-   "max_lpa": 13.0,
-   "min_lpa": 4.0,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://www.ambitionbox.com/salaries/capgemini-salaries/front-end-developer/hyderabad-location"
-    }
-   ],
-   "status": "found",
-   "year": 2025
-  },
   "capgemini|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
