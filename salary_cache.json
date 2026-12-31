@@ -17680,26 +17680,6 @@
    "status": "found",
    "year": 2026
   },
-  "pwc-india|erp|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-31T15:04:37.912085+00:00",
-   "looked_up": "2026-10-06T15:01:42+00:00",
-   "max_lpa": 8.5,
-   "min_lpa": 5.8,
-   "sources": [
-    {
-     "title": "in.indeed.com",
-     "uri": "https://in.indeed.com/cmp/Pwc/salaries/Salesforce-Developer"
-    },
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/PwC-Salesforce-Developer-Salaries-E8450_D_KO4,24.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "pwc-india|erp|l2": {
    "basis": "ctc",
    "confidence": "low",
