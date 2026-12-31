@@ -10718,22 +10718,6 @@
    ],
    "status": "found"
   },
-  "huronconsulting|erp|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T10:55:11.491274+00:00",
-   "looked_up": "2026-10-06T20:01:46+00:00",
-   "max_lpa": 14.0,
-   "min_lpa": 5.9,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Huron-Consulting-Group-Salesforce-Developer-Bangalore-Salaries-EJI_IE35223.0,22_KO23,43_IL.44,53_IM1091.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "husky-technologies|swe|l1": {
    "basis": "base",
    "confidence": "low",
