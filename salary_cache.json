@@ -3264,22 +3264,6 @@
    "status": "found",
    "year": 2024
   },
-  "blackrock|fullstack|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T07:59:58.316262+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 16.0,
-   "min_lpa": 8.3,
-   "sources": [
-    {
-     "title": "nodeflair.com",
-     "uri": "https://nodeflair.com/companies/blackrock/salaries/software_engineer-junior/India"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "blue-cloud-softech-solutions|erp|l1": {
    "basis": "ctc",
    "confidence": "low",
