@@ -3244,26 +3244,6 @@
    "status": "found",
    "year": 2025
   },
-  "blueyonder|swe|l1": {
-   "basis": "ctc",
-   "confidence": "medium",
-   "expires": "2026-12-31T21:11:13.999749+00:00",
-   "looked_up": "2026-10-06T07:02:30+00:00",
-   "max_lpa": 13.1,
-   "min_lpa": 12.4,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/blue-yonder/salaries/software-engineer/locations/greater-bengaluru"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/blue-yonder/salaries/software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "blumetra-solutions|data|l3": {
    "basis": "ctc",
    "confidence": "low",
