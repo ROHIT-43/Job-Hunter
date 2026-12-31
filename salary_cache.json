@@ -1832,26 +1832,6 @@
    "status": "found",
    "year": 2026
   },
-  "aqr-capital-management|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-31T18:16:23.809873+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 31.5,
-   "min_lpa": 26.0,
-   "sources": [
-    {
-     "title": "leetcode.com",
-     "uri": "https://leetcode.com/discuss/compensation/5005949/"
-    },
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://www.ambitionbox.com/salaries/aqr-capital-management-salaries/software-developer"
-    }
-   ],
-   "status": "found",
-   "year": 2024
-  },
   "arcadiahq|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
