@@ -1182,30 +1182,6 @@
    "status": "found",
    "year": 2024
   },
-  "amazon|data|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2026-12-31T12:46:50.564741+00:00",
-   "looked_up": "2026-10-08T20:01:19+00:00",
-   "max_lpa": 19.0,
-   "min_lpa": 13.0,
-   "sources": [
-    {
-     "title": "leetcode.com",
-     "uri": "https://leetcode.com/discuss/compensation/2125428/amazon-sde1-hyderabad-june-2022-accepted"
-    },
-    {
-     "title": "leetcode.com",
-     "uri": "https://leetcode.com/discuss/compensation/1721988/amazon-sde-1-hyderabad"
-    },
-    {
-     "title": "leetcode.com",
-     "uri": "https://leetcode.com/discuss/compensation/957261/amazon-sde1-hyderabad"
-    }
-   ],
-   "status": "found",
-   "year": 2022
-  },
   "amazon|frontend|l2": {
    "basis": "base",
    "confidence": "low",
