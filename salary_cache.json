@@ -12438,30 +12438,6 @@
    "status": "found",
    "year": 2026
   },
-  "jpmorganchase|swe|l2": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2027-01-01T12:33:52.466999+00:00",
-   "looked_up": "2026-10-06T09:01:44+00:00",
-   "max_lpa": 25.0,
-   "min_lpa": 19.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/JPMorganChase-Software-Engineer-II-Salaries-E5224839_D_KO14,34.htm"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/jpmorgan-chase/salaries/software-engineer/locations/mumbai-metropolitan-region"
-    },
-    {
-     "title": "6figr.com",
-     "uri": "https://6figr.com/in/salary/jp-morgan-chase--software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "jpmorganchase|swe|l3": {
    "basis": "base",
    "confidence": "low",
