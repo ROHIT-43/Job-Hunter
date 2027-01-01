@@ -4628,26 +4628,6 @@
    "status": "found",
    "year": 2025
   },
-  "clinisys|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T18:11:19.994363+00:00",
-   "looked_up": "2026-10-06T14:01:43+00:00",
-   "max_lpa": 8.0,
-   "min_lpa": 6.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Clinisys-Associate-Software-Engineer-Salaries-E766937_D_KO9,36.htm"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/clinisys/salaries/software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "cloudesign|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -5920,22 +5900,6 @@
    "status": "found",
    "year": 2026
   },
-  "cyn-lr|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T18:08:01.656797+00:00",
-   "looked_up": "2026-10-09T09:01:30+00:00",
-   "max_lpa": 14.4,
-   "min_lpa": 9.0,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://ambitionbox.com/salaries/cynlr-salaries"
-    }
-   ],
-   "status": "found",
-   "year": 2025
-  },
   "cyncly|frontend|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -6229,22 +6193,6 @@
     }
    ],
    "status": "found"
-  },
-  "delaplex|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T18:36:55.746125+00:00",
-   "looked_up": "2026-10-06T08:01:40+00:00",
-   "max_lpa": 16.0,
-   "min_lpa": 4.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/delaPlex-Nagpur-Salaries-EI_IE1414178.0,8_IL.9,15_IC2951950.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "deloitte|devops|l1": {
    "basis": "ctc",
