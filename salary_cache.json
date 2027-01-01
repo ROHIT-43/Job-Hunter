@@ -1348,22 +1348,6 @@
    "status": "found",
    "year": 2026
   },
-  "amgen|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T21:41:34.073823+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 5.0,
-   "min_lpa": 3.0,
-   "sources": [
-    {
-     "title": "foundthejob.com",
-     "uri": "https://foundthejob.com/amgen-jobs/"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "amipolymerindia|frontend|l1": {
    "basis": "posted",
    "confidence": "high",
@@ -8029,20 +8013,6 @@
    ],
    "status": "found",
    "year": 2024
-  },
-  "fedstat|swe|l1": {
-   "basis": "posted",
-   "confidence": "high",
-   "expires": "2027-01-01T21:37:01.667237+00:00",
-   "looked_up": "2026-10-06T20:01:46+00:00",
-   "max_lpa": 5.0,
-   "min_lpa": 5.0,
-   "sources": [
-    {
-     "title": "LinkedIn job posting"
-    }
-   ],
-   "status": "found"
   },
   "fidelity-international|swe|l1": {
    "basis": "ctc",
