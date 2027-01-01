@@ -1052,22 +1052,6 @@
    "status": "found",
    "year": 2025
   },
-  "alten-india|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T15:51:06.220762+00:00",
-   "looked_up": "2026-10-09T01:01:22+00:00",
-   "max_lpa": 3.8,
-   "min_lpa": 3.0,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://ambitionbox.com/salaries/alten-salaries"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "alten|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -19887,26 +19871,6 @@
    ],
    "status": "found",
    "year": 2026
-  },
-  "sliceit|mobile|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T15:11:52.381806+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 30.0,
-   "min_lpa": 20.0,
-   "sources": [
-    {
-     "title": "androiddev.careers",
-     "uri": "https://androiddev.careers/android-developer-sde-i-at-slice-625"
-    },
-    {
-     "title": "leetcode.com",
-     "uri": "https://leetcode.com/discuss/post/6876421"
-    }
-   ],
-   "status": "found",
-   "year": 2025
   },
   "smart-ims|fullstack|l1": {
    "basis": "ctc",
