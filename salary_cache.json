@@ -3230,22 +3230,6 @@
    "status": "found",
    "year": 2025
   },
-  "blumetra-solutions|data|l3": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T13:27:35.165169+00:00",
-   "looked_up": "2026-10-06T07:02:30+00:00",
-   "max_lpa": 36.0,
-   "min_lpa": 24.0,
-   "sources": [
-    {
-     "title": "dreamworkhq.com",
-     "uri": "https://www.dreamworkhq.com/job/80086073-c396-4c5b-ae37-fd28f99954c8"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "bnp-paribas|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -6651,22 +6635,6 @@
     }
    ],
    "status": "found"
-  },
-  "digitalmonkiot|mobile|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2027-01-01T13:56:59.231396+00:00",
-   "looked_up": "2026-10-06T20:01:46+00:00",
-   "max_lpa": 2.6,
-   "min_lpa": 1.2,
-   "sources": [
-    {
-     "title": "digitalmonk.biz",
-     "uri": "https://digitalmonk.biz/embedded-developer-jobs/"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "dikshatechnologies|mobile|l1": {
    "basis": "ctc",
@@ -15839,26 +15807,6 @@
     {
      "title": "levels.fyi",
      "uri": "https://www.levels.fyi/companies/nutanix/salaries/software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
-  "nutanix|swe|l2": {
-   "basis": "base",
-   "confidence": "medium",
-   "expires": "2027-01-01T13:23:19.379803+00:00",
-   "looked_up": "2026-10-06T13:01:46+00:00",
-   "max_lpa": 33.0,
-   "min_lpa": 23.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Nutanix-Bangalore-Salaries-EI_IE429159.0,7_IL.8,17_IM1091.htm"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/nutanix/salaries/software-engineer/locations/greater-bengaluru"
     }
    ],
    "status": "found",
