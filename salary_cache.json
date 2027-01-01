@@ -20892,26 +20892,6 @@
    "status": "found",
    "year": 2026
   },
-  "synechron|fullstack|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2026-12-31T23:37:46.706267+00:00",
-   "looked_up": "2026-10-06T13:01:46+00:00",
-   "max_lpa": 18.3,
-   "min_lpa": 13.8,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/synechron/salaries/software-engineer/title/full-stack-software-engineer"
-    },
-    {
-     "title": "6figr.com",
-     "uri": "https://6figr.com/in/salary/synechron"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "synechron|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -25232,9 +25212,9 @@
   }
  },
  "meta": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "lookups_month": 0,
   "lookups_today": 0,
-  "month": "2026-12"
+  "month": "2027-01"
  }
 }
