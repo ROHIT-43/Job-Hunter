@@ -4974,22 +4974,6 @@
    "status": "found",
    "year": 2026
   },
-  "cognizant|data|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T19:16:49.895757+00:00",
-   "looked_up": "2026-10-09T15:01:26+00:00",
-   "max_lpa": 6.5,
-   "min_lpa": 6.5,
-   "sources": [
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/cognizant/salaries/software-engineer/title/data-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "cognizant|devops|l1": {
    "basis": "ctc",
    "confidence": "low",
