@@ -17476,22 +17476,6 @@
    "status": "found",
    "year": 2026
   },
-  "pwc|erp|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-01T23:55:22.482980+00:00",
-   "looked_up": "2026-10-06T09:01:44+00:00",
-   "max_lpa": 11.3,
-   "min_lpa": 6.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/PwC-Salesforce-Developer-Bangalore-Salaries-EJI_IE8450.0,3_KO4,24_IL.25,34_IM1091.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "qad|fullstack|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -24924,7 +24908,7 @@
   }
  },
  "meta": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "lookups_month": 0,
   "lookups_today": 0,
   "month": "2027-01"
