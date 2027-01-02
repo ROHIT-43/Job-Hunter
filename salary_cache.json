@@ -10610,22 +10610,6 @@
    "status": "found",
    "year": 2026
   },
-  "ibm|fullstack|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-02T11:25:19.217923+00:00",
-   "looked_up": "2026-10-06T09:01:44+00:00",
-   "max_lpa": 11.5,
-   "min_lpa": 4.3,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/IBM-Full-Stack-Developer-Bangalore-Salaries-EJI_IE354.0,3_KO4,24_IL.25,34_IM1091.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "ibm|mobile|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -20481,26 +20465,6 @@
     }
    ],
    "status": "found"
-  },
-  "synchrony-financial|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-02T11:39:29.254989+00:00",
-   "looked_up": "2026-10-10T14:01:23+00:00",
-   "max_lpa": 17.5,
-   "min_lpa": 11.0,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://www.ambitionbox.com/salaries/synchrony-salaries/it-developer"
-    },
-    {
-     "title": "in.indeed.com",
-     "uri": "https://in.indeed.com/cmp/Synchrony/salaries"
-    }
-   ],
-   "status": "found",
-   "year": 2024
   },
   "syndigo|swe|l1": {
    "basis": "ctc",
