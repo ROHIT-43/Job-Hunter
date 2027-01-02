@@ -11362,22 +11362,6 @@
    "status": "found",
    "year": 2026
   },
-  "ingram-micro|swe|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2027-01-02T04:53:00.980481+00:00",
-   "looked_up": "2026-10-09T18:01:26+00:00",
-   "max_lpa": 8.8,
-   "min_lpa": 7.0,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://www.ambitionbox.com/salaries/ingram-micro-salaries/associate-software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "inmobiadvertising|data|l2": {
    "basis": "base",
    "confidence": "medium",
@@ -22821,26 +22805,6 @@
    "confidence": "low",
    "expires": "2027-01-03T18:06:55.364799+00:00",
    "looked_up": "2026-10-09T11:01:24+00:00",
-   "max_lpa": 19.7,
-   "min_lpa": 3.6,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://www.ambitionbox.com/salaries/ust-salaries/software-engineer/bengaluru-location"
-    },
-    {
-     "title": "levels.fyi",
-     "uri": "https://www.levels.fyi/companies/ust/salaries/software-engineer/locations/greater-bengaluru"
-    }
-   ],
-   "status": "found",
-   "year": 2025
-  },
-  "ustglobal|swe|l2": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-02T04:29:03.310907+00:00",
-   "looked_up": "2026-10-10T10:01:23+00:00",
    "max_lpa": 19.7,
    "min_lpa": 3.6,
    "sources": [
