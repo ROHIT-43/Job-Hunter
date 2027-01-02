@@ -8876,22 +8876,6 @@
    "status": "found",
    "year": 2025
   },
-  "getvisitapp|fullstack|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2027-01-02T06:22:52.831111+00:00",
-   "looked_up": "2026-10-06T07:02:30+00:00",
-   "max_lpa": 10.0,
-   "min_lpa": 8.0,
-   "sources": [
-    {
-     "title": "glassdoor.com",
-     "uri": "https://www.glassdoor.com/Salaries/noida-full-stack-developer-salary-SRCH_IL.0,5_IC4477468_KO6,26.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "getweave|swe|l1": {
    "basis": "ctc",
    "confidence": "low",
@@ -23893,26 +23877,6 @@
    ],
    "status": "found",
    "year": 2025
-  },
-  "wexinc|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-02T06:54:30.429006+00:00",
-   "looked_up": "2026-10-06T18:01:44+00:00",
-   "max_lpa": 8.5,
-   "min_lpa": 8.0,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/WEX-Software-Development-Engineer-Salaries-E3450_D_KO4,33.htm"
-    },
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/WEX-Salaries-E3450.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
   },
   "wexinc|swe|l2": {
    "basis": "ctc",
