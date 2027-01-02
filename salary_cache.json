@@ -16746,22 +16746,6 @@
    "status": "found",
    "year": 2026
   },
-  "philips|fullstack|l1": {
-   "basis": "base",
-   "confidence": "low",
-   "expires": "2027-01-02T05:22:37.275778+00:00",
-   "looked_up": "2026-10-08T19:01:26+00:00",
-   "max_lpa": 9.9,
-   "min_lpa": 3.7,
-   "sources": [
-    {
-     "title": "glassdoor.co.in",
-     "uri": "https://www.glassdoor.co.in/Salary/Philips-Full-Stack-Web-Developer-Salaries-E3496_D_KO8,32.htm"
-    }
-   ],
-   "status": "found",
-   "year": 2026
-  },
   "phonepe-internet|devops|l1": {
    "basis": "base",
    "confidence": "low",
