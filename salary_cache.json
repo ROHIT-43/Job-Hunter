@@ -20498,22 +20498,6 @@
    "status": "found",
    "year": 2026
   },
-  "synechron|swe|l1": {
-   "basis": "ctc",
-   "confidence": "low",
-   "expires": "2027-01-02T15:38:10.683640+00:00",
-   "looked_up": "2026-10-09T19:01:24+00:00",
-   "max_lpa": 5.0,
-   "min_lpa": 3.1,
-   "sources": [
-    {
-     "title": "ambitionbox.com",
-     "uri": "https://www.ambitionbox.com/salaries/synechron-salaries/software-engineer"
-    }
-   ],
-   "status": "found",
-   "year": 2025
-  },
   "syneos-health|swe|l2": {
    "basis": "ctc",
    "confidence": "low",
